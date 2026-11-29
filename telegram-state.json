@@ -475,34 +475,6 @@
     },
     "pending": false
   },
-  "42995230": {
-    "notified": {
-      "discount_percent": 51.186,
-      "id": 42995230,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/162dd4a2af8fe01ad3fcaad97eaf1f0242aa5af7803f113ad81647ae2da2baf0",
-      "name": {
-        "ar": "دليمور بسطرمة (125 جرام)",
-        "en": "Delimore Pasterma (125g)"
-      },
-      "price": 295.0,
-      "reason": "new_discount",
-      "sale_price": 144.0,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 51.186,
-      "id": 42995230,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/162dd4a2af8fe01ad3fcaad97eaf1f0242aa5af7803f113ad81647ae2da2baf0",
-      "name": {
-        "ar": "دليمور بسطرمة (125 جرام)",
-        "en": "Delimore Pasterma (125g)"
-      },
-      "price": 295.0,
-      "sale_price": 144.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "44295617": {
     "notified": {
       "discount_percent": 50.0,
