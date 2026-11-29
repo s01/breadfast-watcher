@@ -1203,34 +1203,6 @@
     },
     "pending": false
   },
-  "56568993": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 56568993,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/248f6d8c5528eb9ef6c805341a9b789d15404d872585ebf4ad26b5bf8584a7a4",
-      "name": {
-        "ar": "اوفن هيقين بيتي فور بوكس 25 قطعه - فانيلا & شوكولاته (450جم)",
-        "en": "Oven Heaven Petit Four Box 25 pieces - Vanilla & Chocolate (450g)"
-      },
-      "price": 476.0,
-      "reason": "new_discount",
-      "sale_price": 238.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 56568993,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/248f6d8c5528eb9ef6c805341a9b789d15404d872585ebf4ad26b5bf8584a7a4",
-      "name": {
-        "ar": "اوفن هيقين بيتي فور بوكس 25 قطعه - فانيلا & شوكولاته (450جم)",
-        "en": "Oven Heaven Petit Four Box 25 pieces - Vanilla & Chocolate (450g)"
-      },
-      "price": 476.0,
-      "sale_price": 238.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "57050907": {
     "notified": {
       "discount_percent": 50.0,
