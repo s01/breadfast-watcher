@@ -1393,6 +1393,346 @@
     },
     "pending": false
   },
+  "1256:66124": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66124",
+      "image": "https://food-cdn.breadfast.com/1793727968931-96faa2a2-9bcc-4153-a221-050124e97842.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري كريم فانيليا مملحة دابل شوت مثلج واحصل على واحد مجانًا",
+        "en": "Buy One Iced Salted Vanilla Cream Double Shot and Get One Free"
+      },
+      "price": 340.0,
+      "reason": "new_discount",
+      "sale_price": 170.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66124",
+      "image": "https://food-cdn.breadfast.com/1793727968931-96faa2a2-9bcc-4153-a221-050124e97842.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري كريم فانيليا مملحة دابل شوت مثلج واحصل على واحد مجانًا",
+        "en": "Buy One Iced Salted Vanilla Cream Double Shot and Get One Free"
+      },
+      "price": 340.0,
+      "sale_price": 170.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "1256:66125": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66125",
+      "image": "https://food-cdn.breadfast.com/1793728116038-b662bd05-7527-464f-9dbd-8a4b9d2df29f.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري موكا بيضاء مثلجة 16 أونصة واحصل على واحد مجانًا",
+        "en": "Buy One Iced White Mocha 16 Oz and Get One Free"
+      },
+      "price": 310.0,
+      "reason": "new_discount",
+      "sale_price": 155.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66125",
+      "image": "https://food-cdn.breadfast.com/1793728116038-b662bd05-7527-464f-9dbd-8a4b9d2df29f.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري موكا بيضاء مثلجة 16 أونصة واحصل على واحد مجانًا",
+        "en": "Buy One Iced White Mocha 16 Oz and Get One Free"
+      },
+      "price": 310.0,
+      "sale_price": 155.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "1256:66126": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66126",
+      "image": "https://food-cdn.breadfast.com/1793728277851-b305e01d-1089-427c-8158-8c8a4c80c183.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري فرابيه قهوة فانيليا واحصل على واحد مجانًا",
+        "en": "Buy One Vanilla Coffee Frappe and Get One Free"
+      },
+      "price": 310.0,
+      "reason": "new_discount",
+      "sale_price": 155.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66126",
+      "image": "https://food-cdn.breadfast.com/1793728277851-b305e01d-1089-427c-8158-8c8a4c80c183.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري فرابيه قهوة فانيليا واحصل على واحد مجانًا",
+        "en": "Buy One Vanilla Coffee Frappe and Get One Free"
+      },
+      "price": 310.0,
+      "sale_price": 155.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "1256:66127": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66127",
+      "image": "https://food-cdn.breadfast.com/1793728326838-2ecdb352-963c-4c99-a993-9e008392a394.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري فرابيه قهوة كراميل واحصل على واحد مجانًا",
+        "en": "Buy One Caramel Coffee Frappe and Get One Free"
+      },
+      "price": 310.0,
+      "reason": "new_discount",
+      "sale_price": 155.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66127",
+      "image": "https://food-cdn.breadfast.com/1793728326838-2ecdb352-963c-4c99-a993-9e008392a394.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري فرابيه قهوة كراميل واحصل على واحد مجانًا",
+        "en": "Buy One Caramel Coffee Frappe and Get One Free"
+      },
+      "price": 310.0,
+      "sale_price": 155.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "1256:66128": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66128",
+      "image": "https://food-cdn.breadfast.com/1793728406382-567fc587-073e-4711-a3b7-dcb70834627f.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري فرابيه كراميل واحصل على واحد مجانًا",
+        "en": "Buy One Caramel Frappe and Get One Free"
+      },
+      "price": 290.0,
+      "reason": "new_discount",
+      "sale_price": 145.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66128",
+      "image": "https://food-cdn.breadfast.com/1793728406382-567fc587-073e-4711-a3b7-dcb70834627f.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري فرابيه كراميل واحصل على واحد مجانًا",
+        "en": "Buy One Caramel Frappe and Get One Free"
+      },
+      "price": 290.0,
+      "sale_price": 145.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "1256:66129": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66129",
+      "image": "https://food-cdn.breadfast.com/1793728488675-ce1f8da1-b2e5-40b2-ae7e-78cb5080ec1f.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري فلات وايت واحصل على واحد مجانًا",
+        "en": "Buy One Flat White and Get One Free"
+      },
+      "price": 230.0,
+      "reason": "new_discount",
+      "sale_price": 115.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66129",
+      "image": "https://food-cdn.breadfast.com/1793728488675-ce1f8da1-b2e5-40b2-ae7e-78cb5080ec1f.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري فلات وايت واحصل على واحد مجانًا",
+        "en": "Buy One Flat White and Get One Free"
+      },
+      "price": 230.0,
+      "sale_price": 115.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "1256:66130": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "discount_percent": 50.0,
+      "id": "1256:66130",
+      "image": "https://food-cdn.breadfast.com/1793728577441-497ce04a-f646-4590-a1fa-3a629d7ac5a3.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري أمريكانو 16 أونصة واحصل على واحد مجانًا",
+        "en": "Buy One Americano 16 Oz and Get One Free"
+      },
+      "price": 220.0,
+      "reason": "new_discount",
+      "sale_price": 110.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "discount_percent": 50.0,
+      "id": "1256:66130",
+      "image": "https://food-cdn.breadfast.com/1793728577441-497ce04a-f646-4590-a1fa-3a629d7ac5a3.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري أمريكانو 16 أونصة واحصل على واحد مجانًا",
+        "en": "Buy One Americano 16 Oz and Get One Free"
+      },
+      "price": 220.0,
+      "sale_price": 110.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "1256:66131": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "discount_percent": 50.0,
+      "id": "1256:66131",
+      "image": "https://food-cdn.breadfast.com/1793728742548-42cad3e3-e767-4dbd-8f67-5635b87de3f6.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري أمريكانو مثلج 16 أونصة واحصل على واحد مجانًا",
+        "en": "Buy One Iced Americano 16 Oz and Get One Free"
+      },
+      "price": 220.0,
+      "reason": "new_discount",
+      "sale_price": 110.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "discount_percent": 50.0,
+      "id": "1256:66131",
+      "image": "https://food-cdn.breadfast.com/1793728742548-42cad3e3-e767-4dbd-8f67-5635b87de3f6.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري أمريكانو مثلج 16 أونصة واحصل على واحد مجانًا",
+        "en": "Buy One Iced Americano 16 Oz and Get One Free"
+      },
+      "price": 220.0,
+      "sale_price": 110.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "1256:66132": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66132",
+      "image": "https://food-cdn.breadfast.com/1793728781126-8831d960-8941-4071-b788-24c0db882f73.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري كورتادو واحصل على واحد مجانًا",
+        "en": "Buy One Cortado and Get One Free"
+      },
+      "price": 220.0,
+      "reason": "new_discount",
+      "sale_price": 110.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "1256:66132",
+      "image": "https://food-cdn.breadfast.com/1793728781126-8831d960-8941-4071-b788-24c0db882f73.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري كورتادو واحصل على واحد مجانًا",
+        "en": "Buy One Cortado and Get One Free"
+      },
+      "price": 220.0,
+      "sale_price": 110.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "1256:66133": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "discount_percent": 50.0,
+      "id": "1256:66133",
+      "image": "https://food-cdn.breadfast.com/1793728602278-cf9f4b55-8754-4145-8786-867e9f019c8f.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري أمريكانو 12 أونصة واحصل على واحد مجانًا",
+        "en": "Buy One Americano 12 Oz and Get One Free"
+      },
+      "price": 200.0,
+      "reason": "new_discount",
+      "sale_price": 100.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "discount_percent": 50.0,
+      "id": "1256:66133",
+      "image": "https://food-cdn.breadfast.com/1793728602278-cf9f4b55-8754-4145-8786-867e9f019c8f.png",
+      "merchant_name": "Vasko",
+      "name": {
+        "ar": "اشتري أمريكانو 12 أونصة واحصل على واحد مجانًا",
+        "en": "Buy One Americano 12 Oz and Get One Free"
+      },
+      "price": 200.0,
+      "sale_price": 100.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
   "1282:45809": {
     "notified": {
       "_catalogue": "restaurants",
