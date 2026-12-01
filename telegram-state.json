@@ -111,6 +111,174 @@
     },
     "pending": false
   },
+  "44295623": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295623,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e6b6936a42b3b7bea6d9a6111aafeb1ce9e5efd975a42cf48ebbe480e489e789",
+      "name": {
+        "ar": "فاكيشن صن سكرين شفاف ٣٠ مل",
+        "en": "Vacation Unseen Sunscreen Gel 30ml"
+      },
+      "price": 450.0,
+      "reason": "new_discount",
+      "sale_price": 225.0,
+      "stock": 5
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295623,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e6b6936a42b3b7bea6d9a6111aafeb1ce9e5efd975a42cf48ebbe480e489e789",
+      "name": {
+        "ar": "فاكيشن صن سكرين شفاف ٣٠ مل",
+        "en": "Vacation Unseen Sunscreen Gel 30ml"
+      },
+      "price": 450.0,
+      "sale_price": 225.0,
+      "stock": 5
+    },
+    "pending": false
+  },
+  "44295627": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295627,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1843d45e728f2450e1eaedd7e58484b509df958478a31da559d8d297346b2a5a",
+      "name": {
+        "ar": "فاكيشن صن سكرين لوشن ١٢٠ مل",
+        "en": "Vacation Sunscreen Lotion 120ml"
+      },
+      "price": 450.0,
+      "reason": "new_discount",
+      "sale_price": 225.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295627,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1843d45e728f2450e1eaedd7e58484b509df958478a31da559d8d297346b2a5a",
+      "name": {
+        "ar": "فاكيشن صن سكرين لوشن ١٢٠ مل",
+        "en": "Vacation Sunscreen Lotion 120ml"
+      },
+      "price": 450.0,
+      "sale_price": 225.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295642": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295642,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5e82e9f3baa6fed31be45f71c11564c2a17b75592fc0d0f2db6047cdcf834a14",
+      "name": {
+        "ar": "فاكيشن رول أون للتبييض ثلاثي الانتشار ٥٠ مل",
+        "en": "Vacation Triple Diffusion Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 137.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295642,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5e82e9f3baa6fed31be45f71c11564c2a17b75592fc0d0f2db6047cdcf834a14",
+      "name": {
+        "ar": "فاكيشن رول أون للتبييض ثلاثي الانتشار ٥٠ مل",
+        "en": "Vacation Triple Diffusion Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "sale_price": 137.5,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295643": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295643,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c1120f748cf4c531b54e07af3032b83a0a58b9988ce3b235378f1c378071f376",
+      "name": {
+        "ar": "فاكيشن رول أون بالعسل والحليب ٥٠ مل",
+        "en": "Vacation Honey & Milk Deodorant 50 ml"
+      },
+      "price": 350.0,
+      "reason": "new_discount",
+      "sale_price": 175.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295643,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c1120f748cf4c531b54e07af3032b83a0a58b9988ce3b235378f1c378071f376",
+      "name": {
+        "ar": "فاكيشن رول أون بالعسل والحليب ٥٠ مل",
+        "en": "Vacation Honey & Milk Deodorant 50 ml"
+      },
+      "price": 350.0,
+      "sale_price": 175.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295645": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295645,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ed3db779d39bdf9c8e46964fa1686ffb05eb580888828210a4f4bb0e2c1d2651",
+      "name": {
+        "ar": "فاكيشن رول أون برائحة الورد ٥٠ مل",
+        "en": "Vacation Pearl Rose Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 137.5,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295645,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ed3db779d39bdf9c8e46964fa1686ffb05eb580888828210a4f4bb0e2c1d2651",
+      "name": {
+        "ar": "فاكيشن رول أون برائحة الورد ٥٠ مل",
+        "en": "Vacation Pearl Rose Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "sale_price": 137.5,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "44295646": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295646,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2677b4b05afd1bc5472f393af438e54d89003f6b0cbcdd251dadff1fe1ff85e3",
+      "name": {
+        "ar": "(فاكيشن رول أون برائحة العود العربي( ٥٠ مل",
+        "en": "Vacation Arabian Oud Whitening Deodorant (50ml)"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 137.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295646,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2677b4b05afd1bc5472f393af438e54d89003f6b0cbcdd251dadff1fe1ff85e3",
+      "name": {
+        "ar": "(فاكيشن رول أون برائحة العود العربي( ٥٠ مل",
+        "en": "Vacation Arabian Oud Whitening Deodorant (50ml)"
+      },
+      "price": 275.0,
+      "sale_price": 137.5,
+      "stock": 1
+    },
+    "pending": false
+  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
