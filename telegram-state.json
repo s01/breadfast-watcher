@@ -307,6 +307,86 @@
     },
     "pending": false
   },
+  "53271020": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53271020,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/600d73d6ed53991260622236d8313d7b9461a138af5c3505806863211ec1dc90",
+      "name": {
+        "ar": "فلورمار قلم تحديد الشفاه المضاد للماء 202 سوفت بينك براون اشترِ واحدًا واحصل على الآخر مجانًا",
+        "en": "Flormar Waterproof Lipliner 202 Sft Pnk Brwn Buy 1 Get 1 Free"
+      },
+      "price": 580.0,
+      "sale_price": 290.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "53271671": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53271671,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9cd47810da859e44d96f5fd65de751e32a63e442c772cfc0a1462fb531de7357",
+      "name": {
+        "ar": "فلورمار قلم تحديد الشفاه المقاوم للماء PCL-229 TENDER CRM اشترِ واحدًا واحصل على الآخر مجانًا",
+        "en": "Flormar Waterproof Lipliner 229 Tender Cream Buy 1 Get 1 Free"
+      },
+      "price": 580.0,
+      "sale_price": 290.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "53272308": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53272308,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9f7cea032ffd87cf6cdbd87fdeedf28371ac5197b6a2715d232bced841f648c3",
+      "name": {
+        "ar": "فلورمار قلم تحديد شفاه مقاوم للماء 236 نوت كوكي اشترِ واحدًا واحصل على الآخر مجانًا",
+        "en": "Flormar Waterproof Lipliner 236 Nut Cookie Buy 1 Get 1 Free"
+      },
+      "price": 580.0,
+      "sale_price": 290.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "53272890": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53272890,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2834604bf42412896d143e9526a85010b080613b579bbb35cb6cd2f2f38f3f00",
+      "name": {
+        "ar": "فلورمار قلم تحديد الشفاه المقاوم للماء PCL-241 كرز حامض اشترِ واحدًا واحصل على الآخر مجانًا",
+        "en": "Flormar Waterproof Lipliner 241 Sour Cherry Buy 1 Get 1 Free"
+      },
+      "price": 580.0,
+      "sale_price": 290.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "53273088": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53273088,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0e5869319c18cb222201135c186c6b2708fefa041160b287fe6d4c8d5b5277d5",
+      "name": {
+        "ar": "فلورمار محدد شفاه المقاوم للماء PCL-242 ديب بوردكس اشترِ واحدًا واحصل على الآخر مجانًا",
+        "en": "Flormar Waterproof Lipliner 242 Deep Bordeaux Buy 1 Get 1 Free"
+      },
+      "price": 580.0,
+      "sale_price": 290.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "60673187": {
     "notified": {
       "discount_percent": 50.0,
