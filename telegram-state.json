@@ -1,4 +1,48 @@
 {
+  "17471569": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 17471569,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/12-2.png",
+      "name": {
+        "ar": "كونسيلر ريميل كايند اند فري - 7مل - 20 وسط",
+        "en": "Rimmel Kind & Free Hydrating Concealer - Medium"
+      },
+      "price": 495.0,
+      "reason": "new_discount",
+      "sale_price": 247.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 17471569,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/12-2.png",
+      "name": {
+        "ar": "كونسيلر ريميل كايند اند فري - 7مل - 20 وسط",
+        "en": "Rimmel Kind & Free Hydrating Concealer - Medium"
+      },
+      "price": 495.0,
+      "sale_price": 247.5,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "21728608": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 21728608,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/06/WhatsApp-Image-2024-06-09-at-12.41.46_6f99b237.jpg",
+      "name": {
+        "ar": "Max Factor Colour Elixir Soft Matte Lipstick - 010 Muted Russet Lipstick",
+        "en": "Max Factor Colour Elixir Soft Matte Lipstick - 010 Muted Russet Lipstick"
+      },
+      "price": 700.0,
+      "sale_price": 350.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "27571536": {
     "notified": {
       "discount_percent": 50.0,
@@ -52,6 +96,34 @@
       "price": 8280.0,
       "sale_price": 4140.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "30816853": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 30816853,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/7511cd6a836ba5f7dbd4f72302af2a5f9f0e65e55327d5a144b5b62d033c7c67",
+      "name": {
+        "ar": "ريميل لندن إكساجريت اي لاينر سائل رقم 01 بلاك (2.5 مل)",
+        "en": "Rimmel London Exaggerate Liquid Eyeliner 01 Black (2.5ml)"
+      },
+      "price": 425.0,
+      "reason": "new_discount",
+      "sale_price": 212.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 30816853,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/7511cd6a836ba5f7dbd4f72302af2a5f9f0e65e55327d5a144b5b62d033c7c67",
+      "name": {
+        "ar": "ريميل لندن إكساجريت اي لاينر سائل رقم 01 بلاك (2.5 مل)",
+        "en": "Rimmel London Exaggerate Liquid Eyeliner 01 Black (2.5ml)"
+      },
+      "price": 425.0,
+      "sale_price": 212.5,
+      "stock": 1
     },
     "pending": false
   },
@@ -387,6 +459,90 @@
     },
     "pending": false
   },
+  "56593081": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 56593081,
+      "image": "https://images.contentstack.io/v3/assets/bltf10d43c9de06a4a3/bltf680e5b56989f718/68909928ad1f9a2dc97ab188/rimmel_thrillseekershimmershock_2025_005-Electric-Breeze-1.jpg",
+      "name": {
+        "ar": "ريميل لندن محدد عيون جل متعدد الألوان طراز ثريل سيكر شيمر شوك رقم 005 إلكتريك بريز",
+        "en": "Rimmel London Thrill Seeker Shimmer Shock Multi-Chrome Gel Eyeliner 005 Electric Breeze"
+      },
+      "price": 500.0,
+      "reason": "new_discount",
+      "sale_price": 250.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 56593081,
+      "image": "https://images.contentstack.io/v3/assets/bltf10d43c9de06a4a3/bltf680e5b56989f718/68909928ad1f9a2dc97ab188/rimmel_thrillseekershimmershock_2025_005-Electric-Breeze-1.jpg",
+      "name": {
+        "ar": "ريميل لندن محدد عيون جل متعدد الألوان طراز ثريل سيكر شيمر شوك رقم 005 إلكتريك بريز",
+        "en": "Rimmel London Thrill Seeker Shimmer Shock Multi-Chrome Gel Eyeliner 005 Electric Breeze"
+      },
+      "price": 500.0,
+      "sale_price": 250.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "56593083": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 56593083,
+      "image": "https://images.contentstack.io/v3/assets/bltf10d43c9de06a4a3/bltb9bdfc1375a3f927/6891c8f95384f3fbc68f9265/rimmel_ohmyplumplipshaper_2025_080_Baddie-1.jpg",
+      "name": {
+        "ar": "ريميل لندن أوه ماي بلامب! ليب شيبر 080 بادي",
+        "en": "Rimmel London Oh My Plump! Lip Shaper 080 Baddie"
+      },
+      "price": 400.0,
+      "reason": "new_discount",
+      "sale_price": 200.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 56593083,
+      "image": "https://images.contentstack.io/v3/assets/bltf10d43c9de06a4a3/bltb9bdfc1375a3f927/6891c8f95384f3fbc68f9265/rimmel_ohmyplumplipshaper_2025_080_Baddie-1.jpg",
+      "name": {
+        "ar": "ريميل لندن أوه ماي بلامب! ليب شيبر 080 بادي",
+        "en": "Rimmel London Oh My Plump! Lip Shaper 080 Baddie"
+      },
+      "price": 400.0,
+      "sale_price": 200.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "56593110": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 56593110,
+      "image": "https://images.contentstack.io/v3/assets/bltf10d43c9de06a4a3/bltb107f1708c17f1fc/68ad8c29b3421a03b9097559/Rimmel_MultiTaskerTurboChargedGlow_004_Chelsea_Glow_2025_PI_1.jpg",
+      "name": {
+        "ar": "ريميل لندن مالتي تاسكر تربوتشارج جلو ليكويد - تشيلسيا جلو",
+        "en": "Rimmel London Multi Tasker Turbocharged Glow Liquid Highlighter - Chelsea Glow"
+      },
+      "price": 750.0,
+      "reason": "new_discount",
+      "sale_price": 375.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 56593110,
+      "image": "https://images.contentstack.io/v3/assets/bltf10d43c9de06a4a3/bltb107f1708c17f1fc/68ad8c29b3421a03b9097559/Rimmel_MultiTaskerTurboChargedGlow_004_Chelsea_Glow_2025_PI_1.jpg",
+      "name": {
+        "ar": "ريميل لندن مالتي تاسكر تربوتشارج جلو ليكويد - تشيلسيا جلو",
+        "en": "Rimmel London Multi Tasker Turbocharged Glow Liquid Highlighter - Chelsea Glow"
+      },
+      "price": 750.0,
+      "sale_price": 375.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "60673187": {
     "notified": {
       "discount_percent": 50.0,
@@ -456,6 +612,34 @@
       "price": 299.0,
       "sale_price": 149.5,
       "stock": 0
+    },
+    "pending": false
+  },
+  "64499108": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 64499108,
+      "image": "https://media.superdrug.com//medias/sys_master/prd-images/h9f/h6b/12756208746526/prd-side-846756_600x600/prd-side-846756-600x600.jpg",
+      "name": {
+        "ar": "ريميل وندر إنك قلم آيلاينر دقيق 002 سبايسد تشستنت",
+        "en": "Rimmel Wonder'Ink Precision Eyeliner Pen 002 Spiced Chestnut"
+      },
+      "price": 480.0,
+      "reason": "new_discount",
+      "sale_price": 240.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 64499108,
+      "image": "https://media.superdrug.com//medias/sys_master/prd-images/h9f/h6b/12756208746526/prd-side-846756_600x600/prd-side-846756-600x600.jpg",
+      "name": {
+        "ar": "ريميل وندر إنك قلم آيلاينر دقيق 002 سبايسد تشستنت",
+        "en": "Rimmel Wonder'Ink Precision Eyeliner Pen 002 Spiced Chestnut"
+      },
+      "price": 480.0,
+      "sale_price": 240.0,
+      "stock": 1
     },
     "pending": false
   },
