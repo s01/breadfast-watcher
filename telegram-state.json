@@ -1,32 +1,4 @@
 {
-  "14368725": {
-    "notified": {
-      "discount_percent": 50.003,
-      "id": 14368725,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/610372bb5e51b09d8d4e5c2aac83f4b986501af6e624c0479958102a26d48d9e",
-      "name": {
-        "ar": "3x بريدفاست تشيلز عالية البروتين",
-        "en": "3x Breadfast Chills High Protein"
-      },
-      "price": 469.65,
-      "reason": "new_discount",
-      "sale_price": 234.81,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 50.003,
-      "id": 14368725,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/610372bb5e51b09d8d4e5c2aac83f4b986501af6e624c0479958102a26d48d9e",
-      "name": {
-        "ar": "3x بريدفاست تشيلز عالية البروتين",
-        "en": "3x Breadfast Chills High Protein"
-      },
-      "price": 469.65,
-      "sale_price": 234.81,
-      "stock": 3
-    },
-    "pending": false
-  },
   "17471569": {
     "notified": {
       "discount_percent": 50.0,
@@ -96,62 +68,6 @@
       "price": 320.0,
       "sale_price": 160.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "27595805": {
-    "notified": {
-      "discount_percent": 50.003,
-      "id": 27595805,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/4e5819aaf3f58a70e62bc391d6f2b45e98184885062b3498c5e49f79234cbaa4",
-      "name": {
-        "ar": "3× بريدفاست تشيلز بدون سكر",
-        "en": "3x Breadfast Chills Zero Sugar"
-      },
-      "price": 469.65,
-      "reason": "new_discount",
-      "sale_price": 234.81,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 50.003,
-      "id": 27595805,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/4e5819aaf3f58a70e62bc391d6f2b45e98184885062b3498c5e49f79234cbaa4",
-      "name": {
-        "ar": "3× بريدفاست تشيلز بدون سكر",
-        "en": "3x Breadfast Chills Zero Sugar"
-      },
-      "price": 469.65,
-      "sale_price": 234.81,
-      "stock": 2
-    },
-    "pending": false
-  },
-  "28177884": {
-    "notified": {
-      "discount_percent": 50.003,
-      "id": 28177884,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/3e48ae273136480f409d300988f06de12f09f60a0fbc30ee314b73ba7bb3d37b",
-      "name": {
-        "ar": "بريدفاست تشيلز — تشيزكيك الفراولة + بريدفاست تشيلز — بودينغ الموز",
-        "en": "Breadfast Chills — Strawberry Cheesecake Ice Cream (250mL) + Breadfast Chills — Banana Pudding Ice Cream (250mL)"
-      },
-      "price": 313.1,
-      "reason": "new_discount",
-      "sale_price": 156.54,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 50.003,
-      "id": 28177884,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/3e48ae273136480f409d300988f06de12f09f60a0fbc30ee314b73ba7bb3d37b",
-      "name": {
-        "ar": "بريدفاست تشيلز — تشيزكيك الفراولة + بريدفاست تشيلز — بودينغ الموز",
-        "en": "Breadfast Chills — Strawberry Cheesecake Ice Cream (250mL) + Breadfast Chills — Banana Pudding Ice Cream (250mL)"
-      },
-      "price": 313.1,
-      "sale_price": 156.54,
-      "stock": 2
     },
     "pending": false
   },
