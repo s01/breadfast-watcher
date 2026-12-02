@@ -351,34 +351,6 @@
     },
     "pending": false
   },
-  "44677919": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 44677919,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/975b1186bb126bca5e4d27923876caf4a3d44ea201c9684b831da008804f7922",
-      "name": {
-        "ar": "2x بريدفاست جيلي نباتي حامض بنكهة كولا (150 جم)",
-        "en": "2x Breadfast Gummy Sour Cola (150g)"
-      },
-      "price": 141.4,
-      "reason": "new_discount",
-      "sale_price": 70.7,
-      "stock": 5
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 44677919,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/975b1186bb126bca5e4d27923876caf4a3d44ea201c9684b831da008804f7922",
-      "name": {
-        "ar": "2x بريدفاست جيلي نباتي حامض بنكهة كولا (150 جم)",
-        "en": "2x Breadfast Gummy Sour Cola (150g)"
-      },
-      "price": 141.4,
-      "sale_price": 70.7,
-      "stock": 5
-    },
-    "pending": false
-  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
