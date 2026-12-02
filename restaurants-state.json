@@ -2345,6 +2345,25 @@
     },
     "pending": false
   },
+  "2837:38299": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 51.064,
+      "id": "2837:38299",
+      "image": "https://food-cdn.breadfast.com/1785670675718-d1802079-77a2-430c-bd8a-5b1c719c6a35.png",
+      "merchant_name": "Circle K",
+      "name": {
+        "ar": "عرض الساندوتش",
+        "en": "Sandwich Offer"
+      },
+      "price": 235.0,
+      "sale_price": 115.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "2930:50584": {
     "notified": {
       "_catalogue": "restaurants",
