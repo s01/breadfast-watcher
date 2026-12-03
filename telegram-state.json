@@ -739,34 +739,6 @@
     },
     "pending": false
   },
-  "59748973": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 59748973,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2149724d178bded8bfcda3f8b87f1ce0a2f651ba3b407137a4b757caa2a7ebe3",
-      "name": {
-        "ar": "2x بريدفاست علبة جيلي مشكل حامض (150 جم)",
-        "en": "2x Breadfast Sour Gummy Jar Mixed Flavors (150g)"
-      },
-      "price": 141.4,
-      "reason": "new_discount",
-      "sale_price": 70.7,
-      "stock": 4
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 59748973,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2149724d178bded8bfcda3f8b87f1ce0a2f651ba3b407137a4b757caa2a7ebe3",
-      "name": {
-        "ar": "2x بريدفاست علبة جيلي مشكل حامض (150 جم)",
-        "en": "2x Breadfast Sour Gummy Jar Mixed Flavors (150g)"
-      },
-      "price": 141.4,
-      "sale_price": 70.7,
-      "stock": 4
-    },
-    "pending": false
-  },
   "60673187": {
     "notified": {
       "discount_percent": 50.0,
