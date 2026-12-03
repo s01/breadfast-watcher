@@ -463,34 +463,6 @@
     },
     "pending": false
   },
-  "44677919": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 44677919,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/975b1186bb126bca5e4d27923876caf4a3d44ea201c9684b831da008804f7922",
-      "name": {
-        "ar": "2x بريدفاست جيلي نباتي حامض بنكهة كولا (150 جم)",
-        "en": "2x Breadfast Gummy Sour Cola (150g)"
-      },
-      "price": 141.4,
-      "reason": "new_discount",
-      "sale_price": 70.7,
-      "stock": 5
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 44677919,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/975b1186bb126bca5e4d27923876caf4a3d44ea201c9684b831da008804f7922",
-      "name": {
-        "ar": "2x بريدفاست جيلي نباتي حامض بنكهة كولا (150 جم)",
-        "en": "2x Breadfast Gummy Sour Cola (150g)"
-      },
-      "price": 141.4,
-      "sale_price": 70.7,
-      "stock": 5
-    },
-    "pending": false
-  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
@@ -599,34 +571,6 @@
     },
     "pending": false
   },
-  "54955268": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 54955268,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/115454c55b3b340a84e57a01c4bbd8e79428f7f4c0df9e002e7ef6e6889d7998",
-      "name": {
-        "ar": "4x بريدفاست حلوى النعناع (80 جرام)",
-        "en": "4x Breadfast Mint Candy (80g)"
-      },
-      "price": 256.56,
-      "reason": "new_discount",
-      "sale_price": 128.28,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 54955268,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/115454c55b3b340a84e57a01c4bbd8e79428f7f4c0df9e002e7ef6e6889d7998",
-      "name": {
-        "ar": "4x بريدفاست حلوى النعناع (80 جرام)",
-        "en": "4x Breadfast Mint Candy (80g)"
-      },
-      "price": 256.56,
-      "sale_price": 128.28,
-      "stock": 1
-    },
-    "pending": false
-  },
   "56593081": {
     "notified": {
       "discount_percent": 50.0,
@@ -708,62 +652,6 @@
       "price": 750.0,
       "sale_price": 375.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "59747796": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 59747796,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/590e20e293704872ce696adabd71dae2620b6cf81c6fc6844a7eb7cd6b6a52a2",
-      "name": {
-        "ar": "2x بريدفاست جيلي دبة (150 جرام)",
-        "en": "2x Breadfast Gummy Drops (150g)"
-      },
-      "price": 141.4,
-      "reason": "new_discount",
-      "sale_price": 70.7,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 59747796,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/590e20e293704872ce696adabd71dae2620b6cf81c6fc6844a7eb7cd6b6a52a2",
-      "name": {
-        "ar": "2x بريدفاست جيلي دبة (150 جرام)",
-        "en": "2x Breadfast Gummy Drops (150g)"
-      },
-      "price": 141.4,
-      "sale_price": 70.7,
-      "stock": 3
-    },
-    "pending": false
-  },
-  "59748973": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 59748973,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2149724d178bded8bfcda3f8b87f1ce0a2f651ba3b407137a4b757caa2a7ebe3",
-      "name": {
-        "ar": "2x بريدفاست علبة جيلي مشكل حامض (150 جم)",
-        "en": "2x Breadfast Sour Gummy Jar Mixed Flavors (150g)"
-      },
-      "price": 141.4,
-      "reason": "new_discount",
-      "sale_price": 70.7,
-      "stock": 4
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 59748973,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2149724d178bded8bfcda3f8b87f1ce0a2f651ba3b407137a4b757caa2a7ebe3",
-      "name": {
-        "ar": "2x بريدفاست علبة جيلي مشكل حامض (150 جم)",
-        "en": "2x Breadfast Sour Gummy Jar Mixed Flavors (150g)"
-      },
-      "price": 141.4,
-      "sale_price": 70.7,
-      "stock": 4
     },
     "pending": false
   },
