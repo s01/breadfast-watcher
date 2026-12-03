@@ -135,40 +135,6 @@
     },
     "pending": false
   },
-  "1188:62550": {
-    "notified": {
-      "_catalogue": "restaurants",
-      "base_price_only": false,
-      "discount_percent": 50.0,
-      "id": "1188:62550",
-      "image": "https://food-cdn.breadfast.com/1792649060908-e892aedc-3b8e-4134-bea2-33a30b41e703.png",
-      "merchant_name": "Smoothie Paradise",
-      "name": {
-        "ar": "بان كيك شوكولاتة مع صودا",
-        "en": "Chocolate Pancake with Soda"
-      },
-      "price": 190.0,
-      "reason": "new_discount",
-      "sale_price": 95.0,
-      "stock": 1000
-    },
-    "observed": {
-      "_catalogue": "restaurants",
-      "base_price_only": false,
-      "discount_percent": 50.0,
-      "id": "1188:62550",
-      "image": "https://food-cdn.breadfast.com/1792649060908-e892aedc-3b8e-4134-bea2-33a30b41e703.png",
-      "merchant_name": "Smoothie Paradise",
-      "name": {
-        "ar": "بان كيك شوكولاتة مع صودا",
-        "en": "Chocolate Pancake with Soda"
-      },
-      "price": 190.0,
-      "sale_price": 95.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "1188:62551": {
     "notified": {
       "_catalogue": "restaurants",
@@ -196,40 +162,6 @@
       "name": {
         "ar": "فريسكا شوكولاتة مع ليمون نعناع",
         "en": "Chocolate Fresca with Lemon Mint"
-      },
-      "price": 190.0,
-      "sale_price": 95.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "1188:62552": {
-    "notified": {
-      "_catalogue": "restaurants",
-      "base_price_only": false,
-      "discount_percent": 50.0,
-      "id": "1188:62552",
-      "image": "https://food-cdn.breadfast.com/1792649951121-fc28de09-8c2d-4b80-b887-beb06ad617cb.png",
-      "merchant_name": "Smoothie Paradise",
-      "name": {
-        "ar": "مرزرزة شوكولاتة مع بطيخ",
-        "en": "Chocolate Mrazraza with Watermelon"
-      },
-      "price": 190.0,
-      "reason": "new_discount",
-      "sale_price": 95.0,
-      "stock": 1000
-    },
-    "observed": {
-      "_catalogue": "restaurants",
-      "base_price_only": false,
-      "discount_percent": 50.0,
-      "id": "1188:62552",
-      "image": "https://food-cdn.breadfast.com/1792649951121-fc28de09-8c2d-4b80-b887-beb06ad617cb.png",
-      "merchant_name": "Smoothie Paradise",
-      "name": {
-        "ar": "مرزرزة شوكولاتة مع بطيخ",
-        "en": "Chocolate Mrazraza with Watermelon"
       },
       "price": 190.0,
       "sale_price": 95.0,
