@@ -71,6 +71,34 @@
     },
     "pending": false
   },
+  "29859194": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 29859194,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/21e3ce8ee13175183534841f0fd17c940e404db269093b2d7db4d88f4f24a97a",
+      "name": {
+        "ar": "3x بريدفاست مكسرات مشكلة مملحة و ممحمصة (200 جرام)",
+        "en": "3x Breadfast Salted Deluxe Mixed Nuts (200g)"
+      },
+      "price": 899.64,
+      "reason": "new_discount",
+      "sale_price": 449.82,
+      "stock": 12
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 29859194,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/21e3ce8ee13175183534841f0fd17c940e404db269093b2d7db4d88f4f24a97a",
+      "name": {
+        "ar": "3x بريدفاست مكسرات مشكلة مملحة و ممحمصة (200 جرام)",
+        "en": "3x Breadfast Salted Deluxe Mixed Nuts (200g)"
+      },
+      "price": 899.64,
+      "sale_price": 449.82,
+      "stock": 12
+    },
+    "pending": false
+  },
   "30816853": {
     "notified": {
       "discount_percent": 50.0,
@@ -95,6 +123,62 @@
       },
       "price": 425.0,
       "sale_price": 212.5,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "32293728": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 32293728,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/218bbdbea57ac3e08d83733f4a55613b503d9395a3dead516866ccde37b6d376",
+      "name": {
+        "ar": "4x بريدفاست كاجو ني (180 جم)",
+        "en": "4x Breadfast Raw Cashew (180g)"
+      },
+      "price": 940.0,
+      "reason": "new_discount",
+      "sale_price": 470.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 32293728,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/218bbdbea57ac3e08d83733f4a55613b503d9395a3dead516866ccde37b6d376",
+      "name": {
+        "ar": "4x بريدفاست كاجو ني (180 جم)",
+        "en": "4x Breadfast Raw Cashew (180g)"
+      },
+      "price": 940.0,
+      "sale_price": 470.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "32294200": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 32294200,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f044adcf48981334e52a70c85cea1472a83ac9aae1bbb035a439793dc8e5fbea",
+      "name": {
+        "ar": "3x بريدفاست مكسرات مشكلة بطعم الباربيكيو (200 جرام)",
+        "en": "3x Breadfast Deluxe BBQ Mixed Nuts (200g)"
+      },
+      "price": 885.0,
+      "reason": "new_discount",
+      "sale_price": 442.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 32294200,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f044adcf48981334e52a70c85cea1472a83ac9aae1bbb035a439793dc8e5fbea",
+      "name": {
+        "ar": "3x بريدفاست مكسرات مشكلة بطعم الباربيكيو (200 جرام)",
+        "en": "3x Breadfast Deluxe BBQ Mixed Nuts (200g)"
+      },
+      "price": 885.0,
+      "sale_price": 442.5,
       "stock": 1
     },
     "pending": false
@@ -124,6 +208,62 @@
       "price": 38.0,
       "sale_price": 16.34,
       "stock": 0
+    },
+    "pending": false
+  },
+  "33958163": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 33958163,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c3cefdfbf7a4b68c9398c0833c9e6d1a77a8aea8dfd425a8c5ec189c7fda5b17",
+      "name": {
+        "ar": "3x بريدفاست كاجو مدخن (180 جم)",
+        "en": "3x Breadfast Smoked Cashews (180g)"
+      },
+      "price": 825.0,
+      "reason": "new_discount",
+      "sale_price": 412.5,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 33958163,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c3cefdfbf7a4b68c9398c0833c9e6d1a77a8aea8dfd425a8c5ec189c7fda5b17",
+      "name": {
+        "ar": "3x بريدفاست كاجو مدخن (180 جم)",
+        "en": "3x Breadfast Smoked Cashews (180g)"
+      },
+      "price": 825.0,
+      "sale_price": 412.5,
+      "stock": 4
+    },
+    "pending": false
+  },
+  "34981268": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 34981268,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e80088a9b5868f2a064f87f8b0ce4e3399bfe322921b5aa22ee1ac6932d231e2",
+      "name": {
+        "ar": "3x بريدفاست كاجو باربيكيو (180 جم)",
+        "en": "3x Breadfast BBQ Cashews (180g)"
+      },
+      "price": 825.0,
+      "reason": "new_discount",
+      "sale_price": 412.5,
+      "stock": 5
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 34981268,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e80088a9b5868f2a064f87f8b0ce4e3399bfe322921b5aa22ee1ac6932d231e2",
+      "name": {
+        "ar": "3x بريدفاست كاجو باربيكيو (180 جم)",
+        "en": "3x Breadfast BBQ Cashews (180g)"
+      },
+      "price": 825.0,
+      "sale_price": 412.5,
+      "stock": 5
     },
     "pending": false
   },
@@ -908,6 +1048,174 @@
       "price": 275.0,
       "sale_price": 137.5,
       "stock": 3
+    },
+    "pending": false
+  },
+  "44667186": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44667186,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1146441ead8a0df2fde49f37d4a4055de891b984f879c5744d02bf68965cb970",
+      "name": {
+        "ar": "3x بريدفاست كاجو محمص مملح (180 جم)",
+        "en": "3x Breadfast Roasted Salted Cashews (180g)"
+      },
+      "price": 780.0,
+      "reason": "new_discount",
+      "sale_price": 390.0,
+      "stock": 12
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44667186,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1146441ead8a0df2fde49f37d4a4055de891b984f879c5744d02bf68965cb970",
+      "name": {
+        "ar": "3x بريدفاست كاجو محمص مملح (180 جم)",
+        "en": "3x Breadfast Roasted Salted Cashews (180g)"
+      },
+      "price": 780.0,
+      "sale_price": 390.0,
+      "stock": 12
+    },
+    "pending": false
+  },
+  "44678314": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44678314,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/71e553f4d0462a8b1d4ba8640f2a62787e0962a126cdb0e4583212b61cf9e93f",
+      "name": {
+        "ar": "3x بريدفاست فستق محمص مملح (150 جم)",
+        "en": "3x Breadfast Roasted Salted Pistachios (150g)"
+      },
+      "price": 675.0,
+      "reason": "new_discount",
+      "sale_price": 337.5,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44678314,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/71e553f4d0462a8b1d4ba8640f2a62787e0962a126cdb0e4583212b61cf9e93f",
+      "name": {
+        "ar": "3x بريدفاست فستق محمص مملح (150 جم)",
+        "en": "3x Breadfast Roasted Salted Pistachios (150g)"
+      },
+      "price": 675.0,
+      "sale_price": 337.5,
+      "stock": 4
+    },
+    "pending": false
+  },
+  "44679048": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44679048,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ba906cdbe28bd4b61c33532c384c69a66e11fc8b96404856ed4358fdfeb44c84",
+      "name": {
+        "ar": "3x بريدفاست لوز باربيكيو (175 جم)",
+        "en": "3x Breadfast BBQ Almonds (175g)"
+      },
+      "price": 780.0,
+      "reason": "new_discount",
+      "sale_price": 390.0,
+      "stock": 8
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44679048,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ba906cdbe28bd4b61c33532c384c69a66e11fc8b96404856ed4358fdfeb44c84",
+      "name": {
+        "ar": "3x بريدفاست لوز باربيكيو (175 جم)",
+        "en": "3x Breadfast BBQ Almonds (175g)"
+      },
+      "price": 780.0,
+      "sale_price": 390.0,
+      "stock": 8
+    },
+    "pending": false
+  },
+  "44720340": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44720340,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b1bb016ed77699a0816a89fa1d6dc44c2d8300232f278b51194c7f6e57ab467b",
+      "name": {
+        "ar": "3x بريدفاست لوز مدخن (175جم)",
+        "en": "3x Breadfast Smoked Almonds (175g)"
+      },
+      "price": 795.0,
+      "reason": "new_discount",
+      "sale_price": 397.5,
+      "stock": 7
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44720340,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b1bb016ed77699a0816a89fa1d6dc44c2d8300232f278b51194c7f6e57ab467b",
+      "name": {
+        "ar": "3x بريدفاست لوز مدخن (175جم)",
+        "en": "3x Breadfast Smoked Almonds (175g)"
+      },
+      "price": 795.0,
+      "sale_price": 397.5,
+      "stock": 7
+    },
+    "pending": false
+  },
+  "44736227": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44736227,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9c2cd2eda322226381faf5377f0ef292d74a4d177a16a6cae8c443d759652472",
+      "name": {
+        "ar": "3x بريدفاست ميكس مكسرات مملح (100 جرام)",
+        "en": "3x Breadfast Salted Mixed Nuts (100g)"
+      },
+      "price": 555.0,
+      "reason": "new_discount",
+      "sale_price": 277.5,
+      "stock": 10
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44736227,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9c2cd2eda322226381faf5377f0ef292d74a4d177a16a6cae8c443d759652472",
+      "name": {
+        "ar": "3x بريدفاست ميكس مكسرات مملح (100 جرام)",
+        "en": "3x Breadfast Salted Mixed Nuts (100g)"
+      },
+      "price": 555.0,
+      "sale_price": 277.5,
+      "stock": 10
+    },
+    "pending": false
+  },
+  "45695956": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 45695956,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0f60c42d25ae2ad2681a3ea34f28471e050d50e3e3b093ffd9d06dbc4315a3e5",
+      "name": {
+        "ar": "3x بريدفاست مكسرات مدخنة مشكلة (200 جرام)",
+        "en": "3x Breadfast Deluxe Smoked Mixed Nuts (200g)"
+      },
+      "price": 855.0,
+      "reason": "new_discount",
+      "sale_price": 427.5,
+      "stock": 7
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 45695956,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0f60c42d25ae2ad2681a3ea34f28471e050d50e3e3b093ffd9d06dbc4315a3e5",
+      "name": {
+        "ar": "3x بريدفاست مكسرات مدخنة مشكلة (200 جرام)",
+        "en": "3x Breadfast Deluxe Smoked Mixed Nuts (200g)"
+      },
+      "price": 855.0,
+      "sale_price": 427.5,
+      "stock": 7
     },
     "pending": false
   },
