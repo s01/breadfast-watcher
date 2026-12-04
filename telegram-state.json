@@ -1299,6 +1299,118 @@
     },
     "pending": false
   },
+  "60980870": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 60980870,
+      "image": "https://i.ibb.co/BH9LcWcn/Lip-balm-dragon-fruit.png",
+      "name": {
+        "ar": "فاكاشن أكوا ريبير ليب بالم بالفراولة حماية 30 (15 جرام)",
+        "en": "Vacation Aqua Repair Lip Balm Strawberry SPF 30 (15g)"
+      },
+      "price": 180.0,
+      "reason": "new_discount",
+      "sale_price": 90.0,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 60980870,
+      "image": "https://i.ibb.co/BH9LcWcn/Lip-balm-dragon-fruit.png",
+      "name": {
+        "ar": "فاكاشن أكوا ريبير ليب بالم بالفراولة حماية 30 (15 جرام)",
+        "en": "Vacation Aqua Repair Lip Balm Strawberry SPF 30 (15g)"
+      },
+      "price": 180.0,
+      "sale_price": 90.0,
+      "stock": 11
+    },
+    "pending": false
+  },
+  "60980872": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 60980872,
+      "image": "https://i.ibb.co/G40RDK8S/Lip-balm-coco.jpg",
+      "name": {
+        "ar": "فاكاشن أكوا ريبير ليب بالم دراجون فروت حماية 30 (15 جرام)",
+        "en": "Vacation Aqua Repair Lip Balm Dragon Fruit SPF 30 (15g)"
+      },
+      "price": 180.0,
+      "reason": "new_discount",
+      "sale_price": 90.0,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 60980872,
+      "image": "https://i.ibb.co/G40RDK8S/Lip-balm-coco.jpg",
+      "name": {
+        "ar": "فاكاشن أكوا ريبير ليب بالم دراجون فروت حماية 30 (15 جرام)",
+        "en": "Vacation Aqua Repair Lip Balm Dragon Fruit SPF 30 (15g)"
+      },
+      "price": 180.0,
+      "sale_price": 90.0,
+      "stock": 11
+    },
+    "pending": false
+  },
+  "60980874": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 60980874,
+      "image": "https://i.ibb.co/G40RDK8S/Lip-balm-coco.jpg",
+      "name": {
+        "ar": "فاكاشن أكوا ريبير ليب بالم بالعسل وزبدة الكاكاو حماية +30 (15 جرام)",
+        "en": "Vacation Aqua Repair Lip Balm Honey & Cocoa Butter SPF 30+ (15g)"
+      },
+      "price": 180.0,
+      "reason": "new_discount",
+      "sale_price": 90.0,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 60980874,
+      "image": "https://i.ibb.co/G40RDK8S/Lip-balm-coco.jpg",
+      "name": {
+        "ar": "فاكاشن أكوا ريبير ليب بالم بالعسل وزبدة الكاكاو حماية +30 (15 جرام)",
+        "en": "Vacation Aqua Repair Lip Balm Honey & Cocoa Butter SPF 30+ (15g)"
+      },
+      "price": 180.0,
+      "sale_price": 90.0,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "60980875": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 60980875,
+      "image": "https://i.ibb.co/mCTDnXgP/Lip-balm-pina-colada.jpg",
+      "name": {
+        "ar": "فاكاشن أكوا ريبير ليب بالم بينا كولادا حماية +30 (15 جرام)",
+        "en": "Vacation Aqua Repair Lip Balm Pina Colada SPF 30+ (15g)"
+      },
+      "price": 180.0,
+      "reason": "new_discount",
+      "sale_price": 90.0,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 60980875,
+      "image": "https://i.ibb.co/mCTDnXgP/Lip-balm-pina-colada.jpg",
+      "name": {
+        "ar": "فاكاشن أكوا ريبير ليب بالم بينا كولادا حماية +30 (15 جرام)",
+        "en": "Vacation Aqua Repair Lip Balm Pina Colada SPF 30+ (15g)"
+      },
+      "price": 180.0,
+      "sale_price": 90.0,
+      "stock": 11
+    },
+    "pending": false
+  },
   "60980877": {
     "notified": {
       "discount_percent": 50.0,
