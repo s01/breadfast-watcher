@@ -151,7 +151,7 @@
       },
       "price": 320.0,
       "sale_price": 160.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -603,6 +603,34 @@
     },
     "pending": false
   },
+  "44295633": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295633,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e568957247b60ac21e7c03707caa5b87eb5bf5320862a2b0b1bc4185d230ee94",
+      "name": {
+        "ar": "فاكيشن غسول سيبيو كونترول للوجه (200 مل)",
+        "en": "Vacation Facial Cleansing Sebio Control (200ml)"
+      },
+      "price": 295.0,
+      "reason": "new_discount",
+      "sale_price": 147.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295633,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e568957247b60ac21e7c03707caa5b87eb5bf5320862a2b0b1bc4185d230ee94",
+      "name": {
+        "ar": "فاكيشن غسول سيبيو كونترول للوجه (200 مل)",
+        "en": "Vacation Facial Cleansing Sebio Control (200ml)"
+      },
+      "price": 295.0,
+      "sale_price": 147.5,
+      "stock": 1
+    },
+    "pending": false
+  },
   "44295634": {
     "notified": {
       "discount_percent": 50.0,
@@ -796,6 +824,34 @@
       "price": 275.0,
       "sale_price": 137.5,
       "stock": 3
+    },
+    "pending": false
+  },
+  "44295642": {
+    "notified": {
+      "discount_percent": 64.0,
+      "id": 44295642,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5e82e9f3baa6fed31be45f71c11564c2a17b75592fc0d0f2db6047cdcf834a14",
+      "name": {
+        "ar": "فاكيشن رول أون للتبييض ثلاثي الانتشار ٥٠ مل",
+        "en": "Vacation Triple Diffusion Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 99.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 64.0,
+      "id": 44295642,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5e82e9f3baa6fed31be45f71c11564c2a17b75592fc0d0f2db6047cdcf834a14",
+      "name": {
+        "ar": "فاكيشن رول أون للتبييض ثلاثي الانتشار ٥٠ مل",
+        "en": "Vacation Triple Diffusion Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "sale_price": 99.0,
+      "stock": 1
     },
     "pending": false
   },
