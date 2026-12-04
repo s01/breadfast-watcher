@@ -127,6 +127,930 @@
     },
     "pending": false
   },
+  "44295613": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295613,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c36bd05aaefbd4fb024afbca037981b6327d6e907226fe3717ab73ddc9b0e48f",
+      "name": {
+        "ar": "كابكسي شامبو ٢٥٠ مل",
+        "en": "Capixy Shampoo 250ml"
+      },
+      "price": 320.0,
+      "reason": "new_discount",
+      "sale_price": 160.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295613,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c36bd05aaefbd4fb024afbca037981b6327d6e907226fe3717ab73ddc9b0e48f",
+      "name": {
+        "ar": "كابكسي شامبو ٢٥٠ مل",
+        "en": "Capixy Shampoo 250ml"
+      },
+      "price": 320.0,
+      "sale_price": 160.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "44295614": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295614,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ae434d2317d4f4da73b19f1a31c42f1134708c8734d1d5098a1e7ff231e34435",
+      "name": {
+        "ar": "كابكسي كريم ١٢٠ مل",
+        "en": "Capixy Cream 120ml"
+      },
+      "price": 320.0,
+      "reason": "new_discount",
+      "sale_price": 160.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295614,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ae434d2317d4f4da73b19f1a31c42f1134708c8734d1d5098a1e7ff231e34435",
+      "name": {
+        "ar": "كابكسي كريم ١٢٠ مل",
+        "en": "Capixy Cream 120ml"
+      },
+      "price": 320.0,
+      "sale_price": 160.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "44295615": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295615,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4fa363a6b431b82451d40bdda5123490dacd912d289fea5c110d73f9fe1cba37",
+      "name": {
+        "ar": "كابكسي بخاخ تونك المكثف ١٢٥ مل",
+        "en": "Capixy Intense Tonic Spray 125ml"
+      },
+      "price": 700.0,
+      "reason": "new_discount",
+      "sale_price": 350.0,
+      "stock": 5
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295615,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4fa363a6b431b82451d40bdda5123490dacd912d289fea5c110d73f9fe1cba37",
+      "name": {
+        "ar": "كابكسي بخاخ تونك المكثف ١٢٥ مل",
+        "en": "Capixy Intense Tonic Spray 125ml"
+      },
+      "price": 700.0,
+      "sale_price": 350.0,
+      "stock": 5
+    },
+    "pending": false
+  },
+  "44295617": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295617,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5aa7502ab78a7cfa6c8798e1e053ab2cd1f0bc5f87799ea6bd6691e925c0dc08",
+      "name": {
+        "ar": "كابكسي سيروم علاج الرموش ١٠ مل",
+        "en": "Capixy Lashes Treatment Serum 10ml"
+      },
+      "price": 550.0,
+      "reason": "new_discount",
+      "sale_price": 275.0,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295617,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5aa7502ab78a7cfa6c8798e1e053ab2cd1f0bc5f87799ea6bd6691e925c0dc08",
+      "name": {
+        "ar": "كابكسي سيروم علاج الرموش ١٠ مل",
+        "en": "Capixy Lashes Treatment Serum 10ml"
+      },
+      "price": 550.0,
+      "sale_price": 275.0,
+      "stock": 6
+    },
+    "pending": false
+  },
+  "44295618": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295618,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3f4c9441f55653c56e6a65f51a7bbe1d14de2702532649b3a3b9d3c93f4a39ad",
+      "name": {
+        "ar": "كابكسي بلسم ترطيب الشعر (250 مل)",
+        "en": "Capixy Hair Hydrating Conditioner (250ml)"
+      },
+      "price": 350.0,
+      "reason": "new_discount",
+      "sale_price": 175.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295618,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3f4c9441f55653c56e6a65f51a7bbe1d14de2702532649b3a3b9d3c93f4a39ad",
+      "name": {
+        "ar": "كابكسي بلسم ترطيب الشعر (250 مل)",
+        "en": "Capixy Hair Hydrating Conditioner (250ml)"
+      },
+      "price": 350.0,
+      "sale_price": 175.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "44295619": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295619,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/99e1381ca71008e7f25bb780279090679e9dae2c680da9faefc673d751372f50",
+      "name": {
+        "ar": "كابكسي ماسك الشعر (250 مل)",
+        "en": "Capixy Hair Mask (250ml)"
+      },
+      "price": 450.0,
+      "reason": "new_discount",
+      "sale_price": 225.0,
+      "stock": 5
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295619,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/99e1381ca71008e7f25bb780279090679e9dae2c680da9faefc673d751372f50",
+      "name": {
+        "ar": "كابكسي ماسك الشعر (250 مل)",
+        "en": "Capixy Hair Mask (250ml)"
+      },
+      "price": 450.0,
+      "sale_price": 225.0,
+      "stock": 5
+    },
+    "pending": false
+  },
+  "44295620": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295620,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/29128f7aa5d6158475e22c804b4a1828a8e40587dfc3f63e95a6c70daee240a4",
+      "name": {
+        "ar": "كابكسي سيروم الشعر ١٢٠ مل",
+        "en": "Capixy Hair Serum 120ml"
+      },
+      "price": 475.0,
+      "reason": "new_discount",
+      "sale_price": 237.5,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295620,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/29128f7aa5d6158475e22c804b4a1828a8e40587dfc3f63e95a6c70daee240a4",
+      "name": {
+        "ar": "كابكسي سيروم الشعر ١٢٠ مل",
+        "en": "Capixy Hair Serum 120ml"
+      },
+      "price": 475.0,
+      "sale_price": 237.5,
+      "stock": 6
+    },
+    "pending": false
+  },
+  "44295621": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295621,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ebbfb689a941b44e22c78e295f8281addeb5a25172d8694b9ae62cb08c85f0a4",
+      "name": {
+        "ar": "كابكسي بخاخ تونك",
+        "en": "Capixy Tonic Spray 250ml"
+      },
+      "price": 420.0,
+      "reason": "new_discount",
+      "sale_price": 210.0,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295621,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ebbfb689a941b44e22c78e295f8281addeb5a25172d8694b9ae62cb08c85f0a4",
+      "name": {
+        "ar": "كابكسي بخاخ تونك",
+        "en": "Capixy Tonic Spray 250ml"
+      },
+      "price": 420.0,
+      "sale_price": 210.0,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "44295622": {
+    "notified": {
+      "discount_percent": 70.0,
+      "id": 44295622,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/aff936f34874d3d85c764e98ec97418dbce26e3098b3d119ce0ec2dfbb6bed2a",
+      "name": {
+        "ar": "فاكيشن صن سكرين كريم جل ٦٠ مل",
+        "en": "Vacation Sunscreen Cream Gel 60 ml"
+      },
+      "price": 450.0,
+      "reason": "new_discount",
+      "sale_price": 135.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 70.0,
+      "id": 44295622,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/aff936f34874d3d85c764e98ec97418dbce26e3098b3d119ce0ec2dfbb6bed2a",
+      "name": {
+        "ar": "فاكيشن صن سكرين كريم جل ٦٠ مل",
+        "en": "Vacation Sunscreen Cream Gel 60 ml"
+      },
+      "price": 450.0,
+      "sale_price": 135.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295623": {
+    "notified": {
+      "discount_percent": 65.625,
+      "id": 44295623,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e6b6936a42b3b7bea6d9a6111aafeb1ce9e5efd975a42cf48ebbe480e489e789",
+      "name": {
+        "ar": "فاكيشن صن سكرين شفاف ٣٠ مل",
+        "en": "Vacation Unseen Sunscreen Gel 30ml"
+      },
+      "price": 480.0,
+      "reason": "new_discount",
+      "sale_price": 165.0,
+      "stock": 5
+    },
+    "observed": {
+      "discount_percent": 65.625,
+      "id": 44295623,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e6b6936a42b3b7bea6d9a6111aafeb1ce9e5efd975a42cf48ebbe480e489e789",
+      "name": {
+        "ar": "فاكيشن صن سكرين شفاف ٣٠ مل",
+        "en": "Vacation Unseen Sunscreen Gel 30ml"
+      },
+      "price": 480.0,
+      "sale_price": 165.0,
+      "stock": 5
+    },
+    "pending": false
+  },
+  "44295625": {
+    "notified": {
+      "discount_percent": 96.0,
+      "id": 44295625,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9b5ef456b9f319add7b256327de93563df6aaa6cfab3b851f1d18f0d99acea5c",
+      "name": {
+        "ar": "فاكيشن صن سكرين كريم ٦٠ مل",
+        "en": "Vacation Sunscreen Cream Vitamin E 60 ml"
+      },
+      "price": 350.0,
+      "reason": "new_discount",
+      "sale_price": 14.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 96.0,
+      "id": 44295625,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9b5ef456b9f319add7b256327de93563df6aaa6cfab3b851f1d18f0d99acea5c",
+      "name": {
+        "ar": "فاكيشن صن سكرين كريم ٦٠ مل",
+        "en": "Vacation Sunscreen Cream Vitamin E 60 ml"
+      },
+      "price": 350.0,
+      "sale_price": 14.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295627": {
+    "notified": {
+      "discount_percent": 70.0,
+      "id": 44295627,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1843d45e728f2450e1eaedd7e58484b509df958478a31da559d8d297346b2a5a",
+      "name": {
+        "ar": "فاكيشن صن سكرين لوشن ١٢٠ مل",
+        "en": "Vacation Sunscreen Lotion 120ml"
+      },
+      "price": 450.0,
+      "reason": "new_discount",
+      "sale_price": 135.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 70.0,
+      "id": 44295627,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1843d45e728f2450e1eaedd7e58484b509df958478a31da559d8d297346b2a5a",
+      "name": {
+        "ar": "فاكيشن صن سكرين لوشن ١٢٠ مل",
+        "en": "Vacation Sunscreen Lotion 120ml"
+      },
+      "price": 450.0,
+      "sale_price": 135.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "44295628": {
+    "notified": {
+      "discount_percent": 85.556,
+      "id": 44295628,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/55488a1c7ee755721b5dbbe5265ba8ed1dadc487c01488a5d7db76c94eda3e1d",
+      "name": {
+        "ar": "فاكيشن صن سكرين تنتدد ٥٠ مل",
+        "en": "Vacation Tinted Sunscreen 50 ML"
+      },
+      "price": 450.0,
+      "reason": "new_discount",
+      "sale_price": 65.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 85.556,
+      "id": 44295628,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/55488a1c7ee755721b5dbbe5265ba8ed1dadc487c01488a5d7db76c94eda3e1d",
+      "name": {
+        "ar": "فاكيشن صن سكرين تنتدد ٥٠ مل",
+        "en": "Vacation Tinted Sunscreen 50 ML"
+      },
+      "price": 450.0,
+      "sale_price": 65.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295629": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295629,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6bf0679c5d0e4b9353e944b7a1367022a33759be01561be202a554e250449546",
+      "name": {
+        "ar": "فاكيشن صن سكرين اسبراي ٢٠٠ مل",
+        "en": "Vacation Sunscreen Spray 200ml"
+      },
+      "price": 550.0,
+      "reason": "new_discount",
+      "sale_price": 275.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295629,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6bf0679c5d0e4b9353e944b7a1367022a33759be01561be202a554e250449546",
+      "name": {
+        "ar": "فاكيشن صن سكرين اسبراي ٢٠٠ مل",
+        "en": "Vacation Sunscreen Spray 200ml"
+      },
+      "price": 550.0,
+      "sale_price": 275.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295630": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295630,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0c42ddf76a1c18e906e445a8200b88d815f1c863240e4b7aa9e23a9a25dc6d40",
+      "name": {
+        "ar": "فاكيشن سيبيو كنترول لعلاج حب الشباب (60 مل)",
+        "en": "Vacation Sebio Control Acne Cream (60ml)"
+      },
+      "price": 295.0,
+      "reason": "new_discount",
+      "sale_price": 147.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295630,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0c42ddf76a1c18e906e445a8200b88d815f1c863240e4b7aa9e23a9a25dc6d40",
+      "name": {
+        "ar": "فاكيشن سيبيو كنترول لعلاج حب الشباب (60 مل)",
+        "en": "Vacation Sebio Control Acne Cream (60ml)"
+      },
+      "price": 295.0,
+      "sale_price": 147.5,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "44295631": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295631,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2f95ac9e6b204a6c3b8f67783f996754b3ad85bcfdfc10e4f7e287fe587a6f08",
+      "name": {
+        "ar": "فاكيشن جل لتفتيح البشرة",
+        "en": "Vacation Uni-White Day Gel"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 137.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295631,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2f95ac9e6b204a6c3b8f67783f996754b3ad85bcfdfc10e4f7e287fe587a6f08",
+      "name": {
+        "ar": "فاكيشن جل لتفتيح البشرة",
+        "en": "Vacation Uni-White Day Gel"
+      },
+      "price": 275.0,
+      "sale_price": 137.5,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295632": {
+    "notified": {
+      "discount_percent": 64.0,
+      "id": 44295632,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f23925e27f27cc5d48a792b227effaf44a024923fe85d1dff7152ace0bf9c4d2",
+      "name": {
+        "ar": "فاكيشن كريم الليل لتفتيح البشرة ٦٠ مل",
+        "en": "Vacation Uni-White Night Cream 60ml"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 99.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 64.0,
+      "id": 44295632,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f23925e27f27cc5d48a792b227effaf44a024923fe85d1dff7152ace0bf9c4d2",
+      "name": {
+        "ar": "فاكيشن كريم الليل لتفتيح البشرة ٦٠ مل",
+        "en": "Vacation Uni-White Night Cream 60ml"
+      },
+      "price": 275.0,
+      "sale_price": 99.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "44295634": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295634,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/aa43725ffdc77bf53b38ce1b720e67459a1f0c39ad8b66c641a32799f9b64fc4",
+      "name": {
+        "ar": "فاكيشن غسول الفوم لتفتيح الوجه ٢٠٠ مل",
+        "en": "Vacation Whitening Facial Cleansing Foam 200ml"
+      },
+      "price": 345.0,
+      "reason": "new_discount",
+      "sale_price": 172.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295634,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/aa43725ffdc77bf53b38ce1b720e67459a1f0c39ad8b66c641a32799f9b64fc4",
+      "name": {
+        "ar": "فاكيشن غسول الفوم لتفتيح الوجه ٢٠٠ مل",
+        "en": "Vacation Whitening Facial Cleansing Foam 200ml"
+      },
+      "price": 345.0,
+      "sale_price": 172.5,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295635": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295635,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/76b9f27f72523f241856f1631691d90df96544e5aba392e1eb786c2f843ff10a",
+      "name": {
+        "ar": "فاكيشن سيروم نياسيناميد (10٪ + زنك PCA) ٣٠ مل",
+        "en": "Vacation Niacinamide Serum 30 ml"
+      },
+      "price": 475.0,
+      "reason": "new_discount",
+      "sale_price": 237.5,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295635,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/76b9f27f72523f241856f1631691d90df96544e5aba392e1eb786c2f843ff10a",
+      "name": {
+        "ar": "فاكيشن سيروم نياسيناميد (10٪ + زنك PCA) ٣٠ مل",
+        "en": "Vacation Niacinamide Serum 30 ml"
+      },
+      "price": 475.0,
+      "sale_price": 237.5,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "44295636": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295636,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1c64c830f69e15d4a2054421ab11caa2fd0be2300c18a80408e7161acca1b798",
+      "name": {
+        "ar": "فاكيشن سيروم الريتينول 1٪ ٣٠ مل",
+        "en": "Vacation Retinol Serum 1% 30 ml"
+      },
+      "price": 550.0,
+      "reason": "new_discount",
+      "sale_price": 275.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295636,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1c64c830f69e15d4a2054421ab11caa2fd0be2300c18a80408e7161acca1b798",
+      "name": {
+        "ar": "فاكيشن سيروم الريتينول 1٪ ٣٠ مل",
+        "en": "Vacation Retinol Serum 1% 30 ml"
+      },
+      "price": 550.0,
+      "sale_price": 275.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295637": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295637,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4a661aeb563de623d96b20976ad70225dfdd721786f32b15b32dfd2a8c8ef4ee",
+      "name": {
+        "ar": "فاكيشن سيروم فيتامين سي 10٪ ٣٠ مل",
+        "en": "Vacation Vitamin C 10% 30 ml"
+      },
+      "price": 475.0,
+      "reason": "new_discount",
+      "sale_price": 237.5,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295637,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4a661aeb563de623d96b20976ad70225dfdd721786f32b15b32dfd2a8c8ef4ee",
+      "name": {
+        "ar": "فاكيشن سيروم فيتامين سي 10٪ ٣٠ مل",
+        "en": "Vacation Vitamin C 10% 30 ml"
+      },
+      "price": 475.0,
+      "sale_price": 237.5,
+      "stock": 6
+    },
+    "pending": false
+  },
+  "44295638": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295638,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/098a7708f4f03535a5a2e11b1726eb14a0c16755a69def4b9784db12d64432e6",
+      "name": {
+        "ar": "فاكيشن سيروم الهيالورونيك 3٪ ٣٠ مل",
+        "en": "Vacation Hyaluronic Acid Serum 3% 30 ml"
+      },
+      "price": 550.0,
+      "reason": "new_discount",
+      "sale_price": 275.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295638,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/098a7708f4f03535a5a2e11b1726eb14a0c16755a69def4b9784db12d64432e6",
+      "name": {
+        "ar": "فاكيشن سيروم الهيالورونيك 3٪ ٣٠ مل",
+        "en": "Vacation Hyaluronic Acid Serum 3% 30 ml"
+      },
+      "price": 550.0,
+      "sale_price": 275.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "44295639": {
+    "notified": {
+      "discount_percent": 64.0,
+      "id": 44295639,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ce623586f3731c2d218ecff7debf82987604f2f2d2755c9846895f61cbdb0ef3",
+      "name": {
+        "ar": "فاكيشن رول أون الأصلي بدون رائحة ٥٠ مل",
+        "en": "Vacation Original Unscented Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 99.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 64.0,
+      "id": 44295639,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ce623586f3731c2d218ecff7debf82987604f2f2d2755c9846895f61cbdb0ef3",
+      "name": {
+        "ar": "فاكيشن رول أون الأصلي بدون رائحة ٥٠ مل",
+        "en": "Vacation Original Unscented Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "sale_price": 99.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "44295641": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295641,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1a39be94adf4a6da2ca207f186785634294efcc871700fd0d577835d988d4371",
+      "name": {
+        "ar": "فاكيشن رول أون فرنسي ٥٠ مل",
+        "en": "Vacation French Lust Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 137.5,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295641,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1a39be94adf4a6da2ca207f186785634294efcc871700fd0d577835d988d4371",
+      "name": {
+        "ar": "فاكيشن رول أون فرنسي ٥٠ مل",
+        "en": "Vacation French Lust Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "sale_price": 137.5,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "44295643": {
+    "notified": {
+      "discount_percent": 89.091,
+      "id": 44295643,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c1120f748cf4c531b54e07af3032b83a0a58b9988ce3b235378f1c378071f376",
+      "name": {
+        "ar": "فاكيشن رول أون بالعسل والحليب ٥٠ مل",
+        "en": "Vacation Honey & Milk Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 30.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 89.091,
+      "id": 44295643,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c1120f748cf4c531b54e07af3032b83a0a58b9988ce3b235378f1c378071f376",
+      "name": {
+        "ar": "فاكيشن رول أون بالعسل والحليب ٥٠ مل",
+        "en": "Vacation Honey & Milk Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "sale_price": 30.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "44295645": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295645,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ed3db779d39bdf9c8e46964fa1686ffb05eb580888828210a4f4bb0e2c1d2651",
+      "name": {
+        "ar": "فاكيشن رول أون برائحة الورد ٥٠ مل",
+        "en": "Vacation Pearl Rose Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 137.5,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295645,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ed3db779d39bdf9c8e46964fa1686ffb05eb580888828210a4f4bb0e2c1d2651",
+      "name": {
+        "ar": "فاكيشن رول أون برائحة الورد ٥٠ مل",
+        "en": "Vacation Pearl Rose Whitening Deodorant 50 ml"
+      },
+      "price": 275.0,
+      "sale_price": 137.5,
+      "stock": 4
+    },
+    "pending": false
+  },
+  "44295646": {
+    "notified": {
+      "discount_percent": 64.0,
+      "id": 44295646,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2677b4b05afd1bc5472f393af438e54d89003f6b0cbcdd251dadff1fe1ff85e3",
+      "name": {
+        "ar": "(فاكيشن رول أون برائحة العود العربي( ٥٠ مل",
+        "en": "Vacation Arabian Oud Whitening Deodorant (50ml)"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 99.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 64.0,
+      "id": 44295646,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2677b4b05afd1bc5472f393af438e54d89003f6b0cbcdd251dadff1fe1ff85e3",
+      "name": {
+        "ar": "(فاكيشن رول أون برائحة العود العربي( ٥٠ مل",
+        "en": "Vacation Arabian Oud Whitening Deodorant (50ml)"
+      },
+      "price": 275.0,
+      "sale_price": 99.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44295650": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44295650,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3c11bb51625ada7b04549b5bb8932e184903e1c131cf6726b17a5d8553af4746",
+      "name": {
+        "ar": "(سورالون هيدرا كريم جل ( ١٠٠ مل",
+        "en": "Soralone Hydra Cream Gel (100ml)"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 137.5,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44295650,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3c11bb51625ada7b04549b5bb8932e184903e1c131cf6726b17a5d8553af4746",
+      "name": {
+        "ar": "(سورالون هيدرا كريم جل ( ١٠٠ مل",
+        "en": "Soralone Hydra Cream Gel (100ml)"
+      },
+      "price": 275.0,
+      "sale_price": 137.5,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "51881739": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 51881739,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/daf3c1f222df7dfa638763e926821c46161d624d55722d74e6e6349738c56895",
+      "name": {
+        "ar": "كابيكسي زيت الشعر (30 مل)",
+        "en": "Capixy Hair Oil Elixir (30ml)"
+      },
+      "price": 750.0,
+      "reason": "new_discount",
+      "sale_price": 375.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 51881739,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/daf3c1f222df7dfa638763e926821c46161d624d55722d74e6e6349738c56895",
+      "name": {
+        "ar": "كابيكسي زيت الشعر (30 مل)",
+        "en": "Capixy Hair Oil Elixir (30ml)"
+      },
+      "price": 750.0,
+      "sale_price": 375.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "51881740": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 51881740,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/46a78f25622030d3e2d8ec7717127727655006935a8b1e7204a0168aefd2eabf",
+      "name": {
+        "ar": "سورالون بخاخ سيكا (100 مل)",
+        "en": "Soralone Cica Spray (100ml)"
+      },
+      "price": 475.0,
+      "reason": "new_discount",
+      "sale_price": 237.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 51881740,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/46a78f25622030d3e2d8ec7717127727655006935a8b1e7204a0168aefd2eabf",
+      "name": {
+        "ar": "سورالون بخاخ سيكا (100 مل)",
+        "en": "Soralone Cica Spray (100ml)"
+      },
+      "price": 475.0,
+      "sale_price": 237.5,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "51881796": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 51881796,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6de0e7f3bcd3157483dc73fa08535ac8453c180b4fa7ceec388f8d1a9123c5fd",
+      "name": {
+        "ar": "فاكيشن غسول حليبي لإصلاح البشرة (200 مل)",
+        "en": "Vacation Aqua-Repair Milky Cleanser (200ml)"
+      },
+      "price": 295.0,
+      "reason": "new_discount",
+      "sale_price": 147.5,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 51881796,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6de0e7f3bcd3157483dc73fa08535ac8453c180b4fa7ceec388f8d1a9123c5fd",
+      "name": {
+        "ar": "فاكيشن غسول حليبي لإصلاح البشرة (200 مل)",
+        "en": "Vacation Aqua-Repair Milky Cleanser (200ml)"
+      },
+      "price": 295.0,
+      "sale_price": 147.5,
+      "stock": 11
+    },
+    "pending": false
+  },
+  "51881797": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 51881797,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4889221df687abec768ace7d858a24a5aa63bfb3e43076d6ab4842eca9883094",
+      "name": {
+        "ar": "فاكيشن سيروم أرجيريلين 10% (30 مل)",
+        "en": "Vacation Argireline Serum 10% (30ml)"
+      },
+      "price": 550.0,
+      "reason": "new_discount",
+      "sale_price": 275.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 51881797,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4889221df687abec768ace7d858a24a5aa63bfb3e43076d6ab4842eca9883094",
+      "name": {
+        "ar": "فاكيشن سيروم أرجيريلين 10% (30 مل)",
+        "en": "Vacation Argireline Serum 10% (30ml)"
+      },
+      "price": 550.0,
+      "sale_price": 275.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "51881798": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 51881798,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/7c84bd1ef31a58515b53bebc386454bc3f6f8e7226370f992c4f028eaa731607",
+      "name": {
+        "ar": "فاكيشن سيروم الكافيين 5% (30 مل)",
+        "en": "Vacation Caffeine Serum 5% (30ml)"
+      },
+      "price": 475.0,
+      "reason": "new_discount",
+      "sale_price": 237.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 51881798,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/7c84bd1ef31a58515b53bebc386454bc3f6f8e7226370f992c4f028eaa731607",
+      "name": {
+        "ar": "فاكيشن سيروم الكافيين 5% (30 مل)",
+        "en": "Vacation Caffeine Serum 5% (30ml)"
+      },
+      "price": 475.0,
+      "sale_price": 237.5,
+      "stock": 1
+    },
+    "pending": false
+  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
@@ -319,6 +1243,34 @@
     },
     "pending": false
   },
+  "57050907": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 57050907,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b8a0ab8680b8c6cea8b18460286b3bbfd818b73c92bf6a845ce6ae0fac61f4a9",
+      "name": {
+        "ar": "فاكيشن تونر سيبيو-كونترول للبشرة (200 مل)",
+        "en": "Vacation Sebio Control Skin Essence Toner (200ml)"
+      },
+      "price": 340.0,
+      "reason": "new_discount",
+      "sale_price": 170.0,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 57050907,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b8a0ab8680b8c6cea8b18460286b3bbfd818b73c92bf6a845ce6ae0fac61f4a9",
+      "name": {
+        "ar": "فاكيشن تونر سيبيو-كونترول للبشرة (200 مل)",
+        "en": "Vacation Sebio Control Skin Essence Toner (200ml)"
+      },
+      "price": 340.0,
+      "sale_price": 170.0,
+      "stock": 3
+    },
+    "pending": false
+  },
   "60673187": {
     "notified": {
       "discount_percent": 50.0,
@@ -344,6 +1296,34 @@
       "price": 156.0,
       "sale_price": 78.0,
       "stock": 1
+    },
+    "pending": false
+  },
+  "60980877": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 60980877,
+      "image": "https://i.ibb.co/fdTsSqTP/Untitled-design-18.png",
+      "name": {
+        "ar": "فاكاشن جلايكوليك أسيد سيروم +NAD (30 مل)",
+        "en": "Vacation Glycolic Acid Serum NAD+ (30ml)"
+      },
+      "price": 375.0,
+      "reason": "new_discount",
+      "sale_price": 187.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 60980877,
+      "image": "https://i.ibb.co/fdTsSqTP/Untitled-design-18.png",
+      "name": {
+        "ar": "فاكاشن جلايكوليك أسيد سيروم +NAD (30 مل)",
+        "en": "Vacation Glycolic Acid Serum NAD+ (30ml)"
+      },
+      "price": 375.0,
+      "sale_price": 187.5,
+      "stock": 2
     },
     "pending": false
   },
@@ -391,6 +1371,34 @@
     },
     "pending": false
   },
+  "63537526": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 63537526,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3f982527cf7fb5575a238320e36242f5289d228b0e601d7742635c0d027c027b",
+      "name": {
+        "ar": "فاكشن بخاخ مزيل عرق آيسي سيج (200 مل)",
+        "en": "Vacation Icy Sage Deodorant Spray (200ml)"
+      },
+      "price": 275.0,
+      "reason": "new_discount",
+      "sale_price": 137.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 63537526,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3f982527cf7fb5575a238320e36242f5289d228b0e601d7742635c0d027c027b",
+      "name": {
+        "ar": "فاكشن بخاخ مزيل عرق آيسي سيج (200 مل)",
+        "en": "Vacation Icy Sage Deodorant Spray (200ml)"
+      },
+      "price": 275.0,
+      "sale_price": 137.5,
+      "stock": 1
+    },
+    "pending": false
+  },
   "64499108": {
     "notified": {
       "discount_percent": 50.0,
@@ -419,6 +1427,34 @@
     },
     "pending": false
   },
+  "64566317": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 64566317,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/970d8365ac34316e96bab1829a022f1e7c6815c8df44496e8a27e99b885c908b",
+      "name": {
+        "ar": "كابيكسي بخاخ سيروم مضاد للقشرة (120 مل)",
+        "en": "Capixy Anti-Dandruff Serum Spray (120ml)"
+      },
+      "price": 375.0,
+      "reason": "new_discount",
+      "sale_price": 187.5,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 64566317,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/970d8365ac34316e96bab1829a022f1e7c6815c8df44496e8a27e99b885c908b",
+      "name": {
+        "ar": "كابيكسي بخاخ سيروم مضاد للقشرة (120 مل)",
+        "en": "Capixy Anti-Dandruff Serum Spray (120ml)"
+      },
+      "price": 375.0,
+      "sale_price": 187.5,
+      "stock": 3
+    },
+    "pending": false
+  },
   "65195625": {
     "notified": {
       "discount_percent": 50.303,
@@ -444,6 +1480,146 @@
       "price": 165.0,
       "sale_price": 82.0,
       "stock": 3
+    },
+    "pending": false
+  },
+  "65670995": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 65670995,
+      "image": "https://i.ibb.co/p6cpTT8P/Advanced-cond.png",
+      "name": {
+        "ar": "كابيكسي بلسم أدفانس ريبير (250 مل)",
+        "en": "Capixy Advance Repair Conditioner (250ml)"
+      },
+      "price": 350.0,
+      "reason": "new_discount",
+      "sale_price": 175.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 65670995,
+      "image": "https://i.ibb.co/p6cpTT8P/Advanced-cond.png",
+      "name": {
+        "ar": "كابيكسي بلسم أدفانس ريبير (250 مل)",
+        "en": "Capixy Advance Repair Conditioner (250ml)"
+      },
+      "price": 350.0,
+      "sale_price": 175.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "65670996": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 65670996,
+      "image": "https://i.ibb.co/Jj4t8J2L/Advanced-hair-mask.png",
+      "name": {
+        "ar": "كابيكسي ماسك شعر أدفانس ريبير يترك على الشعر (250 مل)",
+        "en": "Capixy Advance Repair Leave-In Hair Mask (250ml)"
+      },
+      "price": 450.0,
+      "reason": "new_discount",
+      "sale_price": 225.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 65670996,
+      "image": "https://i.ibb.co/Jj4t8J2L/Advanced-hair-mask.png",
+      "name": {
+        "ar": "كابيكسي ماسك شعر أدفانس ريبير يترك على الشعر (250 مل)",
+        "en": "Capixy Advance Repair Leave-In Hair Mask (250ml)"
+      },
+      "price": 450.0,
+      "sale_price": 225.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "65670997": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 65670997,
+      "image": "https://i.ibb.co/Swb0BBxf/Anti-dandruff-shampoo.png",
+      "name": {
+        "ar": "كابيكسي شامبو مضاد للقشرة (250 مل)",
+        "en": "Capixy Anti-Dandruff Hair Shampoo (250ml)"
+      },
+      "price": 320.0,
+      "reason": "new_discount",
+      "sale_price": 160.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 65670997,
+      "image": "https://i.ibb.co/Swb0BBxf/Anti-dandruff-shampoo.png",
+      "name": {
+        "ar": "كابيكسي شامبو مضاد للقشرة (250 مل)",
+        "en": "Capixy Anti-Dandruff Hair Shampoo (250ml)"
+      },
+      "price": 320.0,
+      "sale_price": 160.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "65670999": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 65670999,
+      "image": "https://i.ibb.co/DgK9JgrW/Anti-dandruff-hair-cond.png",
+      "name": {
+        "ar": "كابيكسي بلسم مضاد للقشرة (250 مل)",
+        "en": "Capixy Anti-Dandruff Hair Conditioner (250ml)"
+      },
+      "price": 350.0,
+      "reason": "new_discount",
+      "sale_price": 175.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 65670999,
+      "image": "https://i.ibb.co/DgK9JgrW/Anti-dandruff-hair-cond.png",
+      "name": {
+        "ar": "كابيكسي بلسم مضاد للقشرة (250 مل)",
+        "en": "Capixy Anti-Dandruff Hair Conditioner (250ml)"
+      },
+      "price": 350.0,
+      "sale_price": 175.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "65671003": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 65671003,
+      "image": "https://i.ibb.co/vxXhvYt7/Jelly-eye-cream-2.png",
+      "name": {
+        "ar": "فاكيشن كريم جيلي مضاد للتجاعيد وعلامات التقدم في السن (60 جم)",
+        "en": "Vacation Wrinkleless Anti-Aging Jelly Cream (60g)"
+      },
+      "price": 395.0,
+      "reason": "new_discount",
+      "sale_price": 197.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 65671003,
+      "image": "https://i.ibb.co/vxXhvYt7/Jelly-eye-cream-2.png",
+      "name": {
+        "ar": "فاكيشن كريم جيلي مضاد للتجاعيد وعلامات التقدم في السن (60 جم)",
+        "en": "Vacation Wrinkleless Anti-Aging Jelly Cream (60g)"
+      },
+      "price": 395.0,
+      "sale_price": 197.5,
+      "stock": 2
     },
     "pending": false
   },
