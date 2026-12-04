@@ -27,6 +27,34 @@
     },
     "pending": false
   },
+  "21728413": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 21728413,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/06/WhatsApp-Image-2024-06-09-at-12.41.45_38b629c2.jpg",
+      "name": {
+        "ar": "Max Factor Facefinity Powder Blush 50 Sunkissed Rose",
+        "en": "Max Factor Facefinity Powder Blush 50 Sunkissed Rose"
+      },
+      "price": 650.0,
+      "reason": "new_discount",
+      "sale_price": 325.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 21728413,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/06/WhatsApp-Image-2024-06-09-at-12.41.45_38b629c2.jpg",
+      "name": {
+        "ar": "Max Factor Facefinity Powder Blush 50 Sunkissed Rose",
+        "en": "Max Factor Facefinity Powder Blush 50 Sunkissed Rose"
+      },
+      "price": 650.0,
+      "sale_price": 325.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "21728608": {
     "notified": null,
     "observed": {
