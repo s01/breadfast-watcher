@@ -179,7 +179,7 @@
       },
       "price": 320.0,
       "sale_price": 160.0,
-      "stock": 0
+      "stock": 3
     },
     "pending": false
   },
@@ -207,7 +207,7 @@
       },
       "price": 320.0,
       "sale_price": 160.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -235,7 +235,7 @@
       },
       "price": 700.0,
       "sale_price": 350.0,
-      "stock": 4
+      "stock": 5
     },
     "pending": false
   },
@@ -319,7 +319,7 @@
       },
       "price": 450.0,
       "sale_price": 225.0,
-      "stock": 2
+      "stock": 5
     },
     "pending": false
   },
@@ -347,7 +347,7 @@
       },
       "price": 475.0,
       "sale_price": 237.5,
-      "stock": 4
+      "stock": 6
     },
     "pending": false
   },
@@ -403,7 +403,7 @@
       },
       "price": 450.0,
       "sale_price": 135.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -515,7 +515,7 @@
       },
       "price": 450.0,
       "sale_price": 65.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -571,7 +571,7 @@
       },
       "price": 295.0,
       "sale_price": 147.5,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -627,7 +627,7 @@
       },
       "price": 275.0,
       "sale_price": 99.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -795,7 +795,7 @@
       },
       "price": 550.0,
       "sale_price": 275.0,
-      "stock": 1
+      "stock": 2
     },
     "pending": false
   },
@@ -879,7 +879,7 @@
       },
       "price": 275.0,
       "sale_price": 99.0,
-      "stock": 1
+      "stock": 2
     },
     "pending": false
   },
@@ -907,7 +907,7 @@
       },
       "price": 275.0,
       "sale_price": 30.0,
-      "stock": 0
+      "stock": 2
     },
     "pending": false
   },
@@ -991,7 +991,7 @@
       },
       "price": 275.0,
       "sale_price": 137.5,
-      "stock": 2
+      "stock": 3
     },
     "pending": false
   },
@@ -1675,7 +1675,7 @@
       },
       "price": 375.0,
       "sale_price": 187.5,
-      "stock": 2
+      "stock": 3
     },
     "pending": false
   },
@@ -1731,7 +1731,7 @@
       },
       "price": 350.0,
       "sale_price": 175.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -1759,7 +1759,7 @@
       },
       "price": 450.0,
       "sale_price": 225.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -1815,7 +1815,7 @@
       },
       "price": 350.0,
       "sale_price": 175.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -1843,7 +1843,7 @@
       },
       "price": 395.0,
       "sale_price": 197.5,
-      "stock": 0
+      "stock": 2
     },
     "pending": false
   },
