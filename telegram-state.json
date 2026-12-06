@@ -127,6 +127,34 @@
     },
     "pending": false
   },
+  "32261019": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 32261019,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b8a189921243dcf0938d63e001d464ae7af69fcfff795fc6d17f24a8f4e02545",
+      "name": {
+        "ar": "بنش! مايونيز بيري بيري (250 مل)",
+        "en": "Punch! Peri Peri Mayonnaise (250ml)"
+      },
+      "price": 77.0,
+      "reason": "new_discount",
+      "sale_price": 38.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 32261019,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b8a189921243dcf0938d63e001d464ae7af69fcfff795fc6d17f24a8f4e02545",
+      "name": {
+        "ar": "بنش! مايونيز بيري بيري (250 مل)",
+        "en": "Punch! Peri Peri Mayonnaise (250ml)"
+      },
+      "price": 77.0,
+      "sale_price": 38.5,
+      "stock": 2
+    },
+    "pending": false
+  },
   "32886466": {
     "notified": {
       "discount_percent": 53.846,
@@ -403,34 +431,6 @@
     },
     "pending": false
   },
-  "61718217": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 61718217,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/0708a41fc21dff39eda3eadffd0c56c3df3618b16e96fc1c10350ddeba2ac4fd",
-      "name": {
-        "ar": "ستورمر سلطة تونة مكسيكية (160 جم)",
-        "en": "Isstormur Mexican Tuna Salad (160g)"
-      },
-      "price": 159.0,
-      "reason": "new_discount",
-      "sale_price": 79.5,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 61718217,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/0708a41fc21dff39eda3eadffd0c56c3df3618b16e96fc1c10350ddeba2ac4fd",
-      "name": {
-        "ar": "ستورمر سلطة تونة مكسيكية (160 جم)",
-        "en": "Isstormur Mexican Tuna Salad (160g)"
-      },
-      "price": 159.0,
-      "sale_price": 79.5,
-      "stock": 2
-    },
-    "pending": false
-  },
   "6201984": {
     "notified": {
       "discount_percent": 50.0,
@@ -472,6 +472,34 @@
       "price": 299.0,
       "sale_price": 149.5,
       "stock": 0
+    },
+    "pending": false
+  },
+  "63876784": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 63876784,
+      "image": "https://i.ibb.co/5WsXVzpQ/6223004092497.png",
+      "name": {
+        "ar": "ريتش لاند زيتون أخضر كامل (650جم)",
+        "en": "RichLand Whole Green Olives (650gm)"
+      },
+      "price": 91.5,
+      "reason": "new_discount",
+      "sale_price": 45.75,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 63876784,
+      "image": "https://i.ibb.co/5WsXVzpQ/6223004092497.png",
+      "name": {
+        "ar": "ريتش لاند زيتون أخضر كامل (650جم)",
+        "en": "RichLand Whole Green Olives (650gm)"
+      },
+      "price": 91.5,
+      "sale_price": 45.75,
+      "stock": 2
     },
     "pending": false
   },
