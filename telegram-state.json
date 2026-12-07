@@ -207,7 +207,7 @@
       },
       "price": 320.0,
       "sale_price": 160.0,
-      "stock": 2
+      "stock": 3
     },
     "pending": false
   },
@@ -1563,6 +1563,34 @@
       },
       "price": 350.0,
       "sale_price": 175.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "65670996": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 65670996,
+      "image": "https://i.ibb.co/Jj4t8J2L/Advanced-hair-mask.png",
+      "name": {
+        "ar": "كابيكسي ماسك شعر أدفانس ريبير يترك على الشعر (250 مل)",
+        "en": "Capixy Advance Repair Leave-In Hair Mask (250ml)"
+      },
+      "price": 450.0,
+      "reason": "new_discount",
+      "sale_price": 225.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 65670996,
+      "image": "https://i.ibb.co/Jj4t8J2L/Advanced-hair-mask.png",
+      "name": {
+        "ar": "كابيكسي ماسك شعر أدفانس ريبير يترك على الشعر (250 مل)",
+        "en": "Capixy Advance Repair Leave-In Hair Mask (250ml)"
+      },
+      "price": 450.0,
+      "sale_price": 225.0,
       "stock": 1
     },
     "pending": false
