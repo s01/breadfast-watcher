@@ -699,6 +699,34 @@
     },
     "pending": false
   },
+  "63876784": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 63876784,
+      "image": "https://i.ibb.co/5WsXVzpQ/6223004092497.png",
+      "name": {
+        "ar": "ريتش لاند زيتون أخضر كامل (650جم)",
+        "en": "RichLand Whole Green Olives (650gm)"
+      },
+      "price": 91.5,
+      "reason": "new_discount",
+      "sale_price": 45.75,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 63876784,
+      "image": "https://i.ibb.co/5WsXVzpQ/6223004092497.png",
+      "name": {
+        "ar": "ريتش لاند زيتون أخضر كامل (650جم)",
+        "en": "RichLand Whole Green Olives (650gm)"
+      },
+      "price": 91.5,
+      "sale_price": 45.75,
+      "stock": 3
+    },
+    "pending": false
+  },
   "64499108": {
     "notified": {
       "discount_percent": 50.0,
