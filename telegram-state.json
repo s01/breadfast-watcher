@@ -211,6 +211,34 @@
     },
     "pending": false
   },
+  "41619158": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 41619158,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/fe7e5e53be504209901df5d3e1ecfdb64a1ef6fbc839b0c35f0c2a8aab57324c",
+      "name": {
+        "ar": "فشار بالكراميل من بريدفاست (١٥٠ غرامًا)",
+        "en": "Breadfast Caramel Popcorn Bucket (150g)"
+      },
+      "price": 143.0,
+      "reason": "new_discount",
+      "sale_price": 71.5,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 41619158,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/fe7e5e53be504209901df5d3e1ecfdb64a1ef6fbc839b0c35f0c2a8aab57324c",
+      "name": {
+        "ar": "فشار بالكراميل من بريدفاست (١٥٠ غرامًا)",
+        "en": "Breadfast Caramel Popcorn Bucket (150g)"
+      },
+      "price": 143.0,
+      "sale_price": 71.5,
+      "stock": 6
+    },
+    "pending": false
+  },
   "44295613": {
     "notified": {
       "discount_percent": 50.0,
@@ -1327,6 +1355,34 @@
     },
     "pending": false
   },
+  "57895511": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 57895511,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f7764325a90fffa17e1887e337e5f668df951a807b833801722383722306bb97",
+      "name": {
+        "ar": "فشار بالكراميل من بريدفاست (270 غرامًا)",
+        "en": "Breadfast Caramel Popcorn Bucket (270g)"
+      },
+      "price": 175.0,
+      "reason": "new_discount",
+      "sale_price": 87.5,
+      "stock": 10
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 57895511,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f7764325a90fffa17e1887e337e5f668df951a807b833801722383722306bb97",
+      "name": {
+        "ar": "فشار بالكراميل من بريدفاست (270 غرامًا)",
+        "en": "Breadfast Caramel Popcorn Bucket (270g)"
+      },
+      "price": 175.0,
+      "sale_price": 87.5,
+      "stock": 10
+    },
+    "pending": false
+  },
   "60673187": {
     "notified": {
       "discount_percent": 50.0,
@@ -1592,6 +1648,90 @@
       "price": 375.0,
       "sale_price": 187.5,
       "stock": 3
+    },
+    "pending": false
+  },
+  "65195622": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 65195622,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d9085b50663b1ab76ce74e12404797f8cb4bf2312969a7c738e5c6b1894a73eb",
+      "name": {
+        "ar": "فشار تشيلي مانجو من بريدفاست (١١٠ غرامًا)",
+        "en": "Breadfast Chili Mango Popcorn Bucket (110g)"
+      },
+      "price": 165.0,
+      "reason": "new_discount",
+      "sale_price": 82.5,
+      "stock": 8
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 65195622,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d9085b50663b1ab76ce74e12404797f8cb4bf2312969a7c738e5c6b1894a73eb",
+      "name": {
+        "ar": "فشار تشيلي مانجو من بريدفاست (١١٠ غرامًا)",
+        "en": "Breadfast Chili Mango Popcorn Bucket (110g)"
+      },
+      "price": 165.0,
+      "sale_price": 82.5,
+      "stock": 8
+    },
+    "pending": false
+  },
+  "65195624": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 65195624,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1c2bc1534ed58f32bf0dced69ac231b34e01c20c5cd2cdadfddc025e7c32ba04",
+      "name": {
+        "ar": "فشار حار جدًا من بريدفاست (١٢٠ غرامًا)",
+        "en": "Breadfast Fiery Hot Popcorn Bucket (120g)"
+      },
+      "price": 165.0,
+      "reason": "new_discount",
+      "sale_price": 82.5,
+      "stock": 7
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 65195624,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1c2bc1534ed58f32bf0dced69ac231b34e01c20c5cd2cdadfddc025e7c32ba04",
+      "name": {
+        "ar": "فشار حار جدًا من بريدفاست (١٢٠ غرامًا)",
+        "en": "Breadfast Fiery Hot Popcorn Bucket (120g)"
+      },
+      "price": 165.0,
+      "sale_price": 82.5,
+      "stock": 7
+    },
+    "pending": false
+  },
+  "65195625": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 65195625,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4021de5855371fdd0fad16d2f50a606c411ccdf641bf0b0c57efa9d7b3cc7b0d",
+      "name": {
+        "ar": "فشار عسل وباربيكيو من بريدفاست (١٢٠ غرامًا)",
+        "en": "Breadfast Honey BBQ Popcorn Bucket (120g)"
+      },
+      "price": 165.0,
+      "reason": "new_discount",
+      "sale_price": 82.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 65195625,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4021de5855371fdd0fad16d2f50a606c411ccdf641bf0b0c57efa9d7b3cc7b0d",
+      "name": {
+        "ar": "فشار عسل وباربيكيو من بريدفاست (١٢٠ غرامًا)",
+        "en": "Breadfast Honey BBQ Popcorn Bucket (120g)"
+      },
+      "price": 165.0,
+      "sale_price": 82.5,
+      "stock": 1
     },
     "pending": false
   },
