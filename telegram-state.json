@@ -183,31 +183,31 @@
     },
     "pending": false
   },
-  "41619158": {
+  "34531077": {
     "notified": {
-      "discount_percent": 50.0,
-      "id": 41619158,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/fe7e5e53be504209901df5d3e1ecfdb64a1ef6fbc839b0c35f0c2a8aab57324c",
+      "discount_percent": 50.002,
+      "id": 34531077,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/69f9cf32607ba05b009bde59ef7fc7e52063adefa8afd080e44b11bafabcd621",
       "name": {
-        "ar": "فشار بالكراميل من بريدفاست (١٥٠ غرامًا)",
-        "en": "Breadfast Caramel Popcorn Bucket (150g)"
+        "ar": "بريدفاست ميني كونز - شوكولاتة دارك بلجيكية  (100 جرام)",
+        "en": "Breadfast Muddy Bites - Belgian Dark Chocolate (100g)"
       },
-      "price": 143.0,
+      "price": 207.05,
       "reason": "new_discount",
-      "sale_price": 71.5,
-      "stock": 6
+      "sale_price": 103.52,
+      "stock": 9
     },
     "observed": {
-      "discount_percent": 50.0,
-      "id": 41619158,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/fe7e5e53be504209901df5d3e1ecfdb64a1ef6fbc839b0c35f0c2a8aab57324c",
+      "discount_percent": 50.002,
+      "id": 34531077,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/69f9cf32607ba05b009bde59ef7fc7e52063adefa8afd080e44b11bafabcd621",
       "name": {
-        "ar": "فشار بالكراميل من بريدفاست (١٥٠ غرامًا)",
-        "en": "Breadfast Caramel Popcorn Bucket (150g)"
+        "ar": "بريدفاست ميني كونز - شوكولاتة دارك بلجيكية  (100 جرام)",
+        "en": "Breadfast Muddy Bites - Belgian Dark Chocolate (100g)"
       },
-      "price": 143.0,
-      "sale_price": 71.5,
-      "stock": 4
+      "price": 207.05,
+      "sale_price": 103.52,
+      "stock": 9
     },
     "pending": false
   },
@@ -1327,34 +1327,6 @@
     },
     "pending": false
   },
-  "57895511": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 57895511,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/f7764325a90fffa17e1887e337e5f668df951a807b833801722383722306bb97",
-      "name": {
-        "ar": "فشار بالكراميل من بريدفاست (270 غرامًا)",
-        "en": "Breadfast Caramel Popcorn Bucket (270g)"
-      },
-      "price": 175.0,
-      "reason": "new_discount",
-      "sale_price": 87.5,
-      "stock": 10
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 57895511,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/f7764325a90fffa17e1887e337e5f668df951a807b833801722383722306bb97",
-      "name": {
-        "ar": "فشار بالكراميل من بريدفاست (270 غرامًا)",
-        "en": "Breadfast Caramel Popcorn Bucket (270g)"
-      },
-      "price": 175.0,
-      "sale_price": 87.5,
-      "stock": 9
-    },
-    "pending": false
-  },
   "60673187": {
     "notified": {
       "discount_percent": 50.0,
@@ -1638,7 +1610,7 @@
       "stock": 8
     },
     "observed": {
-      "discount_percent": 70.0,
+      "discount_percent": 50.0,
       "id": 65195622,
       "image": "https://cdn.breadfast.com/wp-content/uploads/d9085b50663b1ab76ce74e12404797f8cb4bf2312969a7c738e5c6b1894a73eb",
       "name": {
@@ -1646,7 +1618,7 @@
         "en": "Breadfast Chili Mango Popcorn Bucket (110g)"
       },
       "price": 165.0,
-      "sale_price": 49.5,
+      "sale_price": 82.5,
       "stock": 8
     },
     "pending": false
@@ -1694,7 +1666,7 @@
       "stock": 1
     },
     "observed": {
-      "discount_percent": 60.0,
+      "discount_percent": 50.0,
       "id": 65195625,
       "image": "https://cdn.breadfast.com/wp-content/uploads/4021de5855371fdd0fad16d2f50a606c411ccdf641bf0b0c57efa9d7b3cc7b0d",
       "name": {
@@ -1702,7 +1674,7 @@
         "en": "Breadfast Honey BBQ Popcorn Bucket (120g)"
       },
       "price": 165.0,
-      "sale_price": 66.0,
+      "sale_price": 82.5,
       "stock": 1
     },
     "pending": false
