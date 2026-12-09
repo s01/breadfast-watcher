@@ -1666,7 +1666,7 @@
       "stock": 7
     },
     "observed": {
-      "discount_percent": 70.0,
+      "discount_percent": 50.0,
       "id": 65195624,
       "image": "https://cdn.breadfast.com/wp-content/uploads/1c2bc1534ed58f32bf0dced69ac231b34e01c20c5cd2cdadfddc025e7c32ba04",
       "name": {
@@ -1674,8 +1674,8 @@
         "en": "Breadfast Fiery Hot Popcorn Bucket (120g)"
       },
       "price": 165.0,
-      "sale_price": 49.5,
-      "stock": 7
+      "sale_price": 82.5,
+      "stock": 6
     },
     "pending": false
   },
