@@ -185,7 +185,7 @@
   },
   "34531077": {
     "notified": {
-      "discount_percent": 50.002,
+      "discount_percent": 60.0,
       "id": 34531077,
       "image": "https://cdn.breadfast.com/wp-content/uploads/69f9cf32607ba05b009bde59ef7fc7e52063adefa8afd080e44b11bafabcd621",
       "name": {
@@ -193,12 +193,12 @@
         "en": "Breadfast Muddy Bites - Belgian Dark Chocolate (100g)"
       },
       "price": 207.05,
-      "reason": "new_discount",
-      "sale_price": 103.52,
+      "reason": "improved_discount",
+      "sale_price": 82.82,
       "stock": 9
     },
     "observed": {
-      "discount_percent": 50.002,
+      "discount_percent": 60.0,
       "id": 34531077,
       "image": "https://cdn.breadfast.com/wp-content/uploads/69f9cf32607ba05b009bde59ef7fc7e52063adefa8afd080e44b11bafabcd621",
       "name": {
@@ -206,7 +206,7 @@
         "en": "Breadfast Muddy Bites - Belgian Dark Chocolate (100g)"
       },
       "price": 207.05,
-      "sale_price": 103.52,
+      "sale_price": 82.82,
       "stock": 9
     },
     "pending": false
