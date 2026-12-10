@@ -2511,7 +2511,7 @@
       },
       "price": 950.0,
       "sale_price": 475.0,
-      "stock": 1000
+      "stock": 0
     },
     "pending": false
   },
