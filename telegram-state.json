@@ -71,6 +71,34 @@
     },
     "pending": false
   },
+  "249929": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 249929,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/efcb2a056c26a55f84cc3ffe89e41a80007da096401d2687b59381693ad997ba",
+      "name": {
+        "ar": "المراعي تريتس زبادي بالفراولة ( 105 جم )",
+        "en": "Almarai Treats Strawberry Yogurt (105g)"
+      },
+      "price": 13.0,
+      "reason": "new_discount",
+      "sale_price": 6.5,
+      "stock": 20
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 249929,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/efcb2a056c26a55f84cc3ffe89e41a80007da096401d2687b59381693ad997ba",
+      "name": {
+        "ar": "المراعي تريتس زبادي بالفراولة ( 105 جم )",
+        "en": "Almarai Treats Strawberry Yogurt (105g)"
+      },
+      "price": 13.0,
+      "sale_price": 6.5,
+      "stock": 20
+    },
+    "pending": false
+  },
   "27571536": {
     "notified": {
       "discount_percent": 50.0,
@@ -208,6 +236,34 @@
       "price": 207.05,
       "sale_price": 82.82,
       "stock": 9
+    },
+    "pending": false
+  },
+  "38974124": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 38974124,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/94363c06ae3bb5d339b8b7f5e3390f25757cb3beb88b10e406972d225ff174a5",
+      "name": {
+        "ar": "المراعي يوجو مانجو (425جم)",
+        "en": "Almarai YoGo Mango (425gm)"
+      },
+      "price": 33.0,
+      "reason": "new_discount",
+      "sale_price": 16.5,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 38974124,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/94363c06ae3bb5d339b8b7f5e3390f25757cb3beb88b10e406972d225ff174a5",
+      "name": {
+        "ar": "المراعي يوجو مانجو (425جم)",
+        "en": "Almarai YoGo Mango (425gm)"
+      },
+      "price": 33.0,
+      "sale_price": 16.5,
+      "stock": 11
     },
     "pending": false
   },
