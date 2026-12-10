@@ -1932,7 +1932,19 @@
     "pending": false
   },
   "76285634": {
-    "notified": null,
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 76285634,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0cafba4459ab382d0b5b676ba1b0ad694e24b715e5469c388e78af01d0b45f14",
+      "name": {
+        "ar": "فاكيشن ماسك الشفاه بالبطيخ (20 جرام)",
+        "en": "Vacation Watermelon Lip Mask (20g)"
+      },
+      "price": 245.0,
+      "reason": "new_discount",
+      "sale_price": 122.5,
+      "stock": 1
+    },
     "observed": {
       "discount_percent": 50.0,
       "id": 76285634,
@@ -1943,7 +1955,7 @@
       },
       "price": 245.0,
       "sale_price": 122.5,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
