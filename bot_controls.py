@@ -1,5 +1,5 @@
 """Authorized private-chat scan controls, polled by the existing cloud schedule."""
-import json,os
+import json,os,time
 from pathlib import Path
 from telegram_client import api,send
 OFFERS='🏷 Offers scan'
@@ -19,7 +19,15 @@ def command_for(update,chat):
 def poll(root):
     path=root/'bot-state.json'
     state=json.loads(path.read_text()) if path.exists() else {}
-    updates=api('getUpdates',{'offset':state.get('next_offset',0),'timeout':0,'limit':100,'allowed_updates':['message']})
+    updates=None
+    for attempt in range(3):
+        try:
+            updates=api('getUpdates',{'offset':state.get('next_offset',0),'timeout':0,'limit':100,'allowed_updates':['message']})
+            break
+        except Exception:
+            # A Telegram blip must not lose the price check that follows.
+            if attempt==2: raise
+            time.sleep(1.5*(attempt+1))
     # First installation baselines the old pairing/start messages before publishing buttons.
     if 'next_offset' not in state:
         state={'next_offset':max((u['update_id']+1 for u in updates),default=0)}
