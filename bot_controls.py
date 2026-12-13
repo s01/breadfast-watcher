@@ -13,8 +13,32 @@ def command_for(update,chat):
     message=update.get('message',{})
     if message.get('chat',{}).get('type')!='private' or str(message.get('chat',{}).get('id'))!=str(chat):return None
     text=message.get('text','').strip()
-    commands={OFFERS:'offers',FULL:'full','/offers':'offers','/full':'full','/start':'menu','/menu':'menu'}
+    commands={OFFERS:'offers',FULL:'full','/offers':'offers','/full':'full','/start':'menu','/menu':'menu','/status':'status'}
     return commands.get(text.split('@')[0] if text.startswith('/') else text)
+
+def status_text(root):
+    """What the watcher knows about itself, from state the last check saved."""
+    health={}
+    try:health=json.loads((root/'health-state.json').read_text())
+    except (OSError,ValueError):pass
+    lines=['Breadfast watcher status']
+    last=health.get('last_success_at') or health.get('last_failure_at') or ''
+    if last:lines.append('Last check: '+str(last)[:16].replace('T',' ')+' UTC')
+    else:lines.append('No completed check recorded yet.')
+    if health.get('failed'):
+        lines.append('State: failing, '+str(health.get('consecutive_failures',0))+' check(s) in a row')
+        for error in (health.get('last_errors') or [])[:2]:
+            lines.append('  '+str(error.get('catalogue','scan'))+': '+str(error.get('error',''))[:120])
+    else:lines.append('State: OK')
+    today=health.get('offers_date')
+    if today:lines.append('Offers sent on '+today+': '+str(health.get('offers_count',0)))
+    counts=health.get('last_counts') or {}
+    if counts:
+        lines.append('Products watched: '+', '.join(f'{k} {v:,}' for k,v in counts.items()))
+    warnings=(health.get('warnings') or [])[:2]
+    for warning in warnings:lines.append('Note: '+str(warning.get('error',''))[:120])
+    lines.append('Checks run every five minutes; the daily check-in arrives each morning.')
+    return '\n'.join(lines)
 
 def poll(root):
     path=root/'bot-state.json'
@@ -37,6 +61,7 @@ def poll(root):
     for update in updates:
         action=command_for(update,os.environ['TELEGRAM_CHAT_ID'])
         if action=='menu':menu()
+        elif action=='status':send(status_text(root))
         elif action:requests.append(action)
         state['next_offset']=max(state['next_offset'],update['update_id']+1)
     # Coalesce repeated taps; a full scan also covers an offers request.

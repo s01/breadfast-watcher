@@ -28,7 +28,11 @@ the app's observed indexed-ID batch endpoint. This checks a known offer even
 when it is not listed in a current campaign tab. Entirely new products absent
 from every advertised campaign still depend on full catalogue discovery.
 
-The owner's private Telegram chat has **Offers scan** and **Full scan** buttons. `/offers`, `/full`, `/menu` and `/start` are also supported. Requests are polled on the next five-minute execution, receive a start reply and completion summary, and retain discount de-duplication. Offers scan covers both deals feeds plus restaurant menus; Full scan covers all three catalogues. Repeated pending taps are combined, prioritizing a full scan. Unchanged offers are not resent.
+The owner's private Telegram chat has **Offers scan** and **Full scan** buttons. `/offers`, `/full`, `/menu`, `/start` and `/status` are also supported. `/status` replies with the last check time, current state, how many offers went out today, how many products each catalogue covered, and any recorded failure. Requests are polled on the next five-minute execution, receive a start reply and completion summary, and retain discount de-duplication. A single daily check-in arrives on the first check after 09:00 Cairo with the products covered, the offers sent that day and the three best live offers, so a quiet chat means no qualifying discounts rather than a stalled watcher. Offers scan covers both deals feeds plus restaurant menus; Full scan covers all three catalogues. Repeated pending taps are combined, prioritizing a full scan. Unchanged offers are not resent.
+
+## Failures
+
+Transient request failures are retried rather than failing the check. A check that still cannot read a catalogue reports it and the next check retries; only a check that read no data at all is fatal. The first failure is announced in the private chat, and the workflow only turns red, and emails, from the third consecutive failed check. The last error and the current failure count are kept in `health-state.json` on the `monitor-state` branch.
 
 ## Prices and availability
 

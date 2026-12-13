@@ -1,7 +1,7 @@
 """One scheduled multi-catalogue check with durable private-chat controls."""
-import json,os,subprocess,sys
+import datetime,html,json,os,subprocess,sys
 from pathlib import Path
-from telegram_client import send
+from telegram_client import send,clean_name,money
 from catalogue_sources import SOURCES
 
 # A single failed request is retried and reported, not escalated. A check only
@@ -20,6 +20,42 @@ def summarize(reports,requested):
     result['checked_at']=max((r.get('checked_at','') for r in reports),default='')
     result['scope']='combined Grocery, Mall and restaurant checks'
     return result
+
+def cairo_now():
+    from zoneinfo import ZoneInfo
+    return datetime.datetime.now(ZoneInfo('Africa/Cairo'))
+
+def best_offers(reports,limit=3):
+    """Highest discounts seen in this check, for the daily check-in."""
+    seen={}
+    for r in reports:
+        for offer in r.get('matches') or []:
+            key=str(offer.get('id'))
+            if key not in seen or offer['discount_percent']>seen[key][0]['discount_percent']:
+                seen[key]=(offer,r.get('catalogue',''))
+    ranked=sorted(seen.values(),key=lambda item:-item[0]['discount_percent'])[:limit]
+    return [(offer,catalogue) for offer,catalogue in ranked]
+
+def offer_name(offer):
+    name=offer.get('name')
+    if isinstance(name,dict):return clean_name(name.get('en')) or clean_name(name.get('ar'))
+    return clean_name(name)
+
+def digest_text(reports,counts,offers_today):
+    lines=['<b>Breadfast daily check-in</b>','Watching: '+', '.join(f'{name} {value:,}' for name,value in counts.items())+' products','Offers sent today: '+str(offers_today)]
+    top=best_offers(reports)
+    if top:
+        lines.append('')
+        lines.append('<b>Best offers right now</b>')
+        for offer,catalogue in top:
+            discount=f"{offer['discount_percent']:.1f}".rstrip('0').rstrip('.')
+            name=offer_name(offer)[:80] or 'Product '+str(offer.get('id'))
+            lines.append(discount+'% off '+html.escape(name)+' - EGP '+money(offer['sale_price'])+' (was '+money(offer['price'])+') ['+html.escape(str(catalogue).title())+']')
+    else:
+        lines.append('No discounts at 50% or more are live right now.')
+    lines.append('')
+    lines.append('Checks run every five minutes; send /status any time.')
+    return chr(10).join(lines)
 
 def main():
     root=Path(os.environ.get('BREADFAST_STATE_DIR',str(Path(__file__).resolve().parent)))
@@ -69,7 +105,18 @@ def main():
     if previous.get('failed'):
         try:send('Breadfast watcher recovered. All catalogue checks and Telegram delivery are working again.')
         except Exception:return 2
-    health.write_text(json.dumps({'failed':False,'consecutive_failures':0,'last_success_at':report['checked_at'],'last_errors':previous.get('last_errors',[]),'warnings':report['warnings'][:5]}))
+    now=cairo_now();today=now.date().isoformat()
+    counts={str(r.get('catalogue')):int(r.get('unique_products') or 0) for r in reports}
+    offers_today=int(previous.get('offers_count',0) or 0) if previous.get('offers_date')==today else 0
+    offers_today+=int(report.get('delivered_offers') or 0)
+    state={'failed':False,'consecutive_failures':0,'last_success_at':report['checked_at'],'last_errors':previous.get('last_errors',[]),'warnings':report['warnings'][:5],'last_counts':counts,'offers_date':today,'offers_count':offers_today,'last_digest_date':previous.get('last_digest_date')}
+    # One morning message so silence means "no offers", not "watcher died".
+    if now.hour>=9 and state['last_digest_date']!=today:
+        try:
+            send(digest_text(reports,counts,offers_today))
+            state['last_digest_date']=today
+        except Exception as exc:report['warnings'].append({'catalogue':'digest','error':str(exc)[:120]})
+    health.write_text(json.dumps(state))
     if requested:
         try:complete(root,report)
         except Exception as exc:report['warnings'].append({'catalogue':'controls','error':str(exc)[:200]})
