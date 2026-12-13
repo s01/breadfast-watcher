@@ -75,7 +75,11 @@ def main():
         if mode:command.append(mode)
         r=subprocess.run(command,capture_output=True,text=True)
         try:report=json.loads(r.stdout)
-        except ValueError:report={'catalogue':source,'fatal':True,'errors':[{'stage':'discovery','error':'Catalogue scan failed before producing a report'}]}
+        except ValueError:
+            # Keep the real exception line: a silent crash here is what made past
+            # failures unreadable without opening the raw job log.
+            tail=(r.stderr or '').strip().splitlines()
+            report={'catalogue':source,'fatal':True,'errors':[{'stage':'discovery','error':(tail[-1] if tail else 'Catalogue scan failed before producing a report')[:200]}]}
         if r.returncode and not report.get('errors'):report['errors']=[{'stage':'scan','error':'Catalogue scan did not complete'}]
         reports.append(report)
     report=summarize(reports,requested)
