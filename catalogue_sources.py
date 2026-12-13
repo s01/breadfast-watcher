@@ -2,7 +2,10 @@
 import json,os,subprocess
 from urllib.parse import urlencode
 MALL_WAREHOUSE='6aa6ec75e4d228c43c14ce1d'
-SOURCES=('grocery','mall','restaurants')
+# Mall is paused. Every mall endpoint the app exposes returns salePrice 0 for all
+# products (3,438 checked) and an empty deals feed for all 11 categories, so it can
+# never produce an offer. Wire the real mall discounts feed before adding it back.
+SOURCES=('grocery','restaurants')
 LABELS={'grocery':'Grocery | October FP #6','mall':'Mall | October Mall catalogue','restaurants':'Restaurants | near District 5, October'}
 PREFIX={'grocery':'','mall':'mall-','restaurants':'restaurants-'}
 

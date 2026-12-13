@@ -8,14 +8,15 @@ from the cloud bot's five-minute/hourly schedule described below.
 Monitors three catalogues and sends **new or improved in-stock discounts of at least 50%**, highest percentage first:
 
 - Grocery: October FP #6.
-- Mall: the separate October Mall catalogue.
-- Restaurants: menu items from restaurants returned for an approximate District 5, October area lookup. This is not a claim of citywide restaurant coverage or exact delivery eligibility.
+- Restaurants: menu items from restaurants returned for an approximate District 5, October area lookup.
+
+The Mall catalogue is paused. Its listing, subcategory and deals endpoints return `salePrice` 0 for every product (3,438 checked on 13 Dec 2026) and an empty deals feed for all 11 categories, so it cannot produce an offer from the data available here. `scan.py --catalogue mall` still runs if the app's real mall discounts feed is ever wired in. This is not a claim of citywide restaurant coverage or exact delivery eligibility.
 
 ## Schedule and controls
 
 A free cron-job.org job dispatches `.github/workflows/watch.yml` every five minutes. GitHub's native cron trigger was removed after it produced no automatic events during verification. The watcher does not require the Mac or Codex to stay running. External outages, network failures and runner queues can delay checks.
 
-Each regular check reads the Grocery and Mall deals feeds and all discovered nearby restaurant menus. A complete scan of the advertised Grocery and Mall subcategories is due once an hour. Grocery and Mall catalogue discovery is refreshed on each scan, and restaurant discovery follows the service's pagination on each scan.
+Each regular check reads the Grocery deals feeds and all discovered nearby restaurant menus. A complete scan of the advertised Grocery subcategories is due once an hour. Grocery catalogue discovery is refreshed on each scan, and restaurant discovery follows the service's pagination on each scan.
 
 Quick and full checks also discover every advertised `virtualCategories` campaign
 and query its category/type pairs. This covers dynamically named tabs such as
@@ -38,7 +39,7 @@ Transient request failures are retried rather than failing the check. A check th
 
 Each alert identifies the catalogue and, for restaurant items, the restaurant. English/Arabic names come from the catalogue. Prices, savings and percentages are calculated from the observed original and sale price fields. Product-photo links use observed image hosts. Open Breadfast links open the app landing page; product-specific deep links remain unverified.
 
-A qualifying offer has positive stock, a positive sale price lower than the original price, and a discount of 50% or more. Mall items explicitly marked out of stock and items from restaurants not currently marked OPEN do not alert. Restaurant item IDs include the restaurant ID to avoid cross-restaurant collisions. Mandatory customization is flagged as a base item price whose checkout total can change.
+A qualifying offer has positive stock, a positive sale price lower than the original price, and a discount of 50% or more. Items from restaurants not currently marked OPEN do not alert. Restaurant item IDs include the restaurant ID to avoid cross-restaurant collisions. Mandatory customization is flagged as a base item price whose checkout total can change.
 
 Zero sale prices are excluded because they may mean no active sale. Order-level discounts, coupons, minimum-spend offers, payment promotions, shipping fees and optional/mandatory add-on pricing are not treated as unconditional item discounts. Prices and stock are snapshots, not reservations or guarantees of checkout price. The observed APIs and field meanings may change.
 
