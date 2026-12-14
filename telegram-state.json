@@ -1930,5 +1930,33 @@
       "stock": 1
     },
     "pending": false
+  },
+  "78604951": {
+    "notified": {
+      "discount_percent": 71.611,
+      "id": 78604951,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/453c2965c58f87acf61d03e6a30545d4a6480f5755e496ece4e26b134b14893a",
+      "name": {
+        "ar": "(بليدج ايروسول ملمع موبيليا طبيعى*2 (400مل",
+        "en": "Pledge Aerosol Natural Pack Of 2 (400ml)"
+      },
+      "price": 195.5,
+      "reason": "new_discount",
+      "sale_price": 55.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 71.611,
+      "id": 78604951,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/453c2965c58f87acf61d03e6a30545d4a6480f5755e496ece4e26b134b14893a",
+      "name": {
+        "ar": "(بليدج ايروسول ملمع موبيليا طبيعى*2 (400مل",
+        "en": "Pledge Aerosol Natural Pack Of 2 (400ml)"
+      },
+      "price": 195.5,
+      "sale_price": 55.5,
+      "stock": 2
+    },
+    "pending": false
   }
 }
