@@ -3,11 +3,11 @@
   "failed": false,
   "last_counts": {
     "grocery": 1518,
-    "restaurants": 8085
+    "restaurants": 8090
   },
   "last_digest_date": "2026-12-14",
   "last_errors": [],
-  "last_success_at": "2026-12-14T09:01:27.974505+00:00",
+  "last_success_at": "2026-12-14T09:06:09.226746+00:00",
   "offers_count": 0,
   "offers_date": "2026-12-14",
   "warnings": []
