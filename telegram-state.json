@@ -291,7 +291,7 @@
       },
       "price": 207.0,
       "sale_price": 82.79,
-      "stock": 7
+      "stock": 6
     },
     "pending": false
   },
@@ -320,6 +320,62 @@
       "price": 33.0,
       "sale_price": 16.5,
       "stock": 0
+    },
+    "pending": false
+  },
+  "39459765": {
+    "notified": {
+      "discount_percent": 50.015,
+      "id": 39459765,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/50b74ee1a85ff2c611fc055b3d155cff70f45b75205889a138e0ff5bcd4a42d9",
+      "name": {
+        "ar": "بريدفاست شوفان بالشوكولاتة الداكنة (200 جم)",
+        "en": "Breadfast Oatmeal Double Chocolate (64g)"
+      },
+      "price": 65.0,
+      "reason": "new_discount",
+      "sale_price": 32.49,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.015,
+      "id": 39459765,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/50b74ee1a85ff2c611fc055b3d155cff70f45b75205889a138e0ff5bcd4a42d9",
+      "name": {
+        "ar": "بريدفاست شوفان بالشوكولاتة الداكنة (200 جم)",
+        "en": "Breadfast Oatmeal Double Chocolate (64g)"
+      },
+      "price": 65.0,
+      "sale_price": 32.49,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "51410527": {
+    "notified": {
+      "discount_percent": 50.005,
+      "id": 51410527,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/271797ca8bdf804fc1a04c4a85856c07e0449eb8ac754536997b686e3bf8394d",
+      "name": {
+        "ar": "ريلي جود هوت دوج بقري (500جم)",
+        "en": "ReallyGood Beef Hotdogs (500gm)"
+      },
+      "price": 220.0,
+      "reason": "new_discount",
+      "sale_price": 109.99,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.005,
+      "id": 51410527,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/271797ca8bdf804fc1a04c4a85856c07e0449eb8ac754536997b686e3bf8394d",
+      "name": {
+        "ar": "ريلي جود هوت دوج بقري (500جم)",
+        "en": "ReallyGood Beef Hotdogs (500gm)"
+      },
+      "price": 220.0,
+      "sale_price": 109.99,
+      "stock": 1
     },
     "pending": false
   },
@@ -640,6 +696,34 @@
       "price": 600.0,
       "sale_price": 300.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "974274": {
+    "notified": {
+      "discount_percent": 61.002,
+      "id": 974274,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/04/8002910006976.png",
+      "name": {
+        "ar": "فينيش مسحوق غسيل الاطباق بالليمون (1 كيلو)",
+        "en": "Finish Dishwasher Detergent Powder With Lemon (1Kg)"
+      },
+      "price": 624.0,
+      "reason": "new_discount",
+      "sale_price": 243.35,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 61.002,
+      "id": 974274,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/04/8002910006976.png",
+      "name": {
+        "ar": "فينيش مسحوق غسيل الاطباق بالليمون (1 كيلو)",
+        "en": "Finish Dishwasher Detergent Powder With Lemon (1Kg)"
+      },
+      "price": 624.0,
+      "sale_price": 243.35,
+      "stock": 2
     },
     "pending": false
   }
