@@ -435,34 +435,6 @@
     },
     "pending": false
   },
-  "51410527": {
-    "notified": {
-      "discount_percent": 50.005,
-      "id": 51410527,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/271797ca8bdf804fc1a04c4a85856c07e0449eb8ac754536997b686e3bf8394d",
-      "name": {
-        "ar": "ريلي جود هوت دوج بقري (500جم)",
-        "en": "ReallyGood Beef Hotdogs (500gm)"
-      },
-      "price": 220.0,
-      "reason": "new_discount",
-      "sale_price": 109.99,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.005,
-      "id": 51410527,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/271797ca8bdf804fc1a04c4a85856c07e0449eb8ac754536997b686e3bf8394d",
-      "name": {
-        "ar": "ريلي جود هوت دوج بقري (500جم)",
-        "en": "ReallyGood Beef Hotdogs (500gm)"
-      },
-      "price": 220.0,
-      "sale_price": 109.99,
-      "stock": 0
-    },
-    "pending": false
-  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
@@ -735,7 +707,7 @@
       },
       "price": 398.5,
       "sale_price": 199.24,
-      "stock": 8
+      "stock": 1
     },
     "pending": false
   },
@@ -779,34 +751,6 @@
       },
       "price": 299.0,
       "sale_price": 149.5,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "64116164": {
-    "notified": {
-      "discount_percent": 50.02,
-      "id": 64116164,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/064cd4d3ff1c2ebf2403a9e514a260cc517ce356c075b3129297b1dee9c5a94b",
-      "name": {
-        "ar": "هاي برو جريك زبادي طبيعي (200 جم)",
-        "en": "HIPRO Greek Plain Yogurt (200g)"
-      },
-      "price": 49.5,
-      "reason": "new_discount",
-      "sale_price": 24.74,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.02,
-      "id": 64116164,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/064cd4d3ff1c2ebf2403a9e514a260cc517ce356c075b3129297b1dee9c5a94b",
-      "name": {
-        "ar": "هاي برو جريك زبادي طبيعي (200 جم)",
-        "en": "HIPRO Greek Plain Yogurt (200g)"
-      },
-      "price": 49.5,
-      "sale_price": 24.74,
       "stock": 0
     },
     "pending": false
