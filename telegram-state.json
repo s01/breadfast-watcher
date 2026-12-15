@@ -239,34 +239,6 @@
     },
     "pending": false
   },
-  "3136533": {
-    "notified": {
-      "discount_percent": 52.01,
-      "id": 3136533,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/toilet-roll.png",
-      "name": {
-        "ar": "وايت مناديل تواليت مضغوطة عرض 5+1 هدية (6 رول)",
-        "en": "White Toilet Rolls Compressed 5+1Free (6Rolls)"
-      },
-      "price": 98.5,
-      "reason": "new_discount",
-      "sale_price": 47.27,
-      "stock": 4
-    },
-    "observed": {
-      "discount_percent": 52.01,
-      "id": 3136533,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/toilet-roll.png",
-      "name": {
-        "ar": "وايت مناديل تواليت مضغوطة عرض 5+1 هدية (6 رول)",
-        "en": "White Toilet Rolls Compressed 5+1Free (6Rolls)"
-      },
-      "price": 98.5,
-      "sale_price": 47.27,
-      "stock": 0
-    },
-    "pending": false
-  },
   "32886466": {
     "notified": {
       "discount_percent": 53.846,
@@ -376,34 +348,6 @@
       "price": 383.0,
       "sale_price": 153.2,
       "stock": 1
-    },
-    "pending": false
-  },
-  "53236845": {
-    "notified": {
-      "discount_percent": 50.009,
-      "id": 53236845,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/ff14221dff26d512be25b8c82c342a1b85a8a1012f8034ea9c121bc045f7ffef",
-      "name": {
-        "ar": "ايرمان مشروب عالى البروتين قهوة حليب (330مل)",
-        "en": "Ehrmann High Protein Caffe Latte Flavored Drink (330ml)"
-      },
-      "price": 110.0,
-      "reason": "new_discount",
-      "sale_price": 54.99,
-      "stock": 11
-    },
-    "observed": {
-      "discount_percent": 50.009,
-      "id": 53236845,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/ff14221dff26d512be25b8c82c342a1b85a8a1012f8034ea9c121bc045f7ffef",
-      "name": {
-        "ar": "ايرمان مشروب عالى البروتين قهوة حليب (330مل)",
-        "en": "Ehrmann High Protein Caffe Latte Flavored Drink (330ml)"
-      },
-      "price": 110.0,
-      "sale_price": 54.99,
-      "stock": 6
     },
     "pending": false
   },
@@ -568,34 +512,6 @@
       "price": 750.0,
       "sale_price": 375.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "56642170": {
-    "notified": {
-      "discount_percent": 50.003,
-      "id": 56642170,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b3e869336bc815e7d9d28b48d85b3fb1c5be8dc93e66f083d51fc7432ecf2abd",
-      "name": {
-        "ar": "شهد إستربس دجاج (750 جم)",
-        "en": "Shahd Original Chicken Strips (750g)"
-      },
-      "price": 398.5,
-      "reason": "new_discount",
-      "sale_price": 199.24,
-      "stock": 11
-    },
-    "observed": {
-      "discount_percent": 50.003,
-      "id": 56642170,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b3e869336bc815e7d9d28b48d85b3fb1c5be8dc93e66f083d51fc7432ecf2abd",
-      "name": {
-        "ar": "شهد إستربس دجاج (750 جم)",
-        "en": "Shahd Original Chicken Strips (750g)"
-      },
-      "price": 398.5,
-      "sale_price": 199.24,
-      "stock": 0
     },
     "pending": false
   },
