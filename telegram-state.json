@@ -51,7 +51,7 @@
       },
       "price": 320.0,
       "sale_price": 127.87,
-      "stock": 4
+      "stock": 0
     },
     "pending": false
   },
@@ -135,7 +135,7 @@
       },
       "price": 1234.0,
       "sale_price": 588.03,
-      "stock": 3
+      "stock": 2
     },
     "pending": false
   },
@@ -263,7 +263,7 @@
       },
       "price": 139.0,
       "sale_price": 62.12,
-      "stock": 3
+      "stock": 2
     },
     "pending": false
   },
@@ -459,7 +459,7 @@
       },
       "price": 289.75,
       "sale_price": 144.87,
-      "stock": 7
+      "stock": 6
     },
     "pending": false
   },
@@ -515,35 +515,7 @@
       },
       "price": 98.5,
       "sale_price": 47.27,
-      "stock": 4
-    },
-    "pending": false
-  },
-  "32501227": {
-    "notified": {
-      "discount_percent": 52.423,
-      "id": 32501227,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/ca9e7110164775b594186df9a25da98ce336bf7b5389f9d9bb53bb5e0681158c",
-      "name": {
-        "ar": "أسبركس سباركس دايموند كبسولات غسيل الصحون (40قطعة)",
-        "en": "Asperox Sparx Diamond Dishwashing Pod (40Pcs)"
-      },
-      "price": 511.0,
-      "reason": "new_discount",
-      "sale_price": 243.12,
-      "stock": 7
-    },
-    "observed": {
-      "discount_percent": 52.423,
-      "id": 32501227,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/ca9e7110164775b594186df9a25da98ce336bf7b5389f9d9bb53bb5e0681158c",
-      "name": {
-        "ar": "أسبركس سباركس دايموند كبسولات غسيل الصحون (40قطعة)",
-        "en": "Asperox Sparx Diamond Dishwashing Pod (40Pcs)"
-      },
-      "price": 511.0,
-      "sale_price": 243.12,
-      "stock": 7
+      "stock": 1
     },
     "pending": false
   },
@@ -1227,7 +1199,7 @@
       },
       "price": 396.75,
       "sale_price": 198.37,
-      "stock": 9
+      "stock": 7
     },
     "pending": false
   },
@@ -1255,7 +1227,7 @@
       },
       "price": 396.75,
       "sale_price": 198.37,
-      "stock": 6
+      "stock": 4
     },
     "pending": false
   },
@@ -1339,7 +1311,7 @@
       },
       "price": 117.25,
       "sale_price": 49.24,
-      "stock": 8
+      "stock": 5
     },
     "pending": false
   },
@@ -1367,34 +1339,6 @@
       },
       "price": 266.0,
       "sale_price": 60.26,
-      "stock": 7
-    },
-    "pending": false
-  },
-  "974274": {
-    "notified": {
-      "discount_percent": 61.002,
-      "id": 974274,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/04/8002910006976.png",
-      "name": {
-        "ar": "فينيش مسحوق غسيل الاطباق بالليمون (1 كيلو)",
-        "en": "Finish Dishwasher Detergent Powder With Lemon (1Kg)"
-      },
-      "price": 624.0,
-      "reason": "new_discount",
-      "sale_price": 243.35,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 61.002,
-      "id": 974274,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/04/8002910006976.png",
-      "name": {
-        "ar": "فينيش مسحوق غسيل الاطباق بالليمون (1 كيلو)",
-        "en": "Finish Dishwasher Detergent Powder With Lemon (1Kg)"
-      },
-      "price": 624.0,
-      "sale_price": 243.35,
       "stock": 0
     },
     "pending": false
