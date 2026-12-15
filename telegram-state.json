@@ -183,34 +183,6 @@
     },
     "pending": false
   },
-  "28046434": {
-    "notified": {
-      "discount_percent": 50.002,
-      "id": 28046434,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-10-at-17.22.42_e205b3df.jpg",
-      "name": {
-        "ar": "حلواني بسطرمة فاكيوم (150 جرام)",
-        "en": "Halwani Vacuum Pasterma (150g)"
-      },
-      "price": 289.75,
-      "reason": "new_discount",
-      "sale_price": 144.87,
-      "stock": 7
-    },
-    "observed": {
-      "discount_percent": 50.002,
-      "id": 28046434,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-10-at-17.22.42_e205b3df.jpg",
-      "name": {
-        "ar": "حلواني بسطرمة فاكيوم (150 جرام)",
-        "en": "Halwani Vacuum Pasterma (150g)"
-      },
-      "price": 289.75,
-      "sale_price": 144.87,
-      "stock": 0
-    },
-    "pending": false
-  },
   "30816853": {
     "notified": {
       "discount_percent": 50.0,
