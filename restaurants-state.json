@@ -2548,5 +2548,81 @@
       "stock": 0
     },
     "pending": false
+  },
+  "3069:81272": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "3069:81272",
+      "image": "https://food-cdn.breadfast.com/1774824356713-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا بيبروني وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Pepperoni Pizza Get One Free"
+      },
+      "price": 500.0,
+      "sale_price": 250.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "3069:81273": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "3069:81273",
+      "image": "https://food-cdn.breadfast.com/1774824358740-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا 88 ديلوكس لحم وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium 88's Meat Deluxe Pizza Get One Free"
+      },
+      "price": 500.0,
+      "sale_price": 250.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "3069:81274": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "3069:81274",
+      "image": "https://food-cdn.breadfast.com/1774824358391-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا تركي كلوب وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Turkey Club Pizza Get One Free"
+      },
+      "price": 500.0,
+      "sale_price": 250.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "3069:81275": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "discount_percent": 50.0,
+      "id": "3069:81275",
+      "image": "https://food-cdn.breadfast.com/1774824358931-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا 88 ديلوكس دجاج وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium 88's Chicken Deluxe Pizza Get One Free"
+      },
+      "price": 500.0,
+      "sale_price": 250.0,
+      "stock": 0
+    },
+    "pending": false
   }
 }
