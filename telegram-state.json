@@ -71,34 +71,6 @@
     },
     "pending": false
   },
-  "23316389": {
-    "notified": {
-      "discount_percent": 61.369,
-      "id": 23316389,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/abb9a353396a01c3be0fea9601f344b0dc9e1736ac6e7a98f12e40bfbc469b26",
-      "name": {
-        "ar": "(تايد منظف اوتوماتيك باودر برائحة اللافندر (8 كيلو",
-        "en": "Tide Automatic Powder Lavender Detergent (8Kg)"
-      },
-      "price": 162.95,
-      "reason": "new_discount",
-      "sale_price": 62.95,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 61.369,
-      "id": 23316389,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/abb9a353396a01c3be0fea9601f344b0dc9e1736ac6e7a98f12e40bfbc469b26",
-      "name": {
-        "ar": "(تايد منظف اوتوماتيك باودر برائحة اللافندر (8 كيلو",
-        "en": "Tide Automatic Powder Lavender Detergent (8Kg)"
-      },
-      "price": 162.95,
-      "sale_price": 62.95,
-      "stock": 0
-    },
-    "pending": false
-  },
   "249929": {
     "notified": {
       "discount_percent": 50.0,
