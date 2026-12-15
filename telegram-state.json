@@ -95,34 +95,6 @@
       },
       "price": 388.0,
       "sale_price": 193.99,
-      "stock": 11
-    },
-    "pending": false
-  },
-  "22687168": {
-    "notified": {
-      "discount_percent": 55.309,
-      "id": 22687168,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/Capture-20-1-1.png",
-      "name": {
-        "ar": "(سامينج نودلز كوري دجاج حار جبنة كواترو  (145جم",
-        "en": "Samyang Buldak Hot Chicken Quattro Cheese Ramen (145g)"
-      },
-      "price": 139.0,
-      "reason": "new_discount",
-      "sale_price": 62.12,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 55.309,
-      "id": 22687168,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/Capture-20-1-1.png",
-      "name": {
-        "ar": "(سامينج نودلز كوري دجاج حار جبنة كواترو  (145جم",
-        "en": "Samyang Buldak Hot Chicken Quattro Cheese Ramen (145g)"
-      },
-      "price": 139.0,
-      "sale_price": 62.12,
       "stock": 0
     },
     "pending": false
@@ -208,34 +180,6 @@
       "price": 14.0,
       "sale_price": 7.0,
       "stock": 0
-    },
-    "pending": false
-  },
-  "25060871": {
-    "notified": {
-      "discount_percent": 50.007,
-      "id": 25060871,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/MULTI.png",
-      "name": {
-        "ar": "بريدفاست عسل رحيق الأزهار سكويز (480جم)",
-        "en": "Breadfast Easy Squeeze Multi Flower Honey (480g)"
-      },
-      "price": 140.0,
-      "reason": "new_discount",
-      "sale_price": 69.99,
-      "stock": 11
-    },
-    "observed": {
-      "discount_percent": 50.007,
-      "id": 25060871,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/MULTI.png",
-      "name": {
-        "ar": "بريدفاست عسل رحيق الأزهار سكويز (480جم)",
-        "en": "Breadfast Easy Squeeze Multi Flower Honey (480g)"
-      },
-      "price": 140.0,
-      "sale_price": 69.99,
-      "stock": 4
     },
     "pending": false
   },
@@ -435,90 +379,6 @@
     },
     "pending": false
   },
-  "39459765": {
-    "notified": {
-      "discount_percent": 50.015,
-      "id": 39459765,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/50b74ee1a85ff2c611fc055b3d155cff70f45b75205889a138e0ff5bcd4a42d9",
-      "name": {
-        "ar": "بريدفاست شوفان بالشوكولاتة الداكنة (200 جم)",
-        "en": "Breadfast Oatmeal Double Chocolate (64g)"
-      },
-      "price": 65.0,
-      "reason": "new_discount",
-      "sale_price": 32.49,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.015,
-      "id": 39459765,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/50b74ee1a85ff2c611fc055b3d155cff70f45b75205889a138e0ff5bcd4a42d9",
-      "name": {
-        "ar": "بريدفاست شوفان بالشوكولاتة الداكنة (200 جم)",
-        "en": "Breadfast Oatmeal Double Chocolate (64g)"
-      },
-      "price": 65.0,
-      "sale_price": 32.49,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "39459766": {
-    "notified": {
-      "discount_percent": 50.015,
-      "id": 39459766,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/9bc6adae79647225177e705badd06d74528b193249bd538d980f3c0e0a40a8d2",
-      "name": {
-        "ar": "بريدفاست جرانولا بشوكولاتة قطع (200 جم)",
-        "en": "Breadfast Granola Chuncky Chocolate (70g)"
-      },
-      "price": 65.0,
-      "reason": "new_discount",
-      "sale_price": 32.49,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.015,
-      "id": 39459766,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/9bc6adae79647225177e705badd06d74528b193249bd538d980f3c0e0a40a8d2",
-      "name": {
-        "ar": "بريدفاست جرانولا بشوكولاتة قطع (200 جم)",
-        "en": "Breadfast Granola Chuncky Chocolate (70g)"
-      },
-      "price": 65.0,
-      "sale_price": 32.49,
-      "stock": 2
-    },
-    "pending": false
-  },
-  "41397951": {
-    "notified": {
-      "discount_percent": 50.006,
-      "id": 41397951,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/6b39ffce9f788382517c8c6a1f4bce2c1a5770dbb89b27a93786cbdd3f969f84",
-      "name": {
-        "ar": "سيمبلي جل غسيل - للملابس الغامقة (2 لتر)",
-        "en": "Simply Laundry Gel - Black (2L)"
-      },
-      "price": 180.0,
-      "reason": "new_discount",
-      "sale_price": 89.99,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 50.006,
-      "id": 41397951,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/6b39ffce9f788382517c8c6a1f4bce2c1a5770dbb89b27a93786cbdd3f969f84",
-      "name": {
-        "ar": "سيمبلي جل غسيل - للملابس الغامقة (2 لتر)",
-        "en": "Simply Laundry Gel - Black (2L)"
-      },
-      "price": 180.0,
-      "sale_price": 89.99,
-      "stock": 1
-    },
-    "pending": false
-  },
   "45450291": {
     "notified": {
       "discount_percent": 58.095,
@@ -543,35 +403,7 @@
       },
       "price": 5.25,
       "sale_price": 2.2,
-      "stock": 5
-    },
-    "pending": false
-  },
-  "45450292": {
-    "notified": {
-      "discount_percent": 80.5,
-      "id": 45450292,
-      "image": "https://i.ibb.co/tTkV7pPS/Capture.png",
-      "name": {
-        "ar": "شيفي ميكس مرقة لحم (18 جم)",
-        "en": "Chefy Mix Beef Bouillon (18g)"
-      },
-      "price": 6.0,
-      "reason": "new_discount",
-      "sale_price": 1.17,
-      "stock": 11
-    },
-    "observed": {
-      "discount_percent": 80.5,
-      "id": 45450292,
-      "image": "https://i.ibb.co/tTkV7pPS/Capture.png",
-      "name": {
-        "ar": "شيفي ميكس مرقة لحم (18 جم)",
-        "en": "Chefy Mix Beef Bouillon (18g)"
-      },
-      "price": 6.0,
-      "sale_price": 1.17,
-      "stock": 11
+      "stock": 0
     },
     "pending": false
   },
@@ -683,7 +515,7 @@
       },
       "price": 110.0,
       "sale_price": 43.99,
-      "stock": 11
+      "stock": 0
     },
     "pending": false
   },
@@ -711,7 +543,7 @@
       },
       "price": 110.0,
       "sale_price": 54.99,
-      "stock": 11
+      "stock": 9
     },
     "pending": false
   },
@@ -903,7 +735,7 @@
       },
       "price": 398.5,
       "sale_price": 199.24,
-      "stock": 8
+      "stock": 10
     },
     "pending": false
   },
