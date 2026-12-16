@@ -1,4 +1,32 @@
 {
+  "13999529": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 13999529,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/50f3e05697d517b822d2a5d82c2bffc94d5f171315893bf1fa09e65e9fe066a1",
+      "name": {
+        "ar": "2x بريدفاست بندق ني (200ج)",
+        "en": "2x Breadfast Raw Hazelnut (200g)"
+      },
+      "price": 590.0,
+      "reason": "new_discount",
+      "sale_price": 295.0,
+      "stock": 12
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 13999529,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/50f3e05697d517b822d2a5d82c2bffc94d5f171315893bf1fa09e65e9fe066a1",
+      "name": {
+        "ar": "2x بريدفاست بندق ني (200ج)",
+        "en": "2x Breadfast Raw Hazelnut (200g)"
+      },
+      "price": 590.0,
+      "sale_price": 295.0,
+      "stock": 12
+    },
+    "pending": false
+  },
   "17471569": {
     "notified": {
       "discount_percent": 50.0,
@@ -295,6 +323,62 @@
     },
     "pending": false
   },
+  "39686429": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 39686429,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e95a4ccfd1ebf8857f52e312f0d12092ab1ff38d886207c1d9774a50ed565579",
+      "name": {
+        "ar": "جيليت فيوجن بروجلاید ماكينة حلاقة كهربائية للرجال (1ماكينة)",
+        "en": "Gillette Fusion ProGlide Men's Electric Shaver (1Razor)"
+      },
+      "price": 820.0,
+      "reason": "new_discount",
+      "sale_price": 410.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 39686429,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e95a4ccfd1ebf8857f52e312f0d12092ab1ff38d886207c1d9774a50ed565579",
+      "name": {
+        "ar": "جيليت فيوجن بروجلاید ماكينة حلاقة كهربائية للرجال (1ماكينة)",
+        "en": "Gillette Fusion ProGlide Men's Electric Shaver (1Razor)"
+      },
+      "price": 820.0,
+      "sale_price": 410.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "39686430": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 39686430,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b18cc331f05c1d9ee09744897deb1b7469ebe105662f2a3b266b221cadf35f2b",
+      "name": {
+        "ar": "جيليت ماتش3 تربو شفرات حلاقة بثلاث شفرات للرجال (4قطع)",
+        "en": "Gillette Mach3 Turbo Men's Razor 3 Blade Refills (4Pieces)"
+      },
+      "price": 530.0,
+      "reason": "new_discount",
+      "sale_price": 265.0,
+      "stock": 7
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 39686430,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b18cc331f05c1d9ee09744897deb1b7469ebe105662f2a3b266b221cadf35f2b",
+      "name": {
+        "ar": "جيليت ماتش3 تربو شفرات حلاقة بثلاث شفرات للرجال (4قطع)",
+        "en": "Gillette Mach3 Turbo Men's Razor 3 Blade Refills (4Pieces)"
+      },
+      "price": 530.0,
+      "sale_price": 265.0,
+      "stock": 7
+    },
+    "pending": false
+  },
   "39686431": {
     "notified": {
       "discount_percent": 50.0,
@@ -348,6 +432,62 @@
       "price": 424.25,
       "sale_price": 212.12,
       "stock": 10
+    },
+    "pending": false
+  },
+  "41619160": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 41619160,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f4cf7056028de65b59aa60f290ed4f775042d5205373483a7bc29f03734849de",
+      "name": {
+        "ar": "فشار مملح بالجبنة من بريدفاست (١١٠ غرامًا)",
+        "en": "Breadfast Salted & Cheese Mix Popcorn Bucket (110g)"
+      },
+      "price": 150.0,
+      "reason": "new_discount",
+      "sale_price": 75.0,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 41619160,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f4cf7056028de65b59aa60f290ed4f775042d5205373483a7bc29f03734849de",
+      "name": {
+        "ar": "فشار مملح بالجبنة من بريدفاست (١١٠ غرامًا)",
+        "en": "Breadfast Salted & Cheese Mix Popcorn Bucket (110g)"
+      },
+      "price": 150.0,
+      "sale_price": 75.0,
+      "stock": 6
+    },
+    "pending": false
+  },
+  "44736635": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 44736635,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/23aa86c22c38ba863a1ec89dab444d63be124f4964c5ebb066bd2904dc76dae3",
+      "name": {
+        "ar": "5x بريدفاست شيكولاتة الحليب سادة (75 جرام)",
+        "en": "5x Breadfast Milk Chocolate (100% Real Cocoa) (75g)"
+      },
+      "price": 598.0,
+      "reason": "new_discount",
+      "sale_price": 299.0,
+      "stock": 9
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44736635,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/23aa86c22c38ba863a1ec89dab444d63be124f4964c5ebb066bd2904dc76dae3",
+      "name": {
+        "ar": "5x بريدفاست شيكولاتة الحليب سادة (75 جرام)",
+        "en": "5x Breadfast Milk Chocolate (100% Real Cocoa) (75g)"
+      },
+      "price": 598.0,
+      "sale_price": 299.0,
+      "stock": 9
     },
     "pending": false
   },
