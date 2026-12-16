@@ -323,34 +323,6 @@
     },
     "pending": false
   },
-  "39686430": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 39686430,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b18cc331f05c1d9ee09744897deb1b7469ebe105662f2a3b266b221cadf35f2b",
-      "name": {
-        "ar": "جيليت ماتش3 تربو شفرات حلاقة بثلاث شفرات للرجال (4قطع)",
-        "en": "Gillette Mach3 Turbo Men's Razor 3 Blade Refills (4Pieces)"
-      },
-      "price": 530.0,
-      "reason": "new_discount",
-      "sale_price": 265.0,
-      "stock": 7
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 39686430,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b18cc331f05c1d9ee09744897deb1b7469ebe105662f2a3b266b221cadf35f2b",
-      "name": {
-        "ar": "جيليت ماتش3 تربو شفرات حلاقة بثلاث شفرات للرجال (4قطع)",
-        "en": "Gillette Mach3 Turbo Men's Razor 3 Blade Refills (4Pieces)"
-      },
-      "price": 530.0,
-      "sale_price": 265.0,
-      "stock": 7
-    },
-    "pending": false
-  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
