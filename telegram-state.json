@@ -351,34 +351,6 @@
     },
     "pending": false
   },
-  "41003119": {
-    "notified": {
-      "discount_percent": 50.001,
-      "id": 41003119,
-      "image": "https://i.ibb.co/Z1gVT5cX/STRAWBERRIES-CREAM.png",
-      "name": {
-        "ar": "هاجين داز آيس كريم فراولة وكريمة (460 مل)",
-        "en": "Haagen-Dazs Strawberries & Cream Ice Cream (460ml)"
-      },
-      "price": 424.25,
-      "reason": "new_discount",
-      "sale_price": 212.12,
-      "stock": 10
-    },
-    "observed": {
-      "discount_percent": 50.001,
-      "id": 41003119,
-      "image": "https://i.ibb.co/Z1gVT5cX/STRAWBERRIES-CREAM.png",
-      "name": {
-        "ar": "هاجين داز آيس كريم فراولة وكريمة (460 مل)",
-        "en": "Haagen-Dazs Strawberries & Cream Ice Cream (460ml)"
-      },
-      "price": 424.25,
-      "sale_price": 212.12,
-      "stock": 10
-    },
-    "pending": false
-  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
