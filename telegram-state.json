@@ -27,90 +27,6 @@
     },
     "pending": false
   },
-  "2165930": {
-    "notified": {
-      "discount_percent": 70.238,
-      "id": 2165930,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2021/11/زعتر-بري-1.png",
-      "name": {
-        "ar": "زعتر بري (100 جرام)",
-        "en": "Thyme (100g)"
-      },
-      "price": 21.0,
-      "reason": "new_discount",
-      "sale_price": 6.25,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 70.238,
-      "id": 2165930,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2021/11/زعتر-بري-1.png",
-      "name": {
-        "ar": "زعتر بري (100 جرام)",
-        "en": "Thyme (100g)"
-      },
-      "price": 21.0,
-      "sale_price": 6.25,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "2165975": {
-    "notified": {
-      "discount_percent": 70.455,
-      "id": 2165975,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2021/11/روزماري.png",
-      "name": {
-        "ar": "روزماري (100 جرام)",
-        "en": "Rosemary (100g)"
-      },
-      "price": 22.0,
-      "reason": "new_discount",
-      "sale_price": 6.5,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 70.455,
-      "id": 2165975,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2021/11/روزماري.png",
-      "name": {
-        "ar": "روزماري (100 جرام)",
-        "en": "Rosemary (100g)"
-      },
-      "price": 22.0,
-      "sale_price": 6.5,
-      "stock": 2
-    },
-    "pending": false
-  },
-  "2166239": {
-    "notified": {
-      "discount_percent": 94.737,
-      "id": 2166239,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/D8B1D98AD8ADD8A7D986.png",
-      "name": {
-        "ar": "ريحان (100 جرام)",
-        "en": "Basil (100g)"
-      },
-      "price": 19.0,
-      "reason": "new_discount",
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 94.737,
-      "id": 2166239,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/D8B1D98AD8ADD8A7D986.png",
-      "name": {
-        "ar": "ريحان (100 جرام)",
-        "en": "Basil (100g)"
-      },
-      "price": 19.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "21728413": {
     "notified": {
       "discount_percent": 50.0,
@@ -323,34 +239,6 @@
     },
     "pending": false
   },
-  "3367275": {
-    "notified": {
-      "discount_percent": 71.429,
-      "id": 3367275,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1red.png",
-      "name": {
-        "ar": "جريبفروت احمر (1 كيلو)",
-        "en": "Red Grapefruit (1kg)"
-      },
-      "price": 35.0,
-      "reason": "new_discount",
-      "sale_price": 10.0,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 71.429,
-      "id": 3367275,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1red.png",
-      "name": {
-        "ar": "جريبفروت احمر (1 كيلو)",
-        "en": "Red Grapefruit (1kg)"
-      },
-      "price": 35.0,
-      "sale_price": 10.0,
-      "stock": 2
-    },
-    "pending": false
-  },
   "3367277": {
     "notified": {
       "discount_percent": 57.0,
@@ -403,7 +291,7 @@
       },
       "price": 30.0,
       "sale_price": 9.0,
-      "stock": 5
+      "stock": 1
     },
     "pending": false
   },
@@ -432,146 +320,6 @@
       "price": 33.0,
       "sale_price": 16.5,
       "stock": 0
-    },
-    "pending": false
-  },
-  "411858": {
-    "notified": {
-      "discount_percent": 70.192,
-      "id": 411858,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/af69d4cbfddd2f716e1e1ce876be0127add14cdfd1b85727fd30014b34363994",
-      "name": {
-        "ar": "كرنب أبيض (1 قطعة)",
-        "en": "White Cabbage (1 piece)"
-      },
-      "price": 26.0,
-      "reason": "new_discount",
-      "sale_price": 7.75,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 70.192,
-      "id": 411858,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/af69d4cbfddd2f716e1e1ce876be0127add14cdfd1b85727fd30014b34363994",
-      "name": {
-        "ar": "كرنب أبيض (1 قطعة)",
-        "en": "White Cabbage (1 piece)"
-      },
-      "price": 26.0,
-      "sale_price": 7.75,
-      "stock": 3
-    },
-    "pending": false
-  },
-  "411859": {
-    "notified": {
-      "discount_percent": 70.192,
-      "id": 411859,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Red-cabbage.png",
-      "name": {
-        "ar": "كرنب أحمر (1 قطعة)",
-        "en": "Red Cabbage (1 piece)"
-      },
-      "price": 26.0,
-      "reason": "new_discount",
-      "sale_price": 7.75,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 70.192,
-      "id": 411859,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Red-cabbage.png",
-      "name": {
-        "ar": "كرنب أحمر (1 قطعة)",
-        "en": "Red Cabbage (1 piece)"
-      },
-      "price": 26.0,
-      "sale_price": 7.75,
-      "stock": 2
-    },
-    "pending": false
-  },
-  "411910": {
-    "notified": {
-      "discount_percent": 91.667,
-      "id": 411910,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Green-fennel-leaf.png",
-      "name": {
-        "ar": "شبت (100 جرام)",
-        "en": "Dill (100g)"
-      },
-      "price": 12.0,
-      "reason": "new_discount",
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 91.667,
-      "id": 411910,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Green-fennel-leaf.png",
-      "name": {
-        "ar": "شبت (100 جرام)",
-        "en": "Dill (100g)"
-      },
-      "price": 12.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "411916": {
-    "notified": {
-      "discount_percent": 91.667,
-      "id": 411916,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Parsley.png",
-      "name": {
-        "ar": "بقدونس (100 جرام)",
-        "en": "Parsley (100g)"
-      },
-      "price": 12.0,
-      "reason": "new_discount",
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 91.667,
-      "id": 411916,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Parsley.png",
-      "name": {
-        "ar": "بقدونس (100 جرام)",
-        "en": "Parsley (100g)"
-      },
-      "price": 12.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "411922": {
-    "notified": {
-      "discount_percent": 91.667,
-      "id": 411922,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Coriander.png",
-      "name": {
-        "ar": "كزبرة (100 جرام)",
-        "en": "Coriander (100g)"
-      },
-      "price": 12.0,
-      "reason": "new_discount",
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 91.667,
-      "id": 411922,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Coriander.png",
-      "name": {
-        "ar": "كزبرة (100 جرام)",
-        "en": "Coriander (100g)"
-      },
-      "price": 12.0,
-      "sale_price": 1.0,
-      "stock": 1
     },
     "pending": false
   },
@@ -767,34 +515,6 @@
     },
     "pending": false
   },
-  "5909737": {
-    "notified": {
-      "discount_percent": 69.565,
-      "id": 5909737,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/image.png",
-      "name": {
-        "ar": "كانتلوب (1قطعة)",
-        "en": "Cantaloupe (1 Piece)"
-      },
-      "price": 23.0,
-      "reason": "new_discount",
-      "sale_price": 7.0,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 69.565,
-      "id": 5909737,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/image.png",
-      "name": {
-        "ar": "كانتلوب (1قطعة)",
-        "en": "Cantaloupe (1 Piece)"
-      },
-      "price": 23.0,
-      "sale_price": 7.0,
-      "stock": 2
-    },
-    "pending": false
-  },
   "60673187": {
     "notified": {
       "discount_percent": 50.0,
@@ -919,7 +639,7 @@
       },
       "price": 16.95,
       "sale_price": 1.0,
-      "stock": 12
+      "stock": 1
     },
     "pending": false
   },
@@ -946,34 +666,6 @@
         "en": "Mint (100g)"
       },
       "price": 12.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "72694451": {
-    "notified": {
-      "discount_percent": 94.444,
-      "id": 72694451,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/140d0f1b3bdb403a3cbf3b9b1c567820c2b7bcbb19ea0407fb71a7600cd6fd87",
-      "name": {
-        "ar": "بصل اخضر (125جم)",
-        "en": "Spring Onion (125g)"
-      },
-      "price": 18.0,
-      "reason": "new_discount",
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 94.444,
-      "id": 72694451,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/140d0f1b3bdb403a3cbf3b9b1c567820c2b7bcbb19ea0407fb71a7600cd6fd87",
-      "name": {
-        "ar": "بصل اخضر (125جم)",
-        "en": "Spring Onion (125g)"
-      },
-      "price": 18.0,
       "sale_price": 1.0,
       "stock": 1
     },
