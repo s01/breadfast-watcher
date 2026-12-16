@@ -295,6 +295,62 @@
     },
     "pending": false
   },
+  "39686431": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 39686431,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/794223a07df2c8844a091aa1ccb939e734078255a7ece02da67c1d68904a3c44",
+      "name": {
+        "ar": "جيليت ماتش3+ ماكينات حلاقة (5قطع)",
+        "en": "Gillette Mach3+ Razors (5Pieces)"
+      },
+      "price": 610.0,
+      "reason": "new_discount",
+      "sale_price": 305.0,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 39686431,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/794223a07df2c8844a091aa1ccb939e734078255a7ece02da67c1d68904a3c44",
+      "name": {
+        "ar": "جيليت ماتش3+ ماكينات حلاقة (5قطع)",
+        "en": "Gillette Mach3+ Razors (5Pieces)"
+      },
+      "price": 610.0,
+      "sale_price": 305.0,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "41003119": {
+    "notified": {
+      "discount_percent": 50.001,
+      "id": 41003119,
+      "image": "https://i.ibb.co/Z1gVT5cX/STRAWBERRIES-CREAM.png",
+      "name": {
+        "ar": "هاجين داز آيس كريم فراولة وكريمة (460 مل)",
+        "en": "Haagen-Dazs Strawberries & Cream Ice Cream (460ml)"
+      },
+      "price": 424.25,
+      "reason": "new_discount",
+      "sale_price": 212.12,
+      "stock": 10
+    },
+    "observed": {
+      "discount_percent": 50.001,
+      "id": 41003119,
+      "image": "https://i.ibb.co/Z1gVT5cX/STRAWBERRIES-CREAM.png",
+      "name": {
+        "ar": "هاجين داز آيس كريم فراولة وكريمة (460 مل)",
+        "en": "Haagen-Dazs Strawberries & Cream Ice Cream (460ml)"
+      },
+      "price": 424.25,
+      "sale_price": 212.12,
+      "stock": 10
+    },
+    "pending": false
+  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
@@ -584,6 +640,34 @@
       "price": 480.0,
       "sale_price": 240.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "69932563": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 69932563,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/60007402d9937a251be6e3b5eb9c90ede554ea978d90178dfe092de09f1d6b1e",
+      "name": {
+        "ar": "ابسيس حلويات شرقية مشكل (200 جرام)",
+        "en": "Ibsais Mix Oriental Sweets (200g)"
+      },
+      "price": 300.0,
+      "reason": "new_discount",
+      "sale_price": 150.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 69932563,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/60007402d9937a251be6e3b5eb9c90ede554ea978d90178dfe092de09f1d6b1e",
+      "name": {
+        "ar": "ابسيس حلويات شرقية مشكل (200 جرام)",
+        "en": "Ibsais Mix Oriental Sweets (200g)"
+      },
+      "price": 300.0,
+      "sale_price": 150.0,
+      "stock": 2
     },
     "pending": false
   },
