@@ -487,34 +487,6 @@
     },
     "pending": false
   },
-  "56405919": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 56405919,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/806d1e14969505d31f18c798bae405436312ded37ef448e4640aae5d79310fbe",
-      "name": {
-        "ar": "ديبسي بيتسي راسبيري في شيكولاته خاليه من السكر",
-        "en": "Dipsy Bitsy Raspberries Dipped in Sugar Free Chocolate"
-      },
-      "price": 185.5,
-      "reason": "new_discount",
-      "sale_price": 92.75,
-      "stock": 11
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 56405919,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/806d1e14969505d31f18c798bae405436312ded37ef448e4640aae5d79310fbe",
-      "name": {
-        "ar": "ديبسي بيتسي راسبيري في شيكولاته خاليه من السكر",
-        "en": "Dipsy Bitsy Raspberries Dipped in Sugar Free Chocolate"
-      },
-      "price": 185.5,
-      "sale_price": 92.75,
-      "stock": 11
-    },
-    "pending": false
-  },
   "56593081": {
     "notified": {
       "discount_percent": 50.0,
