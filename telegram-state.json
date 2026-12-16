@@ -71,62 +71,6 @@
     },
     "pending": false
   },
-  "21770694": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 21770694,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/a44831300f5ed724352dba5f1fc02f660c87e04d742e39592f5082bb8418f01a",
-      "name": {
-        "ar": "كان كيك جزر بالقرفة (160 جم)",
-        "en": "Can Cake Carrot Cinnamon (160g)"
-      },
-      "price": 147.0,
-      "reason": "new_discount",
-      "sale_price": 73.5,
-      "stock": 4
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21770694,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/a44831300f5ed724352dba5f1fc02f660c87e04d742e39592f5082bb8418f01a",
-      "name": {
-        "ar": "كان كيك جزر بالقرفة (160 جم)",
-        "en": "Can Cake Carrot Cinnamon (160g)"
-      },
-      "price": 147.0,
-      "sale_price": 73.5,
-      "stock": 4
-    },
-    "pending": false
-  },
-  "21771116": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 21771116,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e6605e5ccd58f9684d49d68a1843389cf179f401ab0c3923bfe38da95941efc0",
-      "name": {
-        "ar": "كان كيك زيستي كراميل (160 جم)",
-        "en": "Can Cake Zesty Crumble (160g)"
-      },
-      "price": 157.5,
-      "reason": "new_discount",
-      "sale_price": 78.75,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21771116,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e6605e5ccd58f9684d49d68a1843389cf179f401ab0c3923bfe38da95941efc0",
-      "name": {
-        "ar": "كان كيك زيستي كراميل (160 جم)",
-        "en": "Can Cake Zesty Crumble (160g)"
-      },
-      "price": 157.5,
-      "sale_price": 78.75,
-      "stock": 2
-    },
-    "pending": false
-  },
   "21781255": {
     "notified": {
       "discount_percent": 50.0,
@@ -152,34 +96,6 @@
       "price": 178.5,
       "sale_price": 89.25,
       "stock": 3
-    },
-    "pending": false
-  },
-  "21781259": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 21781259,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/4935094d93c507b11fd2b5980b5efeb6af4b7cab72448a58d96911f32fa1b6c9",
-      "name": {
-        "ar": "كان كيك شوكو لوكو بيري (160 جم)",
-        "en": "Can Cake Choco Loco Berry (160g)"
-      },
-      "price": 178.5,
-      "reason": "new_discount",
-      "sale_price": 89.25,
-      "stock": 6
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21781259,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/4935094d93c507b11fd2b5980b5efeb6af4b7cab72448a58d96911f32fa1b6c9",
-      "name": {
-        "ar": "كان كيك شوكو لوكو بيري (160 جم)",
-        "en": "Can Cake Choco Loco Berry (160g)"
-      },
-      "price": 178.5,
-      "sale_price": 89.25,
-      "stock": 5
     },
     "pending": false
   },
