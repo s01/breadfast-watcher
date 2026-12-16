@@ -71,6 +71,146 @@
     },
     "pending": false
   },
+  "21770694": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 21770694,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a44831300f5ed724352dba5f1fc02f660c87e04d742e39592f5082bb8418f01a",
+      "name": {
+        "ar": "كان كيك جزر بالقرفة (160 جم)",
+        "en": "Can Cake Carrot Cinnamon (160g)"
+      },
+      "price": 147.0,
+      "reason": "new_discount",
+      "sale_price": 73.5,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 21770694,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a44831300f5ed724352dba5f1fc02f660c87e04d742e39592f5082bb8418f01a",
+      "name": {
+        "ar": "كان كيك جزر بالقرفة (160 جم)",
+        "en": "Can Cake Carrot Cinnamon (160g)"
+      },
+      "price": 147.0,
+      "sale_price": 73.5,
+      "stock": 4
+    },
+    "pending": false
+  },
+  "21771116": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 21771116,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e6605e5ccd58f9684d49d68a1843389cf179f401ab0c3923bfe38da95941efc0",
+      "name": {
+        "ar": "كان كيك زيستي كراميل (160 جم)",
+        "en": "Can Cake Zesty Crumble (160g)"
+      },
+      "price": 157.5,
+      "reason": "new_discount",
+      "sale_price": 78.75,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 21771116,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e6605e5ccd58f9684d49d68a1843389cf179f401ab0c3923bfe38da95941efc0",
+      "name": {
+        "ar": "كان كيك زيستي كراميل (160 جم)",
+        "en": "Can Cake Zesty Crumble (160g)"
+      },
+      "price": 157.5,
+      "sale_price": 78.75,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "21781255": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 21781255,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/476b5f66fd1ed78d2d610c169032de54a47691cc669272d876ac85c81664e03b",
+      "name": {
+        "ar": "كان كيك فادج كراميل مملح (160جم)",
+        "en": "Can Cake Salty Caramel Fudge (160g)"
+      },
+      "price": 178.5,
+      "reason": "new_discount",
+      "sale_price": 89.25,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 21781255,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/476b5f66fd1ed78d2d610c169032de54a47691cc669272d876ac85c81664e03b",
+      "name": {
+        "ar": "كان كيك فادج كراميل مملح (160جم)",
+        "en": "Can Cake Salty Caramel Fudge (160g)"
+      },
+      "price": 178.5,
+      "sale_price": 89.25,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "21781259": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 21781259,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4935094d93c507b11fd2b5980b5efeb6af4b7cab72448a58d96911f32fa1b6c9",
+      "name": {
+        "ar": "كان كيك شوكو لوكو بيري (160 جم)",
+        "en": "Can Cake Choco Loco Berry (160g)"
+      },
+      "price": 178.5,
+      "reason": "new_discount",
+      "sale_price": 89.25,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 21781259,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4935094d93c507b11fd2b5980b5efeb6af4b7cab72448a58d96911f32fa1b6c9",
+      "name": {
+        "ar": "كان كيك شوكو لوكو بيري (160 جم)",
+        "en": "Can Cake Choco Loco Berry (160g)"
+      },
+      "price": 178.5,
+      "sale_price": 89.25,
+      "stock": 6
+    },
+    "pending": false
+  },
+  "21781870": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 21781870,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/cb2928cc8e2fe936ac2afb46719cc5d9ef461940e19044c2f3cb47889d045c7d",
+      "name": {
+        "ar": "كان كيك شوكولاته بالبسكوت المكرمل (160جم)",
+        "en": "Can Cake Caramelized Biscuit Milk Chocolate Cake (160g)"
+      },
+      "price": 189.0,
+      "reason": "new_discount",
+      "sale_price": 94.5,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 21781870,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/cb2928cc8e2fe936ac2afb46719cc5d9ef461940e19044c2f3cb47889d045c7d",
+      "name": {
+        "ar": "كان كيك شوكولاته بالبسكوت المكرمل (160جم)",
+        "en": "Can Cake Caramelized Biscuit Milk Chocolate Cake (160g)"
+      },
+      "price": 189.0,
+      "sale_price": 94.5,
+      "stock": 3
+    },
+    "pending": false
+  },
   "249929": {
     "notified": {
       "discount_percent": 50.0,
@@ -323,6 +463,34 @@
     },
     "pending": false
   },
+  "48519349": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 48519349,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3d51f391f402d484ba659114ad728e40d3535aa629012cc84e70e639aef01687",
+      "name": {
+        "ar": "ديبسي بيتسي بيكان مكرمل تشيز كيك (85 جم)",
+        "en": "Dipsy Bitsy Caramelised Pecan Cheesecake (85g)"
+      },
+      "price": 175.0,
+      "reason": "new_discount",
+      "sale_price": 87.5,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 48519349,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3d51f391f402d484ba659114ad728e40d3535aa629012cc84e70e639aef01687",
+      "name": {
+        "ar": "ديبسي بيتسي بيكان مكرمل تشيز كيك (85 جم)",
+        "en": "Dipsy Bitsy Caramelised Pecan Cheesecake (85g)"
+      },
+      "price": 175.0,
+      "sale_price": 87.5,
+      "stock": 11
+    },
+    "pending": false
+  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
@@ -428,6 +596,34 @@
       "price": 580.0,
       "sale_price": 290.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "56405919": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 56405919,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/806d1e14969505d31f18c798bae405436312ded37ef448e4640aae5d79310fbe",
+      "name": {
+        "ar": "ديبسي بيتسي راسبيري في شيكولاته خاليه من السكر",
+        "en": "Dipsy Bitsy Raspberries Dipped in Sugar Free Chocolate"
+      },
+      "price": 185.5,
+      "reason": "new_discount",
+      "sale_price": 92.75,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 56405919,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/806d1e14969505d31f18c798bae405436312ded37ef448e4640aae5d79310fbe",
+      "name": {
+        "ar": "ديبسي بيتسي راسبيري في شيكولاته خاليه من السكر",
+        "en": "Dipsy Bitsy Raspberries Dipped in Sugar Free Chocolate"
+      },
+      "price": 185.5,
+      "sale_price": 92.75,
+      "stock": 11
     },
     "pending": false
   },
@@ -640,6 +836,34 @@
       "price": 600.0,
       "sale_price": 300.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "9169928": {
+    "notified": {
+      "discount_percent": 73.333,
+      "id": 9169928,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/03/Untitled-1-Recovered-Recovered-1-1.png",
+      "name": {
+        "ar": "كنور خلطة بهارات البطاطس (6 جم)",
+        "en": "Knorr Potato Seasoning (6g)"
+      },
+      "price": 3.75,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 73.333,
+      "id": 9169928,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/03/Untitled-1-Recovered-Recovered-1-1.png",
+      "name": {
+        "ar": "كنور خلطة بهارات البطاطس (6 جم)",
+        "en": "Knorr Potato Seasoning (6g)"
+      },
+      "price": 3.75,
+      "sale_price": 1.0,
+      "stock": 1
     },
     "pending": false
   }
