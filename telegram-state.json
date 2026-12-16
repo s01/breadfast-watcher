@@ -71,62 +71,6 @@
     },
     "pending": false
   },
-  "21781255": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 21781255,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/476b5f66fd1ed78d2d610c169032de54a47691cc669272d876ac85c81664e03b",
-      "name": {
-        "ar": "كان كيك فادج كراميل مملح (160جم)",
-        "en": "Can Cake Salty Caramel Fudge (160g)"
-      },
-      "price": 178.5,
-      "reason": "new_discount",
-      "sale_price": 89.25,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21781255,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/476b5f66fd1ed78d2d610c169032de54a47691cc669272d876ac85c81664e03b",
-      "name": {
-        "ar": "كان كيك فادج كراميل مملح (160جم)",
-        "en": "Can Cake Salty Caramel Fudge (160g)"
-      },
-      "price": 178.5,
-      "sale_price": 89.25,
-      "stock": 3
-    },
-    "pending": false
-  },
-  "21781870": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 21781870,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/cb2928cc8e2fe936ac2afb46719cc5d9ef461940e19044c2f3cb47889d045c7d",
-      "name": {
-        "ar": "كان كيك شوكولاته بالبسكوت المكرمل (160جم)",
-        "en": "Can Cake Caramelized Biscuit Milk Chocolate Cake (160g)"
-      },
-      "price": 189.0,
-      "reason": "new_discount",
-      "sale_price": 94.5,
-      "stock": 3
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21781870,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/cb2928cc8e2fe936ac2afb46719cc5d9ef461940e19044c2f3cb47889d045c7d",
-      "name": {
-        "ar": "كان كيك شوكولاته بالبسكوت المكرمل (160جم)",
-        "en": "Can Cake Caramelized Biscuit Milk Chocolate Cake (160g)"
-      },
-      "price": 189.0,
-      "sale_price": 94.5,
-      "stock": 3
-    },
-    "pending": false
-  },
   "249929": {
     "notified": {
       "discount_percent": 50.0,
@@ -667,34 +611,6 @@
       },
       "price": 600.0,
       "sale_price": 300.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "9169928": {
-    "notified": {
-      "discount_percent": 73.333,
-      "id": 9169928,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/03/Untitled-1-Recovered-Recovered-1-1.png",
-      "name": {
-        "ar": "كنور خلطة بهارات البطاطس (6 جم)",
-        "en": "Knorr Potato Seasoning (6g)"
-      },
-      "price": 3.75,
-      "reason": "new_discount",
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 73.333,
-      "id": 9169928,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/03/Untitled-1-Recovered-Recovered-1-1.png",
-      "name": {
-        "ar": "كنور خلطة بهارات البطاطس (6 جم)",
-        "en": "Knorr Potato Seasoning (6g)"
-      },
-      "price": 3.75,
-      "sale_price": 1.0,
       "stock": 0
     },
     "pending": false
