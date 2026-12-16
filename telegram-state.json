@@ -1,32 +1,4 @@
 {
-  "13999529": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 13999529,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/50f3e05697d517b822d2a5d82c2bffc94d5f171315893bf1fa09e65e9fe066a1",
-      "name": {
-        "ar": "2x بريدفاست بندق ني (200ج)",
-        "en": "2x Breadfast Raw Hazelnut (200g)"
-      },
-      "price": 590.0,
-      "reason": "new_discount",
-      "sale_price": 295.0,
-      "stock": 12
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 13999529,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/50f3e05697d517b822d2a5d82c2bffc94d5f171315893bf1fa09e65e9fe066a1",
-      "name": {
-        "ar": "2x بريدفاست بندق ني (200ج)",
-        "en": "2x Breadfast Raw Hazelnut (200g)"
-      },
-      "price": 590.0,
-      "sale_price": 295.0,
-      "stock": 12
-    },
-    "pending": false
-  },
   "17471569": {
     "notified": {
       "discount_percent": 50.0,
@@ -407,62 +379,6 @@
     },
     "pending": false
   },
-  "41619160": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 41619160,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/f4cf7056028de65b59aa60f290ed4f775042d5205373483a7bc29f03734849de",
-      "name": {
-        "ar": "فشار مملح بالجبنة من بريدفاست (١١٠ غرامًا)",
-        "en": "Breadfast Salted & Cheese Mix Popcorn Bucket (110g)"
-      },
-      "price": 150.0,
-      "reason": "new_discount",
-      "sale_price": 75.0,
-      "stock": 6
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 41619160,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/f4cf7056028de65b59aa60f290ed4f775042d5205373483a7bc29f03734849de",
-      "name": {
-        "ar": "فشار مملح بالجبنة من بريدفاست (١١٠ غرامًا)",
-        "en": "Breadfast Salted & Cheese Mix Popcorn Bucket (110g)"
-      },
-      "price": 150.0,
-      "sale_price": 75.0,
-      "stock": 3
-    },
-    "pending": false
-  },
-  "44736635": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 44736635,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/23aa86c22c38ba863a1ec89dab444d63be124f4964c5ebb066bd2904dc76dae3",
-      "name": {
-        "ar": "5x بريدفاست شيكولاتة الحليب سادة (75 جرام)",
-        "en": "5x Breadfast Milk Chocolate (100% Real Cocoa) (75g)"
-      },
-      "price": 598.0,
-      "reason": "new_discount",
-      "sale_price": 299.0,
-      "stock": 9
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 44736635,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/23aa86c22c38ba863a1ec89dab444d63be124f4964c5ebb066bd2904dc76dae3",
-      "name": {
-        "ar": "5x بريدفاست شيكولاتة الحليب سادة (75 جرام)",
-        "en": "5x Breadfast Milk Chocolate (100% Real Cocoa) (75g)"
-      },
-      "price": 598.0,
-      "sale_price": 299.0,
-      "stock": 7
-    },
-    "pending": false
-  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
@@ -752,34 +668,6 @@
       "price": 480.0,
       "sale_price": 240.0,
       "stock": 0
-    },
-    "pending": false
-  },
-  "69932563": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 69932563,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/60007402d9937a251be6e3b5eb9c90ede554ea978d90178dfe092de09f1d6b1e",
-      "name": {
-        "ar": "ابسيس حلويات شرقية مشكل (200 جرام)",
-        "en": "Ibsais Mix Oriental Sweets (200g)"
-      },
-      "price": 300.0,
-      "reason": "new_discount",
-      "sale_price": 150.0,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 69932563,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/60007402d9937a251be6e3b5eb9c90ede554ea978d90178dfe092de09f1d6b1e",
-      "name": {
-        "ar": "ابسيس حلويات شرقية مشكل (200 جرام)",
-        "en": "Ibsais Mix Oriental Sweets (200g)"
-      },
-      "price": 300.0,
-      "sale_price": 150.0,
-      "stock": 2
     },
     "pending": false
   },
