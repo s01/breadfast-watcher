@@ -559,34 +559,6 @@
     },
     "pending": false
   },
-  "64116164": {
-    "notified": {
-      "discount_percent": 50.02,
-      "id": 64116164,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/064cd4d3ff1c2ebf2403a9e514a260cc517ce356c075b3129297b1dee9c5a94b",
-      "name": {
-        "ar": "هاي برو جريك زبادي طبيعي (200 جم)",
-        "en": "HIPRO Greek Plain Yogurt (200g)"
-      },
-      "price": 49.5,
-      "reason": "new_discount",
-      "sale_price": 24.74,
-      "stock": 11
-    },
-    "observed": {
-      "discount_percent": 50.02,
-      "id": 64116164,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/064cd4d3ff1c2ebf2403a9e514a260cc517ce356c075b3129297b1dee9c5a94b",
-      "name": {
-        "ar": "هاي برو جريك زبادي طبيعي (200 جم)",
-        "en": "HIPRO Greek Plain Yogurt (200g)"
-      },
-      "price": 49.5,
-      "sale_price": 24.74,
-      "stock": 0
-    },
-    "pending": false
-  },
   "64499108": {
     "notified": {
       "discount_percent": 50.0,
