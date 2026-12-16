@@ -267,34 +267,6 @@
     },
     "pending": false
   },
-  "3697420": {
-    "notified": {
-      "discount_percent": 70.0,
-      "id": 3697420,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-ice.png",
-      "name": {
-        "ar": "كابوتشا (1 قطعه)",
-        "en": "Iceberg Lettuce (1 piece)"
-      },
-      "price": 30.0,
-      "reason": "new_discount",
-      "sale_price": 9.0,
-      "stock": 5
-    },
-    "observed": {
-      "discount_percent": 70.0,
-      "id": 3697420,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-ice.png",
-      "name": {
-        "ar": "كابوتشا (1 قطعه)",
-        "en": "Iceberg Lettuce (1 piece)"
-      },
-      "price": 30.0,
-      "sale_price": 9.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "38974124": {
     "notified": {
       "discount_percent": 50.0,
@@ -615,62 +587,6 @@
     },
     "pending": false
   },
-  "6481362": {
-    "notified": {
-      "discount_percent": 94.1,
-      "id": 6481362,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/a79950b9b858c71d9f8a94fb9cc21bba749bac2870448b6cc00c4b6f30dcf735",
-      "name": {
-        "ar": "بريدفاست رقائق البطاطس بملح البحر (48 جرام)",
-        "en": "Breadfast Kettle-Cooked Chips with Sea Salt (48g)"
-      },
-      "price": 16.95,
-      "reason": "new_discount",
-      "sale_price": 1.0,
-      "stock": 12
-    },
-    "observed": {
-      "discount_percent": 94.1,
-      "id": 6481362,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/a79950b9b858c71d9f8a94fb9cc21bba749bac2870448b6cc00c4b6f30dcf735",
-      "name": {
-        "ar": "بريدفاست رقائق البطاطس بملح البحر (48 جرام)",
-        "en": "Breadfast Kettle-Cooked Chips with Sea Salt (48g)"
-      },
-      "price": 16.95,
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "6898297": {
-    "notified": {
-      "discount_percent": 91.667,
-      "id": 6898297,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/D986D8B9D986D8B9.png",
-      "name": {
-        "ar": "نعناع (100 جرام)",
-        "en": "Mint (100g)"
-      },
-      "price": 12.0,
-      "reason": "new_discount",
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 91.667,
-      "id": 6898297,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/D986D8B9D986D8B9.png",
-      "name": {
-        "ar": "نعناع (100 جرام)",
-        "en": "Mint (100g)"
-      },
-      "price": 12.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "73276594": {
     "notified": {
       "discount_percent": 50.0,
@@ -696,34 +612,6 @@
       "price": 600.0,
       "sale_price": 300.0,
       "stock": 0
-    },
-    "pending": false
-  },
-  "735062": {
-    "notified": {
-      "discount_percent": 70.513,
-      "id": 735062,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Hot-Green-Pepper.png",
-      "name": {
-        "ar": "فلفل أخضر حار (250 جرام)",
-        "en": "Hot Green Pepper (250g)"
-      },
-      "price": 19.5,
-      "reason": "new_discount",
-      "sale_price": 5.75,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 70.513,
-      "id": 735062,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Hot-Green-Pepper.png",
-      "name": {
-        "ar": "فلفل أخضر حار (250 جرام)",
-        "en": "Hot Green Pepper (250g)"
-      },
-      "price": 19.5,
-      "sale_price": 5.75,
-      "stock": 1
     },
     "pending": false
   }
