@@ -2175,6 +2175,44 @@
     },
     "pending": false
   },
+  "2515:83454": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "discount_percent": 50.356,
+      "id": "2515:83454",
+      "image": "https://food-cdn.breadfast.com/1797507620948-eda496ce-2ad6-4fbb-b6fd-f1223bfc3895.jpg",
+      "merchant_name": "Hamza",
+      "name": {
+        "ar": "عرض السبيكة",
+        "en": "Gold Bar Deal"
+      },
+      "price": 421.0,
+      "sale_price": 209.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "2515:83455": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "discount_percent": 57.952,
+      "id": "2515:83455",
+      "image": "https://food-cdn.breadfast.com/1797507647995-db66540c-52c6-41ee-9573-218985099848.jpg",
+      "merchant_name": "Hamza",
+      "name": {
+        "ar": "عرض طقم الدهب",
+        "en": "Gold Set Deal"
+      },
+      "price": 547.0,
+      "sale_price": 230.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "2516:62129": {
     "notified": {
       "_catalogue": "restaurants",
