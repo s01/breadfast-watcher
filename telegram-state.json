@@ -79,7 +79,7 @@
       },
       "price": 6750.0,
       "sale_price": 3375.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -107,7 +107,7 @@
       },
       "price": 1873.19,
       "sale_price": 936.59,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -135,7 +135,7 @@
       },
       "price": 1850.0,
       "sale_price": 925.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -459,7 +459,7 @@
       },
       "price": 1840.0,
       "sale_price": 920.0,
-      "stock": 2
+      "stock": 1
     },
     "pending": false
   },
@@ -487,7 +487,7 @@
       },
       "price": 1700.0,
       "sale_price": 850.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -515,35 +515,7 @@
       },
       "price": 5068.6,
       "sale_price": 2534.3,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "26764360": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26764360,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/cica-7-relief-kit-3-step-cosrx-official-1-Photoroom-10.png",
-      "name": {
-        "ar": "لطافة خمرة قهوة او دي بارفان للجنسين (100 مل)",
-        "en": "Lattafa Khamrah Qahwa EDP For Unisex (100ml)"
-      },
-      "price": 1670.0,
-      "reason": "new_discount",
-      "sale_price": 835.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26764360,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/cica-7-relief-kit-3-step-cosrx-official-1-Photoroom-10.png",
-      "name": {
-        "ar": "لطافة خمرة قهوة او دي بارفان للجنسين (100 مل)",
-        "en": "Lattafa Khamrah Qahwa EDP For Unisex (100ml)"
-      },
-      "price": 1670.0,
-      "sale_price": 835.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -571,34 +543,6 @@
       },
       "price": 9100.0,
       "sale_price": 4550.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "26770445": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26770445,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/8011003825745.png",
-      "name": {
-        "ar": "فيرساتشي ديلان بلو او دو تواليت للرجال (100 مل)",
-        "en": "Versace Dylan Blue Pour Homme EDT For Him (100ml)"
-      },
-      "price": 4200.0,
-      "reason": "new_discount",
-      "sale_price": 2100.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26770445,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/8011003825745.png",
-      "name": {
-        "ar": "فيرساتشي ديلان بلو او دو تواليت للرجال (100 مل)",
-        "en": "Versace Dylan Blue Pour Homme EDT For Him (100ml)"
-      },
-      "price": 4200.0,
-      "sale_price": 2100.0,
       "stock": 1
     },
     "pending": false
@@ -631,34 +575,6 @@
     },
     "pending": false
   },
-  "27892643": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 27892643,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/6290360595764.png",
-      "name": {
-        "ar": "لطافة ترياق او دو بارفان للجنسين (100 مل)",
-        "en": "Lattafa Teriaq EDP For Unisex (100ml)"
-      },
-      "price": 1750.0,
-      "reason": "new_discount",
-      "sale_price": 875.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 27892643,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/6290360595764.png",
-      "name": {
-        "ar": "لطافة ترياق او دو بارفان للجنسين (100 مل)",
-        "en": "Lattafa Teriaq EDP For Unisex (100ml)"
-      },
-      "price": 1750.0,
-      "sale_price": 875.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "27892991": {
     "notified": {
       "discount_percent": 50.0,
@@ -683,7 +599,7 @@
       },
       "price": 2490.0,
       "sale_price": 1245.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -739,7 +655,7 @@
       },
       "price": 1075.0,
       "sale_price": 537.5,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -799,34 +715,6 @@
     },
     "pending": false
   },
-  "31406387": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 31406387,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/0ce641e0f05dfa78d6de7319817f373e2e4073c82fb6403d48c9919b2ab60861",
-      "name": {
-        "ar": "ايف سان لوران ماي سيلف لو بارفوم للرجال (100 مل)",
-        "en": "Yves Saint Laurent Myslf Le Parfum For Him (100ml)"
-      },
-      "price": 8460.0,
-      "reason": "new_discount",
-      "sale_price": 4230.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 31406387,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/0ce641e0f05dfa78d6de7319817f373e2e4073c82fb6403d48c9919b2ab60861",
-      "name": {
-        "ar": "ايف سان لوران ماي سيلف لو بارفوم للرجال (100 مل)",
-        "en": "Yves Saint Laurent Myslf Le Parfum For Him (100ml)"
-      },
-      "price": 8460.0,
-      "sale_price": 4230.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "32886466": {
     "notified": {
       "discount_percent": 53.846,
@@ -852,34 +740,6 @@
       "price": 780.0,
       "sale_price": 360.0,
       "stock": 0
-    },
-    "pending": false
-  },
-  "32996621": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 32996621,
-      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614274151701/13eba126e255f4fb.jpg",
-      "name": {
-        "ar": "إيف سان لوران ليبر فلاور اند فلايم او دو بارفان للنساء (90 مل)",
-        "en": "Yves Saint Laurent Libre Flowers & Flames EDP For Her (90ml)"
-      },
-      "price": 8370.0,
-      "reason": "new_discount",
-      "sale_price": 4185.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 32996621,
-      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614274151701/13eba126e255f4fb.jpg",
-      "name": {
-        "ar": "إيف سان لوران ليبر فلاور اند فلايم او دو بارفان للنساء (90 مل)",
-        "en": "Yves Saint Laurent Libre Flowers & Flames EDP For Her (90ml)"
-      },
-      "price": 8370.0,
-      "sale_price": 4185.0,
-      "stock": 1
     },
     "pending": false
   },
@@ -960,6 +820,34 @@
       "name": {
         "ar": "ديرما ايل ميلك سولير حماية +45 بخاخ حليب للجسم (200مل)",
         "en": "Dermaelle Milk-Solaire SPF45 Body Milk Spray (200ml)"
+      },
+      "price": 520.0,
+      "sale_price": 260.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "42882499": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 42882499,
+      "image": "https://storage.googleapis.com/bf-shopsos-images/images/6223007904926/e01c0518ba6fd07c.jpg",
+      "name": {
+        "ar": "ديرما ايل كيدز سولير حماية +50 لوشن بخاخ للوجه والجسم (200مل)",
+        "en": "Dermaelle Kids-Solaire SPF50 Face & Body Lotion Spray (200ml)"
+      },
+      "price": 520.0,
+      "reason": "new_discount",
+      "sale_price": 260.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 42882499,
+      "image": "https://storage.googleapis.com/bf-shopsos-images/images/6223007904926/e01c0518ba6fd07c.jpg",
+      "name": {
+        "ar": "ديرما ايل كيدز سولير حماية +50 لوشن بخاخ للوجه والجسم (200مل)",
+        "en": "Dermaelle Kids-Solaire SPF50 Face & Body Lotion Spray (200ml)"
       },
       "price": 520.0,
       "sale_price": 260.0,
@@ -1103,34 +991,6 @@
       },
       "price": 383.0,
       "sale_price": 153.2,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "53220694": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 53220694,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/72c896b9665a4dfc73d6e376f6a1fbfdbb2bb2c3c335e1d03c6fb27d6f323fc1",
-      "name": {
-        "ar": "لطافة يارا اليكسير او دي بارفان للنساء (100 مل)",
-        "en": "Lattafa Yara Elixir EDP For Her (100ml)"
-      },
-      "price": 1275.0,
-      "reason": "new_discount",
-      "sale_price": 637.5,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 53220694,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/72c896b9665a4dfc73d6e376f6a1fbfdbb2bb2c3c335e1d03c6fb27d6f323fc1",
-      "name": {
-        "ar": "لطافة يارا اليكسير او دي بارفان للنساء (100 مل)",
-        "en": "Lattafa Yara Elixir EDP For Her (100ml)"
-      },
-      "price": 1275.0,
-      "sale_price": 637.5,
       "stock": 1
     },
     "pending": false
@@ -1379,7 +1239,7 @@
       },
       "price": 8319.59,
       "sale_price": 4159.79,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -1435,7 +1295,7 @@
       },
       "price": 325.0,
       "sale_price": 162.5,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -1491,7 +1351,7 @@
       },
       "price": 480.0,
       "sale_price": 240.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -1631,7 +1491,7 @@
       },
       "price": 325.0,
       "sale_price": 162.5,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -1732,6 +1592,34 @@
       "price": 480.0,
       "sale_price": 240.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "69381173": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 69381173,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c64364ca119627a3027a5dcada7729dbf28185bb1d745a33129024fb30ab2272",
+      "name": {
+        "ar": "لطافة خمره واحة أو دو برفان للجنسين (100 مل)",
+        "en": "Lattafa Khamrah Waha EDP for Unisex (100ml)"
+      },
+      "price": 2160.0,
+      "reason": "new_discount",
+      "sale_price": 1080.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 69381173,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c64364ca119627a3027a5dcada7729dbf28185bb1d745a33129024fb30ab2272",
+      "name": {
+        "ar": "لطافة خمره واحة أو دو برفان للجنسين (100 مل)",
+        "en": "Lattafa Khamrah Waha EDP for Unisex (100ml)"
+      },
+      "price": 2160.0,
+      "sale_price": 1080.0,
+      "stock": 1
     },
     "pending": false
   },
