@@ -27,34 +27,6 @@
     },
     "pending": false
   },
-  "19038441": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 19038441,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/03/ck-euphoria2.jpg",
-      "name": {
-        "ar": "كالفن كلاين يوفوريا او دو تواليت للرجال (100 مل)",
-        "en": "Calvin Klein Euphoria EDT For Him (100ml)"
-      },
-      "price": 2499.0,
-      "reason": "new_discount",
-      "sale_price": 1249.5,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 19038441,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/03/ck-euphoria2.jpg",
-      "name": {
-        "ar": "كالفن كلاين يوفوريا او دو تواليت للرجال (100 مل)",
-        "en": "Calvin Klein Euphoria EDT For Him (100ml)"
-      },
-      "price": 2499.0,
-      "sale_price": 1249.5,
-      "stock": 1
-    },
-    "pending": false
-  },
   "19041720": {
     "notified": {
       "discount_percent": 50.0,
@@ -123,34 +95,6 @@
       },
       "price": 700.0,
       "sale_price": 350.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "21728861": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 21728861,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/cica-7-relief-kit-3-step-cosrx-official-1-Photoroom-5-1.png",
-      "name": {
-        "ar": "جيس سيدكتيف هوم او دو تواليت للرجال (100 مل)",
-        "en": "Guess Seductive Homme For Him EDT (100ml)"
-      },
-      "price": 2050.0,
-      "reason": "new_discount",
-      "sale_price": 1025.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21728861,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/cica-7-relief-kit-3-step-cosrx-official-1-Photoroom-5-1.png",
-      "name": {
-        "ar": "جيس سيدكتيف هوم او دو تواليت للرجال (100 مل)",
-        "en": "Guess Seductive Homme For Him EDT (100ml)"
-      },
-      "price": 2050.0,
-      "sale_price": 1025.0,
       "stock": 0
     },
     "pending": false
@@ -267,31 +211,19 @@
     },
     "pending": false
   },
-  "26194151": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26194151,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1313d86afe918fdf5815918ff1275eb32388bf7b25974bf41904e5b7ee7845f1",
-      "name": {
-        "ar": "جيس سيدكتيف نوير او دو تواليت للنساء (75 مل)",
-        "en": "Guess Seductive Noir EDT For Her (75ml)"
-      },
-      "price": 1840.0,
-      "reason": "new_discount",
-      "sale_price": 920.0,
-      "stock": 2
-    },
+  "26197371": {
+    "notified": null,
     "observed": {
       "discount_percent": 50.0,
-      "id": 26194151,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1313d86afe918fdf5815918ff1275eb32388bf7b25974bf41904e5b7ee7845f1",
+      "id": 26197371,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/6291108735411.jpg",
       "name": {
-        "ar": "جيس سيدكتيف نوير او دو تواليت للنساء (75 مل)",
-        "en": "Guess Seductive Noir EDT For Her (75ml)"
+        "ar": "لطافة أسد او دي بارفان للرجال (100 مل)",
+        "en": "Lattafa Asad EDP For Him (100ml)"
       },
-      "price": 1840.0,
-      "sale_price": 920.0,
-      "stock": 1
+      "price": 1288.3,
+      "sale_price": 644.15,
+      "stock": 0
     },
     "pending": false
   },
@@ -323,6 +255,22 @@
     },
     "pending": false
   },
+  "26764516": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26764516,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/6291108730515.png",
+      "name": {
+        "ar": "لطافة يارا او دي بارفان للنساء (100 مل)",
+        "en": "Lattafa Yara EDP For Her (100ml)"
+      },
+      "price": 1270.0,
+      "sale_price": 635.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "27571536": {
     "notified": {
       "discount_percent": 50.0,
@@ -348,34 +296,6 @@
       "price": 320.0,
       "sale_price": 160.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "30412974": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 30412974,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/4c47492120def581c24cc4a24d896d8c995bc917bc2092300a3e2da4c1a5e1e6",
-      "name": {
-        "ar": "جيس جيرل او دو تواليت للنساء (100 مل)",
-        "en": "Guess Girl EDT For Her (100ml)"
-      },
-      "price": 1930.0,
-      "reason": "new_discount",
-      "sale_price": 965.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 30412974,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/4c47492120def581c24cc4a24d896d8c995bc917bc2092300a3e2da4c1a5e1e6",
-      "name": {
-        "ar": "جيس جيرل او دو تواليت للنساء (100 مل)",
-        "en": "Guess Girl EDT For Her (100ml)"
-      },
-      "price": 1930.0,
-      "sale_price": 965.0,
-      "stock": 0
     },
     "pending": false
   },
@@ -459,6 +379,22 @@
       },
       "price": 38.0,
       "sale_price": 16.34,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "35575790": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 35575790,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/70b6f6b946540c316442514e8128ebf83fa47b480c3ee5fac63499e6ff1fd0f5",
+      "name": {
+        "ar": "لطافة خمرة دخان او دي بارفان للرجال (100 مل)",
+        "en": "Lattafa Khamrah Dukhan EDP For Him (100ml)"
+      },
+      "price": 1690.0,
+      "sale_price": 845.0,
       "stock": 0
     },
     "pending": false
@@ -823,34 +759,6 @@
     },
     "pending": false
   },
-  "58518817": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 58518817,
-      "image": "https://iili.io/BQiGI1I.png",
-      "name": {
-        "ar": "عساف بينك أروجيت أو دو برفيوم للنساء (200 مل)",
-        "en": "Assaf Pink Arrogate EDP for Her (200ml)"
-      },
-      "price": 2899.0,
-      "reason": "new_discount",
-      "sale_price": 1449.5,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 58518817,
-      "image": "https://iili.io/BQiGI1I.png",
-      "name": {
-        "ar": "عساف بينك أروجيت أو دو برفيوم للنساء (200 مل)",
-        "en": "Assaf Pink Arrogate EDP for Her (200ml)"
-      },
-      "price": 2899.0,
-      "sale_price": 1449.5,
-      "stock": 0
-    },
-    "pending": false
-  },
   "59524535": {
     "notified": {
       "discount_percent": 50.0,
@@ -1199,7 +1107,7 @@
       },
       "price": 2160.0,
       "sale_price": 1080.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
