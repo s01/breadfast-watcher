@@ -2,8 +2,8 @@
   "consecutive_failures": 0,
   "failed": false,
   "last_counts": {
-    "grocery": 1305,
-    "restaurants": 8185
+    "grocery": 1297,
+    "restaurants": 8178
   },
   "last_digest_date": "2026-12-17",
   "last_errors": [
@@ -18,7 +18,7 @@
       "stage": "discovery"
     }
   ],
-  "last_success_at": "2026-12-17T19:56:16.622816+00:00",
+  "last_success_at": "2026-12-17T20:01:32.934603+00:00",
   "offers_count": 7,
   "offers_date": "2026-12-17",
   "warnings": []
