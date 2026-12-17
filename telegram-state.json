@@ -439,34 +439,6 @@
     },
     "pending": false
   },
-  "42882505": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 42882505,
-      "image": "https://storage.googleapis.com/bf-shopsos-images/images/6223007903882/5b33d817a7c5a306.jpg",
-      "name": {
-        "ar": "ديرما ايل هيالو سولير حماية +50 جل كريم مضاد للبقع الداكنة (60مل)",
-        "en": "Dermaelle Hyalu-Solaire SPF50 Anti-Dark Spots Gel Cream (60ml)"
-      },
-      "price": 425.0,
-      "reason": "new_discount",
-      "sale_price": 212.5,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 42882505,
-      "image": "https://storage.googleapis.com/bf-shopsos-images/images/6223007903882/5b33d817a7c5a306.jpg",
-      "name": {
-        "ar": "ديرما ايل هيالو سولير حماية +50 جل كريم مضاد للبقع الداكنة (60مل)",
-        "en": "Dermaelle Hyalu-Solaire SPF50 Anti-Dark Spots Gel Cream (60ml)"
-      },
-      "price": 425.0,
-      "sale_price": 212.5,
-      "stock": 2
-    },
-    "pending": false
-  },
   "45055069": {
     "notified": {
       "discount_percent": 50.0,
