@@ -55,90 +55,6 @@
     },
     "pending": false
   },
-  "19040127": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 19040127,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/7c8c194caa3339cab3e01b9485581d91b390f16c64e35ae88642c6ffc773a964",
-      "name": {
-        "ar": "جورجيو آرمانى سترونجر ويذ يو ابسيلوتلي او دى بارفان للرجال (100 مل)",
-        "en": "Giorgio Armani Stronger With You Absolutely EDP for Him (100ml)"
-      },
-      "price": 6750.0,
-      "reason": "new_discount",
-      "sale_price": 3375.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 19040127,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/7c8c194caa3339cab3e01b9485581d91b390f16c64e35ae88642c6ffc773a964",
-      "name": {
-        "ar": "جورجيو آرمانى سترونجر ويذ يو ابسيلوتلي او دى بارفان للرجال (100 مل)",
-        "en": "Giorgio Armani Stronger With You Absolutely EDP for Him (100ml)"
-      },
-      "price": 6750.0,
-      "sale_price": 3375.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "19040643": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 19040643,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/6d883757ffdd8b8ad3a8d8523708aeae611e258d6c398bbc11d95d6b9ff1435c",
-      "name": {
-        "ar": "جيس مارسيانو او دو بارفان للنساء (100 مل)",
-        "en": "Guess Marciano EDP For Her (100ml)"
-      },
-      "price": 1873.19,
-      "reason": "new_discount",
-      "sale_price": 936.59,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 19040643,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/6d883757ffdd8b8ad3a8d8523708aeae611e258d6c398bbc11d95d6b9ff1435c",
-      "name": {
-        "ar": "جيس مارسيانو او دو بارفان للنساء (100 مل)",
-        "en": "Guess Marciano EDP For Her (100ml)"
-      },
-      "price": 1873.19,
-      "sale_price": 936.59,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "19041218": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 19041218,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/03/gold-for-her-1.jpg",
-      "name": {
-        "ar": "جيس جولد أو دو برفان للنساء (75 مل)",
-        "en": "Guess Gold EDP For Her (75ml)"
-      },
-      "price": 1850.0,
-      "reason": "new_discount",
-      "sale_price": 925.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 19041218,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/03/gold-for-her-1.jpg",
-      "name": {
-        "ar": "جيس جولد أو دو برفان للنساء (75 مل)",
-        "en": "Guess Gold EDP For Her (75ml)"
-      },
-      "price": 1850.0,
-      "sale_price": 925.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "19041720": {
     "notified": {
       "discount_percent": 50.0,
@@ -163,7 +79,7 @@
       },
       "price": 1990.0,
       "sale_price": 995.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -235,35 +151,7 @@
       },
       "price": 2050.0,
       "sale_price": 1025.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "21728871": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 21728871,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/67e9975872cadd36769369d1b81dc2e7c3390e7031306a03e6e02f86ac53ff67",
-      "name": {
-        "ar": "جيس مارسيانو او دو تواليت للرجال (100 مل)",
-        "en": "Guess Marciano EDT For Him (100ml)"
-      },
-      "price": 1690.0,
-      "reason": "new_discount",
-      "sale_price": 845.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21728871,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/67e9975872cadd36769369d1b81dc2e7c3390e7031306a03e6e02f86ac53ff67",
-      "name": {
-        "ar": "جيس مارسيانو او دو تواليت للرجال (100 مل)",
-        "en": "Guess Marciano EDT For Him (100ml)"
-      },
-      "price": 1690.0,
-      "sale_price": 845.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -379,62 +267,6 @@
     },
     "pending": false
   },
-  "26012491": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26012491,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/5114662-1.png",
-      "name": {
-        "ar": "شانيل بلو دي شانيل او دي بارفان للرجال (100 مل)",
-        "en": "Chanel Bleu De Chanel EDP For Him (100ml)"
-      },
-      "price": 12650.0,
-      "reason": "new_discount",
-      "sale_price": 6325.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26012491,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/5114662-1.png",
-      "name": {
-        "ar": "شانيل بلو دي شانيل او دي بارفان للرجال (100 مل)",
-        "en": "Chanel Bleu De Chanel EDP For Him (100ml)"
-      },
-      "price": 12650.0,
-      "sale_price": 6325.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "26190534": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26190534,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e9851a64477c01950d45e9be854c7494d611266f298e1566d26ccd6b2b68f49b",
-      "name": {
-        "ar": "كالفن كلاين يوفوريا او دي بارفان للنساء (100 مل)",
-        "en": "Calvin Klein Euphoria EDP For Her (100ml)"
-      },
-      "price": 3500.0,
-      "reason": "new_discount",
-      "sale_price": 1750.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26190534,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e9851a64477c01950d45e9be854c7494d611266f298e1566d26ccd6b2b68f49b",
-      "name": {
-        "ar": "كالفن كلاين يوفوريا او دي بارفان للنساء (100 مل)",
-        "en": "Calvin Klein Euphoria EDP For Her (100ml)"
-      },
-      "price": 3500.0,
-      "sale_price": 1750.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "26194151": {
     "notified": {
       "discount_percent": 50.0,
@@ -491,62 +323,6 @@
     },
     "pending": false
   },
-  "26198771": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26198771,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b896c9aad3e121186d7250277886b902f8dd39a3bd831d857c556bb290596d2f",
-      "name": {
-        "ar": "فيرساتشي ايروس او دى بارفان للرجال (100 مل)",
-        "en": "Versace Eros EDP For Him (100ml)"
-      },
-      "price": 5068.6,
-      "reason": "new_discount",
-      "sale_price": 2534.3,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26198771,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b896c9aad3e121186d7250277886b902f8dd39a3bd831d857c556bb290596d2f",
-      "name": {
-        "ar": "فيرساتشي ايروس او دى بارفان للرجال (100 مل)",
-        "en": "Versace Eros EDP For Him (100ml)"
-      },
-      "price": 5068.6,
-      "sale_price": 2534.3,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "26768835": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26768835,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/3348901368247-2_1_600x-Photoroom.png",
-      "name": {
-        "ar": "ديور سوفاج او دو بارفان للرجال (100 مل)",
-        "en": "Dior Sauvage EDP For Him (100ml)"
-      },
-      "price": 9100.0,
-      "reason": "new_discount",
-      "sale_price": 4550.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26768835,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/3348901368247-2_1_600x-Photoroom.png",
-      "name": {
-        "ar": "ديور سوفاج او دو بارفان للرجال (100 مل)",
-        "en": "Dior Sauvage EDP For Him (100ml)"
-      },
-      "price": 9100.0,
-      "sale_price": 4550.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "27571536": {
     "notified": {
       "discount_percent": 50.0,
@@ -575,90 +351,6 @@
     },
     "pending": false
   },
-  "27892991": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 27892991,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/7640111497547.jpg",
-      "name": {
-        "ar": "بنتلي انتينس او دي بارفان للرجال (100 مل)",
-        "en": "Bentley Intense EDP For Him (100ml)"
-      },
-      "price": 2490.0,
-      "reason": "new_discount",
-      "sale_price": 1245.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 27892991,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/7640111497547.jpg",
-      "name": {
-        "ar": "بنتلي انتينس او دي بارفان للرجال (100 مل)",
-        "en": "Bentley Intense EDP For Him (100ml)"
-      },
-      "price": 2490.0,
-      "sale_price": 1245.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "29243507": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 29243507,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/7640111493723.png",
-      "name": {
-        "ar": "جاجوار كلاسيك جولد او دو تواليت للرجال (100 مل)",
-        "en": "Jaguar Classic Gold EDT For Him (100ml)"
-      },
-      "price": 1249.0,
-      "reason": "new_discount",
-      "sale_price": 624.5,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 29243507,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/7640111493723.png",
-      "name": {
-        "ar": "جاجوار كلاسيك جولد او دو تواليت للرجال (100 مل)",
-        "en": "Jaguar Classic Gold EDT For Him (100ml)"
-      },
-      "price": 1249.0,
-      "sale_price": 624.5,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "30122630": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 30122630,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/bc6f9967cad9dcb6e793db4a99c96a43099091af2ff96b05493193e0d05311c6",
-      "name": {
-        "ar": "لطافة أميرة العرب او دو بارفان للنساء (100 مل)",
-        "en": "Lattafa Ameerat Al Arab EDP For Her (100ml)"
-      },
-      "price": 1075.0,
-      "reason": "new_discount",
-      "sale_price": 537.5,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 30122630,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/bc6f9967cad9dcb6e793db4a99c96a43099091af2ff96b05493193e0d05311c6",
-      "name": {
-        "ar": "لطافة أميرة العرب او دو بارفان للنساء (100 مل)",
-        "en": "Lattafa Ameerat Al Arab EDP For Her (100ml)"
-      },
-      "price": 1075.0,
-      "sale_price": 537.5,
-      "stock": 0
-    },
-    "pending": false
-  },
   "30412974": {
     "notified": {
       "discount_percent": 50.0,
@@ -683,7 +375,7 @@
       },
       "price": 1930.0,
       "sale_price": 965.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -1099,63 +791,7 @@
       },
       "price": 9300.0,
       "sale_price": 4650.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "54137228": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 54137228,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/cfca4e32b817bd3e7e9e5dc1f6169cc384265a3f5d60bb1c16cb2a82345707a2",
-      "name": {
-        "ar": "لطافة ذا كينغدوم او دي بارفان للرجال (100 مل)",
-        "en": "Lattafa The Kingdom EDP For Him (100ml)"
-      },
-      "price": 1590.0,
-      "reason": "new_discount",
-      "sale_price": 795.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 54137228,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/cfca4e32b817bd3e7e9e5dc1f6169cc384265a3f5d60bb1c16cb2a82345707a2",
-      "name": {
-        "ar": "لطافة ذا كينغدوم او دي بارفان للرجال (100 مل)",
-        "en": "Lattafa The Kingdom EDP For Him (100ml)"
-      },
-      "price": 1590.0,
-      "sale_price": 795.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "54137838": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 54137838,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1ef7cc75f563e1bd6d705fb724219e0e6528beb507c9c9f882c4ab0dcf9e44c3",
-      "name": {
-        "ar": "لطافة اكلير بيستاشيو او دو بارفان للنساء (100 مل)",
-        "en": "Lattafa Eclaire Pistachio EDP For Her (100ml)"
-      },
-      "price": 1650.0,
-      "reason": "new_discount",
-      "sale_price": 825.0,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 54137838,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1ef7cc75f563e1bd6d705fb724219e0e6528beb507c9c9f882c4ab0dcf9e44c3",
-      "name": {
-        "ar": "لطافة اكلير بيستاشيو او دو بارفان للنساء (100 مل)",
-        "en": "Lattafa Eclaire Pistachio EDP For Her (100ml)"
-      },
-      "price": 1650.0,
-      "sale_price": 825.0,
-      "stock": 2
+      "stock": 0
     },
     "pending": false
   },
@@ -1211,63 +847,7 @@
       },
       "price": 2899.0,
       "sale_price": 1449.5,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "59112537": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 59112537,
-      "image": "https://iili.io/BmFmkHN.md.jpg",
-      "name": {
-        "ar": "إمبوريو أرماني باور أوف يو أو دو بارفان للنساء (90 مل)",
-        "en": "Emporio Armani Power of You EDP for Her (90ml)"
-      },
-      "price": 8319.59,
-      "reason": "new_discount",
-      "sale_price": 4159.79,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 59112537,
-      "image": "https://iili.io/BmFmkHN.md.jpg",
-      "name": {
-        "ar": "إمبوريو أرماني باور أوف يو أو دو بارفان للنساء (90 مل)",
-        "en": "Emporio Armani Power of You EDP for Her (90ml)"
-      },
-      "price": 8319.59,
-      "sale_price": 4159.79,
       "stock": 0
-    },
-    "pending": false
-  },
-  "59112543": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 59112543,
-      "image": "https://iili.io/BmfNP8Q.jpg",
-      "name": {
-        "ar": "إمبوريو أرماني سترونجر ويذ يو باورفولي أو دو بارفان للرجال (100 مل)",
-        "en": "Emporio Armani Stronger with You Powerfully EDP for Him (100ml)"
-      },
-      "price": 7873.18,
-      "reason": "new_discount",
-      "sale_price": 3936.59,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 59112543,
-      "image": "https://iili.io/BmfNP8Q.jpg",
-      "name": {
-        "ar": "إمبوريو أرماني سترونجر ويذ يو باورفولي أو دو بارفان للرجال (100 مل)",
-        "en": "Emporio Armani Stronger with You Powerfully EDP for Him (100ml)"
-      },
-      "price": 7873.18,
-      "sale_price": 3936.59,
-      "stock": 1
     },
     "pending": false
   },
