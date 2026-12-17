@@ -211,22 +211,6 @@
     },
     "pending": false
   },
-  "26197371": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26197371,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/6291108735411.jpg",
-      "name": {
-        "ar": "لطافة أسد او دي بارفان للرجال (100 مل)",
-        "en": "Lattafa Asad EDP For Him (100ml)"
-      },
-      "price": 1288.3,
-      "sale_price": 644.15,
-      "stock": 0
-    },
-    "pending": false
-  },
   "26764516": {
     "notified": null,
     "observed": {
