@@ -631,6 +631,22 @@
     },
     "pending": false
   },
+  "56593083": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 56593083,
+      "image": "https://images.contentstack.io/v3/assets/bltf10d43c9de06a4a3/bltb9bdfc1375a3f927/6891c8f95384f3fbc68f9265/rimmel_ohmyplumplipshaper_2025_080_Baddie-1.jpg",
+      "name": {
+        "ar": "ريميل لندن أوه ماي بلامب! ليب شيبر 080 بادي",
+        "en": "Rimmel London Oh My Plump! Lip Shaper 080 Baddie"
+      },
+      "price": 400.0,
+      "sale_price": 200.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "59524535": {
     "notified": {
       "discount_percent": 50.0,
