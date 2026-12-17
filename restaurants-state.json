@@ -2417,6 +2417,25 @@
     },
     "pending": false
   },
+  "2516:83464": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "discount_percent": 51.029,
+      "id": "2516:83464",
+      "image": "https://food-cdn.breadfast.com/1797507792604-d52d2c78-2ade-4197-91e9-3209908c27d6.png",
+      "merchant_name": "Bab Sharqy",
+      "name": {
+        "ar": "عرض البلاك فريداي",
+        "en": "Black Friday Deal"
+      },
+      "price": 243.0,
+      "sale_price": 119.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "2556:77091": {
     "notified": {
       "_catalogue": "restaurants",
