@@ -283,35 +283,7 @@
       },
       "price": 3190.0,
       "sale_price": 1595.0,
-      "stock": 1
-    },
-    "pending": false
-  },
-  "26190534": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26190534,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e9851a64477c01950d45e9be854c7494d611266f298e1566d26ccd6b2b68f49b",
-      "name": {
-        "ar": "كالفن كلاين يوفوريا او دي بارفان للنساء (100 مل)",
-        "en": "Calvin Klein Euphoria EDP For Her (100ml)"
-      },
-      "price": 3500.0,
-      "reason": "new_discount",
-      "sale_price": 1750.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26190534,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e9851a64477c01950d45e9be854c7494d611266f298e1566d26ccd6b2b68f49b",
-      "name": {
-        "ar": "كالفن كلاين يوفوريا او دي بارفان للنساء (100 مل)",
-        "en": "Calvin Klein Euphoria EDP For Her (100ml)"
-      },
-      "price": 3500.0,
-      "sale_price": 1750.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -572,34 +544,6 @@
       "price": 1850.0,
       "sale_price": 925.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "29243507": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 29243507,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/7640111493723.png",
-      "name": {
-        "ar": "جاجوار كلاسيك جولد او دو تواليت للرجال (100 مل)",
-        "en": "Jaguar Classic Gold EDT For Him (100ml)"
-      },
-      "price": 1249.0,
-      "reason": "new_discount",
-      "sale_price": 624.5,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 29243507,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/7640111493723.png",
-      "name": {
-        "ar": "جاجوار كلاسيك جولد او دو تواليت للرجال (100 مل)",
-        "en": "Jaguar Classic Gold EDT For Him (100ml)"
-      },
-      "price": 1249.0,
-      "sale_price": 624.5,
-      "stock": 0
     },
     "pending": false
   },
@@ -1168,34 +1112,6 @@
       "price": 1650.0,
       "sale_price": 825.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "56142332": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 56142332,
-      "image": "https://images.barcodelookup.com/154875/1548752350-1.jpg",
-      "name": {
-        "ar": "لطافة نبراس إليكسير او دو بارفان للجنسين (100 مل)",
-        "en": "Lattafa Nebras Elixir EDP For Unisex (100ml)"
-      },
-      "price": 1750.0,
-      "reason": "new_discount",
-      "sale_price": 875.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 56142332,
-      "image": "https://images.barcodelookup.com/154875/1548752350-1.jpg",
-      "name": {
-        "ar": "لطافة نبراس إليكسير او دو بارفان للجنسين (100 مل)",
-        "en": "Lattafa Nebras Elixir EDP For Unisex (100ml)"
-      },
-      "price": 1750.0,
-      "sale_price": 875.0,
-      "stock": 0
     },
     "pending": false
   },
