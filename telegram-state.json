@@ -55,22 +55,6 @@
     },
     "pending": false
   },
-  "19040643": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 19040643,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/6d883757ffdd8b8ad3a8d8523708aeae611e258d6c398bbc11d95d6b9ff1435c",
-      "name": {
-        "ar": "جيس مارسيانو او دو بارفان للنساء (100 مل)",
-        "en": "Guess Marciano EDP For Her (100ml)"
-      },
-      "price": 1873.19,
-      "sale_price": 936.59,
-      "stock": 0
-    },
-    "pending": false
-  },
   "19042011": {
     "notified": {
       "discount_percent": 50.0,
@@ -571,34 +555,6 @@
     },
     "pending": false
   },
-  "50902838": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 50902838,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/3e598a947fc9e9e6d35183807a93effd919cb2af828a969047415e93b36e1b81",
-      "name": {
-        "ar": "برادا بارادايم أو دو بارفان للرجال (100 مل)",
-        "en": "Prada Paradigme EDP For Him (100ml)"
-      },
-      "price": 8290.0,
-      "reason": "new_discount",
-      "sale_price": 4145.0,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 50902838,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/3e598a947fc9e9e6d35183807a93effd919cb2af828a969047415e93b36e1b81",
-      "name": {
-        "ar": "برادا بارادايم أو دو بارفان للرجال (100 مل)",
-        "en": "Prada Paradigme EDP For Him (100ml)"
-      },
-      "price": 8290.0,
-      "sale_price": 4145.0,
-      "stock": 2
-    },
-    "pending": false
-  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
@@ -804,34 +760,6 @@
       "price": 750.0,
       "sale_price": 375.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "58518817": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 58518817,
-      "image": "https://iili.io/BQiGI1I.png",
-      "name": {
-        "ar": "عساف بينك أروجيت أو دو برفيوم للنساء (200 مل)",
-        "en": "Assaf Pink Arrogate EDP for Her (200ml)"
-      },
-      "price": 2899.0,
-      "reason": "new_discount",
-      "sale_price": 1449.5,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 58518817,
-      "image": "https://iili.io/BQiGI1I.png",
-      "name": {
-        "ar": "عساف بينك أروجيت أو دو برفيوم للنساء (200 مل)",
-        "en": "Assaf Pink Arrogate EDP for Her (200ml)"
-      },
-      "price": 2899.0,
-      "sale_price": 1449.5,
-      "stock": 0
     },
     "pending": false
   },
