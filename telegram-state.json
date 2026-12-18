@@ -255,22 +255,6 @@
     },
     "pending": false
   },
-  "29214038": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 29214038,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/61Q7BtxgDwL._AC_SL1500_.png",
-      "name": {
-        "ar": "تيد لابيدوس رومبا او دو تواليت للنساء (100 مل)",
-        "en": "Ted Lapidus Rumba EDT For Her (100ml)"
-      },
-      "price": 1100.0,
-      "sale_price": 550.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "30816853": {
     "notified": {
       "discount_percent": 50.0,
