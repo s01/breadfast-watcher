@@ -131,22 +131,6 @@
     },
     "pending": false
   },
-  "21728871": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21728871,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/67e9975872cadd36769369d1b81dc2e7c3390e7031306a03e6e02f86ac53ff67",
-      "name": {
-        "ar": "جيس مارسيانو او دو تواليت للرجال (100 مل)",
-        "en": "Guess Marciano EDT For Him (100ml)"
-      },
-      "price": 1690.0,
-      "sale_price": 845.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "24102819": {
     "notified": null,
     "observed": {
@@ -615,7 +599,7 @@
       },
       "price": 8190.0,
       "sale_price": 4095.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -763,22 +747,6 @@
     },
     "pending": false
   },
-  "31136619": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 31136619,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/d2c492a6e2eac52766539aebac985fb800488e4374b660a628762b037ec9b557",
-      "name": {
-        "ar": "لطافة فخر روز او دي بارفان للنساء (100 مل)",
-        "en": "Lattafa Fakhar Rose EDP For Her (100ml)"
-      },
-      "price": 1290.0,
-      "sale_price": 645.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "31137110": {
     "notified": {
       "discount_percent": 50.0,
@@ -803,7 +771,7 @@
       },
       "price": 850.0,
       "sale_price": 425.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -1195,7 +1163,7 @@
       },
       "price": 590.0,
       "sale_price": 295.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -1491,7 +1459,7 @@
       },
       "price": 1750.0,
       "sale_price": 875.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -1924,22 +1892,6 @@
       "price": 1350.0,
       "sale_price": 675.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "69381173": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 69381173,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/c64364ca119627a3027a5dcada7729dbf28185bb1d745a33129024fb30ab2272",
-      "name": {
-        "ar": "لطافة خمره واحة أو دو برفان للجنسين (100 مل)",
-        "en": "Lattafa Khamrah Waha EDP for Unisex (100ml)"
-      },
-      "price": 2160.0,
-      "sale_price": 1080.0,
-      "stock": 0
     },
     "pending": false
   },
