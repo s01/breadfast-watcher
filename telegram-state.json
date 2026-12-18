@@ -283,34 +283,6 @@
     },
     "pending": false
   },
-  "32205229": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 32205229,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/69fe3c65ec2b8c72b336a70eb1cea4e25684f3c3a38e017160874e8da4dc5db1",
-      "name": {
-        "ar": "جوتشي راش او دو تواليت للنساء (75 مل)",
-        "en": "Gucci Rush EDT For Her (75ml)"
-      },
-      "price": 4750.0,
-      "reason": "new_discount",
-      "sale_price": 2375.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 32205229,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/69fe3c65ec2b8c72b336a70eb1cea4e25684f3c3a38e017160874e8da4dc5db1",
-      "name": {
-        "ar": "جوتشي راش او دو تواليت للنساء (75 مل)",
-        "en": "Gucci Rush EDT For Her (75ml)"
-      },
-      "price": 4750.0,
-      "sale_price": 2375.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "3367277": {
     "notified": {
       "discount_percent": 57.0,
