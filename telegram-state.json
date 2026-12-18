@@ -991,22 +991,6 @@
     },
     "pending": false
   },
-  "63364144": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 63364144,
-      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614274485004/e4d3016adc7271fb.jpg",
-      "name": {
-        "ar": "برادا باراديجمي لو بارفان للرجال (100 مل)",
-        "en": "Prada Paradigme Le Parfum for Him (100 ml)"
-      },
-      "price": 8910.0,
-      "sale_price": 4455.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "64499108": {
     "notified": {
       "discount_percent": 50.0,
