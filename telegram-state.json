@@ -355,34 +355,6 @@
     },
     "pending": false
   },
-  "28697061": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 28697061,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/3614272761445.png",
-      "name": {
-        "ar": "فالنتينو دونا بورن ان روم او دو بارفان للنساء (100 مل)",
-        "en": "Valentino Donna Born In Roma EDP For Her (100ml)"
-      },
-      "price": 8190.0,
-      "reason": "new_discount",
-      "sale_price": 4095.0,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 28697061,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/3614272761445.png",
-      "name": {
-        "ar": "فالنتينو دونا بورن ان روم او دو بارفان للنساء (100 مل)",
-        "en": "Valentino Donna Born In Roma EDP For Her (100ml)"
-      },
-      "price": 8190.0,
-      "sale_price": 4095.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "29214038": {
     "notified": null,
     "observed": {
@@ -551,22 +523,6 @@
       },
       "price": 33.0,
       "sale_price": 16.5,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "40227621": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 40227621,
-      "image": "https://i.ibb.co/jZVQ74NM/coolwater-men-by-davidoff-edt-spray-67-oz-200-ml-m-3607342359789.jpg",
-      "name": {
-        "ar": "دافيدوف كول ووتر أو دي تواليت للرجال (200 مل)",
-        "en": "Davidoff Cool Water EDT For Him (200ml)"
-      },
-      "price": 2990.0,
-      "sale_price": 1495.0,
       "stock": 0
     },
     "pending": false
