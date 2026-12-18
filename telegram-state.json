@@ -375,22 +375,6 @@
     },
     "pending": false
   },
-  "26768835": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26768835,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/3348901368247-2_1_600x-Photoroom.png",
-      "name": {
-        "ar": "ديور سوفاج او دو بارفان للرجال (100 مل)",
-        "en": "Dior Sauvage EDP For Him (100ml)"
-      },
-      "price": 9100.0,
-      "sale_price": 4550.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "27571536": {
     "notified": {
       "discount_percent": 50.0,
@@ -703,22 +687,6 @@
     },
     "pending": false
   },
-  "33389197": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 33389197,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/d251601fbc9e83a43c1b2ee628c744e32879854d79ea0f0e62ce76aaa14e4f59",
-      "name": {
-        "ar": "دكتور ألثيا كريم تخفيف 345 (50 مل)",
-        "en": "Dr.Althea 345 Relief Cream (50ml)"
-      },
-      "price": 1199.0,
-      "sale_price": 599.5,
-      "stock": 0
-    },
-    "pending": false
-  },
   "3367277": {
     "notified": {
       "discount_percent": 57.0,
@@ -787,7 +755,7 @@
       },
       "price": 1430.0,
       "sale_price": 715.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -1484,34 +1452,6 @@
       "price": 1850.0,
       "sale_price": 925.0,
       "stock": 0
-    },
-    "pending": false
-  },
-  "69026382": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 69026382,
-      "image": "https://m.media-amazon.com/images/I/81-PIWiBjTL.jpg",
-      "name": {
-        "ar": "لطافة حبيب أو دو برفان للنساء (100 مل)",
-        "en": "Lattafa Habik EDP for Her (100 ml)"
-      },
-      "price": 1350.0,
-      "reason": "new_discount",
-      "sale_price": 675.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 69026382,
-      "image": "https://m.media-amazon.com/images/I/81-PIWiBjTL.jpg",
-      "name": {
-        "ar": "لطافة حبيب أو دو برفان للنساء (100 مل)",
-        "en": "Lattafa Habik EDP for Her (100 ml)"
-      },
-      "price": 1350.0,
-      "sale_price": 675.0,
-      "stock": 1
     },
     "pending": false
   },
