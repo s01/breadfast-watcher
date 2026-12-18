@@ -27,34 +27,6 @@
     },
     "pending": false
   },
-  "19039675": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 19039675,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/03/ck-sheer-beauty2.jpg",
-      "name": {
-        "ar": "كالفن كلاين شير بيوتي او دو تواليت للنساء (100 مل)",
-        "en": "Calvin Klein Sheer Beauty EDT For Her (100ml)"
-      },
-      "price": 2420.0,
-      "reason": "new_discount",
-      "sale_price": 1210.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 19039675,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/03/ck-sheer-beauty2.jpg",
-      "name": {
-        "ar": "كالفن كلاين شير بيوتي او دو تواليت للنساء (100 مل)",
-        "en": "Calvin Klein Sheer Beauty EDT For Her (100ml)"
-      },
-      "price": 2420.0,
-      "sale_price": 1210.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "19042011": {
     "notified": {
       "discount_percent": 50.0,
@@ -355,34 +327,6 @@
     },
     "pending": false
   },
-  "30412762": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 30412762,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b594d73424ac1cf9826903c98bf761161942541b44efb7d98cdbddabe9336502",
-      "name": {
-        "ar": "جيس بيلا فيتا روزا او دو تواليت للنساء (100 مل)",
-        "en": "Guess Bella Vita Rosa EDT For Her (100ml)"
-      },
-      "price": 2499.0,
-      "reason": "new_discount",
-      "sale_price": 1249.5,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 30412762,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b594d73424ac1cf9826903c98bf761161942541b44efb7d98cdbddabe9336502",
-      "name": {
-        "ar": "جيس بيلا فيتا روزا او دو تواليت للنساء (100 مل)",
-        "en": "Guess Bella Vita Rosa EDT For Her (100ml)"
-      },
-      "price": 2499.0,
-      "sale_price": 1249.5,
-      "stock": 0
-    },
-    "pending": false
-  },
   "30816853": {
     "notified": {
       "discount_percent": 50.0,
@@ -435,7 +379,7 @@
       },
       "price": 4750.0,
       "sale_price": 2375.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -687,7 +631,7 @@
       },
       "price": 1650.0,
       "sale_price": 825.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
