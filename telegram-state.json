@@ -155,34 +155,6 @@
     },
     "pending": false
   },
-  "26012491": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26012491,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/5114662-1.png",
-      "name": {
-        "ar": "شانيل بلو دي شانيل او دي بارفان للرجال (100 مل)",
-        "en": "Chanel Bleu De Chanel EDP For Him (100ml)"
-      },
-      "price": 12650.0,
-      "reason": "new_discount",
-      "sale_price": 6325.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26012491,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/5114662-1.png",
-      "name": {
-        "ar": "شانيل بلو دي شانيل او دي بارفان للرجال (100 مل)",
-        "en": "Chanel Bleu De Chanel EDP For Him (100ml)"
-      },
-      "price": 12650.0,
-      "sale_price": 6325.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "26198724": {
     "notified": {
       "discount_percent": 50.0,
@@ -379,22 +351,6 @@
       },
       "price": 38.0,
       "sale_price": 16.34,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "35221845": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 35221845,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/d91bcdabe9dba5db865787ae79fa8a61eea20b30d1369b069dc0e8b9f2d6d92c",
-      "name": {
-        "ar": "لطافة هيز كونفيشن او دي بارفان للرجال (100 مل)",
-        "en": "Lattafa His Confession EDP For Him (100ml)"
-      },
-      "price": 2390.0,
-      "sale_price": 1195.0,
       "stock": 0
     },
     "pending": false
