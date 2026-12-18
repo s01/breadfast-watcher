@@ -767,22 +767,6 @@
     },
     "pending": false
   },
-  "30122630": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 30122630,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/bc6f9967cad9dcb6e793db4a99c96a43099091af2ff96b05493193e0d05311c6",
-      "name": {
-        "ar": "لطافة أميرة العرب او دو بارفان للنساء (100 مل)",
-        "en": "Lattafa Ameerat Al Arab EDP For Her (100ml)"
-      },
-      "price": 1075.0,
-      "sale_price": 537.5,
-      "stock": 0
-    },
-    "pending": false
-  },
   "30412762": {
     "notified": {
       "discount_percent": 50.0,
