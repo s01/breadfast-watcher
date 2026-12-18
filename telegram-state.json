@@ -27,34 +27,6 @@
     },
     "pending": false
   },
-  "19042011": {
-    "notified": {
-      "discount_percent": 60.0,
-      "id": 19042011,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/03cc2b3aab82c7f67a807a23c7efc3a97e7aa768287cca2698acda16fda3e78d",
-      "name": {
-        "ar": "جاجوار كلاسيك بلاك او دو تواليت للرجال (100 مل)",
-        "en": "Jaguar Classic Black EDT For Him (100ml)"
-      },
-      "price": 2390.0,
-      "reason": "new_discount",
-      "sale_price": 956.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 60.0,
-      "id": 19042011,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/03cc2b3aab82c7f67a807a23c7efc3a97e7aa768287cca2698acda16fda3e78d",
-      "name": {
-        "ar": "جاجوار كلاسيك بلاك او دو تواليت للرجال (100 مل)",
-        "en": "Jaguar Classic Black EDT For Him (100ml)"
-      },
-      "price": 2390.0,
-      "sale_price": 956.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "21728608": {
     "notified": null,
     "observed": {
@@ -180,34 +152,6 @@
       "price": 14.0,
       "sale_price": 7.0,
       "stock": 0
-    },
-    "pending": false
-  },
-  "26198724": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26198724,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/220131a40bf0c5b9b045b569ad4b20eac0fbab5ce4518d51aa5f222f1adcd125",
-      "name": {
-        "ar": "فيرساتشي كريستال نوار او دو بارفان للنساء (90 مل)",
-        "en": "Versace Crystal Noir EDP For Her (90ml)"
-      },
-      "price": 7900.0,
-      "reason": "new_discount",
-      "sale_price": 3950.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26198724,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/220131a40bf0c5b9b045b569ad4b20eac0fbab5ce4518d51aa5f222f1adcd125",
-      "name": {
-        "ar": "فيرساتشي كريستال نوار او دو بارفان للنساء (90 مل)",
-        "en": "Versace Crystal Noir EDP For Her (90ml)"
-      },
-      "price": 7900.0,
-      "sale_price": 3950.0,
-      "stock": 1
     },
     "pending": false
   },
@@ -427,34 +371,6 @@
       },
       "price": 580.0,
       "sale_price": 290.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "53738960": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 53738960,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/7a6045a8a765b48ed2e0a914da42dd2154a4a5ff38415066545a3352bdf47fa9",
-      "name": {
-        "ar": "جوتشي بامبو او دو بارفان للنساء (75 مل)",
-        "en": "Gucci Bamboo EDP For Her (75ml)"
-      },
-      "price": 9300.0,
-      "reason": "new_discount",
-      "sale_price": 4650.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 53738960,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/7a6045a8a765b48ed2e0a914da42dd2154a4a5ff38415066545a3352bdf47fa9",
-      "name": {
-        "ar": "جوتشي بامبو او دو بارفان للنساء (75 مل)",
-        "en": "Gucci Bamboo EDP For Her (75ml)"
-      },
-      "price": 9300.0,
-      "sale_price": 4650.0,
       "stock": 0
     },
     "pending": false
@@ -739,34 +655,6 @@
       },
       "price": 480.0,
       "sale_price": 240.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "69381173": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 69381173,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/c64364ca119627a3027a5dcada7729dbf28185bb1d745a33129024fb30ab2272",
-      "name": {
-        "ar": "لطافة خمره واحة أو دو برفان للجنسين (100 مل)",
-        "en": "Lattafa Khamrah Waha EDP for Unisex (100ml)"
-      },
-      "price": 2160.0,
-      "reason": "new_discount",
-      "sale_price": 1080.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 69381173,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/c64364ca119627a3027a5dcada7729dbf28185bb1d745a33129024fb30ab2272",
-      "name": {
-        "ar": "لطافة خمره واحة أو دو برفان للجنسين (100 مل)",
-        "en": "Lattafa Khamrah Waha EDP for Unisex (100ml)"
-      },
-      "price": 2160.0,
-      "sale_price": 1080.0,
       "stock": 0
     },
     "pending": false
