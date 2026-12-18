@@ -147,34 +147,6 @@
     },
     "pending": false
   },
-  "24102846": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 24102846,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/5796c3750181ff5e79539df52a1cd56a42f28638febce1cfdcf6cee4c54e1eb6",
-      "name": {
-        "ar": "جورجيو بلاك سبيشال اديشن او دو بارفان للرجال (100 مل)",
-        "en": "Giorgio Black Special Edition For EDP Him (100ml)"
-      },
-      "price": 825.0,
-      "reason": "new_discount",
-      "sale_price": 412.5,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 24102846,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/5796c3750181ff5e79539df52a1cd56a42f28638febce1cfdcf6cee4c54e1eb6",
-      "name": {
-        "ar": "جورجيو بلاك سبيشال اديشن او دو بارفان للرجال (100 مل)",
-        "en": "Giorgio Black Special Edition For EDP Him (100ml)"
-      },
-      "price": 825.0,
-      "sale_price": 412.5,
-      "stock": 0
-    },
-    "pending": false
-  },
   "249929": {
     "notified": {
       "discount_percent": 50.0,
@@ -443,22 +415,6 @@
       },
       "price": 9100.0,
       "sale_price": 4550.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "26848464": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26848464,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/615148085-1.png",
-      "name": {
-        "ar": "دولتشي آند غابانا ذا ون أو دو بارفان للرجال (100 مل)",
-        "en": "Dolce & Gabbana The One EDP For Him (100ml)"
-      },
-      "price": 5290.0,
-      "sale_price": 2645.0,
       "stock": 0
     },
     "pending": false
@@ -1479,22 +1435,6 @@
       },
       "price": 2899.0,
       "sale_price": 1449.5,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "58518820": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 58518820,
-      "image": "https://iili.io/BQiMbMQ.png",
-      "name": {
-        "ar": "عساف ميس جريس أو دو برفيوم للنساء (100 مل)",
-        "en": "Assaf Miss Gris EDP for Her (100ml)"
-      },
-      "price": 2690.0,
-      "sale_price": 1345.0,
       "stock": 0
     },
     "pending": false
