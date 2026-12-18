@@ -71,22 +71,6 @@
     },
     "pending": false
   },
-  "19041865": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 19041865,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/5c06fbc0b28e1029a510c0c3c12719a5d84ca81bf82cda2229065f7a3bff488f",
-      "name": {
-        "ar": "جاك بوجارت وان مان شو او دو تواليت للرجال (100 مل)",
-        "en": "Jacques Bogart One Man Show EDT For Him (100ml)"
-      },
-      "price": 985.0,
-      "sale_price": 492.5,
-      "stock": 0
-    },
-    "pending": false
-  },
   "19042011": {
     "notified": {
       "discount_percent": 50.0,
@@ -271,22 +255,6 @@
     },
     "pending": false
   },
-  "26197533": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26197533,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/6291108737194.png",
-      "name": {
-        "ar": "لطافة خمرة او دي بارفان للجنسين (100 مل)",
-        "en": "Lattafa Khamrah EDP For Unisex (100ml)"
-      },
-      "price": 1700.0,
-      "sale_price": 850.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "26198724": {
     "notified": {
       "discount_percent": 50.0,
@@ -384,34 +352,6 @@
       "price": 320.0,
       "sale_price": 160.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "27894035": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 27894035,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/85805390600.png",
-      "name": {
-        "ar": "اليزابيث اردن فيفث افينيو او دو بارفان للنساء (125 مل)",
-        "en": "Elizabeth Arden 5th Avenue EDP For Her (125ml)"
-      },
-      "price": 2190.0,
-      "reason": "new_discount",
-      "sale_price": 1095.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 27894035,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/85805390600.png",
-      "name": {
-        "ar": "اليزابيث اردن فيفث افينيو او دو بارفان للنساء (125 مل)",
-        "en": "Elizabeth Arden 5th Avenue EDP For Her (125ml)"
-      },
-      "price": 2190.0,
-      "sale_price": 1095.0,
-      "stock": 0
     },
     "pending": false
   },
@@ -1291,34 +1231,6 @@
       },
       "price": 480.0,
       "sale_price": 240.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "66934838": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 66934838,
-      "image": "https://m.media-amazon.com/images/I/51pGgzyjEeL._AC_SL1280_.jpg",
-      "name": {
-        "ar": "أرماف أوديسي ماندارين سكاي إليكسير بخاخ للجسم للرجال (200 مل)",
-        "en": "Armaf Odyssey Mandarin Sky Elixir Body Spray for Men (200ml)"
-      },
-      "price": 150.0,
-      "reason": "new_discount",
-      "sale_price": 75.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 66934838,
-      "image": "https://m.media-amazon.com/images/I/51pGgzyjEeL._AC_SL1280_.jpg",
-      "name": {
-        "ar": "أرماف أوديسي ماندارين سكاي إليكسير بخاخ للجسم للرجال (200 مل)",
-        "en": "Armaf Odyssey Mandarin Sky Elixir Body Spray for Men (200ml)"
-      },
-      "price": 150.0,
-      "sale_price": 75.0,
       "stock": 0
     },
     "pending": false
