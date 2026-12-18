@@ -447,34 +447,6 @@
     },
     "pending": false
   },
-  "27892643": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 27892643,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/6290360595764.png",
-      "name": {
-        "ar": "لطافة ترياق او دو بارفان للجنسين (100 مل)",
-        "en": "Lattafa Teriaq EDP For Unisex (100ml)"
-      },
-      "price": 1750.0,
-      "reason": "new_discount",
-      "sale_price": 875.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 27892643,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/6290360595764.png",
-      "name": {
-        "ar": "لطافة ترياق او دو بارفان للجنسين (100 مل)",
-        "en": "Lattafa Teriaq EDP For Unisex (100ml)"
-      },
-      "price": 1750.0,
-      "sale_price": 875.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "27894035": {
     "notified": {
       "discount_percent": 50.0,
@@ -728,34 +700,6 @@
       "price": 8460.0,
       "sale_price": 4230.0,
       "stock": 0
-    },
-    "pending": false
-  },
-  "31914560": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 31914560,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/041c5cd836dbe71f3079c4c1a4bc7ee2ba2450b93a2cabde523dfb324ec61f3c",
-      "name": {
-        "ar": "ارماف كلوب دي نوي اوربان مان اليكسير او دو بارفان للرجال (105 مل)",
-        "en": "Armaf Club De Nuit Urban Man Elixir EDP For Him (105ml)"
-      },
-      "price": 2530.0,
-      "reason": "new_discount",
-      "sale_price": 1265.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 31914560,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/041c5cd836dbe71f3079c4c1a4bc7ee2ba2450b93a2cabde523dfb324ec61f3c",
-      "name": {
-        "ar": "ارماف كلوب دي نوي اوربان مان اليكسير او دو بارفان للرجال (105 مل)",
-        "en": "Armaf Club De Nuit Urban Man Elixir EDP For Him (105ml)"
-      },
-      "price": 2530.0,
-      "sale_price": 1265.0,
-      "stock": 1
     },
     "pending": false
   },
