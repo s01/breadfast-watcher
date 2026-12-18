@@ -131,22 +131,6 @@
     },
     "pending": false
   },
-  "24102819": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 24102819,
-      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614273069557/9637ba0106ef5b30.jpg",
-      "name": {
-        "ar": "ايف سان لوران ليبر انتنس او دو بارفان للنساء (90 مل)",
-        "en": "Yves Saint Laurent Libre Intense EDP For Her (90ml)"
-      },
-      "price": 8820.0,
-      "sale_price": 4410.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "249929": {
     "notified": {
       "discount_percent": 50.0,
@@ -583,34 +567,6 @@
       },
       "price": 425.0,
       "sale_price": 212.5,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "31137110": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 31137110,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1e1e1ed4392f475959313bf4050d2816ed16867284372d7c3427f6e550864cad",
-      "name": {
-        "ar": "لطافة انا الابيض او دي بارفان للجنسين (60 مل)",
-        "en": "Lattafa Ana Abiyedh EDP For Unisex (60ml)"
-      },
-      "price": 850.0,
-      "reason": "new_discount",
-      "sale_price": 425.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 31137110,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1e1e1ed4392f475959313bf4050d2816ed16867284372d7c3427f6e550864cad",
-      "name": {
-        "ar": "لطافة انا الابيض او دي بارفان للجنسين (60 مل)",
-        "en": "Lattafa Ana Abiyedh EDP For Unisex (60ml)"
-      },
-      "price": 850.0,
-      "sale_price": 425.0,
       "stock": 0
     },
     "pending": false
@@ -1479,22 +1435,6 @@
       },
       "price": 600.0,
       "sale_price": 300.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "73418344": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 73418344,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/69c828588c6632894abe8a3a1e3ff0e47ab63de2ed4f3feb6b5105ff401467d1",
-      "name": {
-        "ar": "عساف وايلد كولت الكسير او دي برفان للجنسين (200 مل)",
-        "en": "Assaf Wild Colt Elixir EDP For Unisex (200ml)"
-      },
-      "price": 2600.0,
-      "sale_price": 1300.0,
       "stock": 0
     },
     "pending": false
