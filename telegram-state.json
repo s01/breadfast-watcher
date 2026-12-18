@@ -127,34 +127,6 @@
     },
     "pending": false
   },
-  "26223730": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 26223730,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2e400d1f5861e6588e99841e133ed0084768271a640a0e75bcb6da2e072a97e2",
-      "name": {
-        "ar": "بيربري لندن او دو تواليت شكل جديد للرجال (100 مل)",
-        "en": "Burberry London EDT New Packaging For Him (100ml)"
-      },
-      "price": 3090.0,
-      "reason": "new_discount",
-      "sale_price": 1545.0,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 26223730,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2e400d1f5861e6588e99841e133ed0084768271a640a0e75bcb6da2e072a97e2",
-      "name": {
-        "ar": "بيربري لندن او دو تواليت شكل جديد للرجال (100 مل)",
-        "en": "Burberry London EDT New Packaging For Him (100ml)"
-      },
-      "price": 3090.0,
-      "sale_price": 1545.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "26764516": {
     "notified": null,
     "observed": {
