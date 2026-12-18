@@ -1247,22 +1247,6 @@
     },
     "pending": false
   },
-  "42590985": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 42590985,
-      "image": "https://i.ibb.co/TMzzNDRK/canva-34.jpg",
-      "name": {
-        "ar": "إبراهيم القرشي نود كورال دايموند او دي برفان للجنسين (150 مل)",
-        "en": "Ibrahim Al Qurashi Nude Coral Diamond EDP For Unisex (150ml)"
-      },
-      "price": 2550.0,
-      "sale_price": 1275.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "43042158": {
     "notified": {
       "discount_percent": 50.0,
@@ -1496,22 +1480,6 @@
       "price": 383.0,
       "sale_price": 153.2,
       "stock": 1
-    },
-    "pending": false
-  },
-  "53220694": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 53220694,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/72c896b9665a4dfc73d6e376f6a1fbfdbb2bb2c3c335e1d03c6fb27d6f323fc1",
-      "name": {
-        "ar": "لطافة يارا اليكسير او دي بارفان للنساء (100 مل)",
-        "en": "Lattafa Yara Elixir EDP For Her (100ml)"
-      },
-      "price": 1275.0,
-      "sale_price": 637.5,
-      "stock": 0
     },
     "pending": false
   },
