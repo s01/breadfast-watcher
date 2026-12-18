@@ -27,6 +27,34 @@
     },
     "pending": false
   },
+  "19042011": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 19042011,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/03cc2b3aab82c7f67a807a23c7efc3a97e7aa768287cca2698acda16fda3e78d",
+      "name": {
+        "ar": "جاجوار كلاسيك بلاك او دو تواليت للرجال (100 مل)",
+        "en": "Jaguar Classic Black EDT For Him (100ml)"
+      },
+      "price": 2390.0,
+      "reason": "new_discount",
+      "sale_price": 1195.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 19042011,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/03cc2b3aab82c7f67a807a23c7efc3a97e7aa768287cca2698acda16fda3e78d",
+      "name": {
+        "ar": "جاجوار كلاسيك بلاك او دو تواليت للرجال (100 مل)",
+        "en": "Jaguar Classic Black EDT For Him (100ml)"
+      },
+      "price": 2390.0,
+      "sale_price": 1195.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "21728608": {
     "notified": null,
     "observed": {
@@ -40,6 +68,34 @@
       "price": 700.0,
       "sale_price": 350.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "24102846": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 24102846,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5796c3750181ff5e79539df52a1cd56a42f28638febce1cfdcf6cee4c54e1eb6",
+      "name": {
+        "ar": "جورجيو بلاك سبيشال اديشن او دو بارفان للرجال (100 مل)",
+        "en": "Giorgio Black Special Edition For EDP Him (100ml)"
+      },
+      "price": 825.0,
+      "reason": "new_discount",
+      "sale_price": 412.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 24102846,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5796c3750181ff5e79539df52a1cd56a42f28638febce1cfdcf6cee4c54e1eb6",
+      "name": {
+        "ar": "جورجيو بلاك سبيشال اديشن او دو بارفان للرجال (100 مل)",
+        "en": "Giorgio Black Special Edition For EDP Him (100ml)"
+      },
+      "price": 825.0,
+      "sale_price": 412.5,
+      "stock": 1
     },
     "pending": false
   },
@@ -127,6 +183,174 @@
     },
     "pending": false
   },
+  "26012491": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 26012491,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/5114662-1.png",
+      "name": {
+        "ar": "شانيل بلو دي شانيل او دي بارفان للرجال (100 مل)",
+        "en": "Chanel Bleu De Chanel EDP For Him (100ml)"
+      },
+      "price": 12650.0,
+      "reason": "new_discount",
+      "sale_price": 6325.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26012491,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/5114662-1.png",
+      "name": {
+        "ar": "شانيل بلو دي شانيل او دي بارفان للرجال (100 مل)",
+        "en": "Chanel Bleu De Chanel EDP For Him (100ml)"
+      },
+      "price": 12650.0,
+      "sale_price": 6325.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "26189397": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 26189397,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/3614226905185.png",
+      "name": {
+        "ar": "بيربري لندن او دو بارفان للنساء (100 مل)",
+        "en": "Burberry London EDP For Her (100ml)"
+      },
+      "price": 3190.0,
+      "reason": "new_discount",
+      "sale_price": 1595.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26189397,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/3614226905185.png",
+      "name": {
+        "ar": "بيربري لندن او دو بارفان للنساء (100 مل)",
+        "en": "Burberry London EDP For Her (100ml)"
+      },
+      "price": 3190.0,
+      "sale_price": 1595.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "26190534": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 26190534,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e9851a64477c01950d45e9be854c7494d611266f298e1566d26ccd6b2b68f49b",
+      "name": {
+        "ar": "كالفن كلاين يوفوريا او دي بارفان للنساء (100 مل)",
+        "en": "Calvin Klein Euphoria EDP For Her (100ml)"
+      },
+      "price": 3500.0,
+      "reason": "new_discount",
+      "sale_price": 1750.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26190534,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e9851a64477c01950d45e9be854c7494d611266f298e1566d26ccd6b2b68f49b",
+      "name": {
+        "ar": "كالفن كلاين يوفوريا او دي بارفان للنساء (100 مل)",
+        "en": "Calvin Klein Euphoria EDP For Her (100ml)"
+      },
+      "price": 3500.0,
+      "sale_price": 1750.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "26198724": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 26198724,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/220131a40bf0c5b9b045b569ad4b20eac0fbab5ce4518d51aa5f222f1adcd125",
+      "name": {
+        "ar": "فيرساتشي كريستال نوار او دو بارفان للنساء (90 مل)",
+        "en": "Versace Crystal Noir EDP For Her (90ml)"
+      },
+      "price": 7900.0,
+      "reason": "new_discount",
+      "sale_price": 3950.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26198724,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/220131a40bf0c5b9b045b569ad4b20eac0fbab5ce4518d51aa5f222f1adcd125",
+      "name": {
+        "ar": "فيرساتشي كريستال نوار او دو بارفان للنساء (90 مل)",
+        "en": "Versace Crystal Noir EDP For Her (90ml)"
+      },
+      "price": 7900.0,
+      "sale_price": 3950.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "26223730": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 26223730,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2e400d1f5861e6588e99841e133ed0084768271a640a0e75bcb6da2e072a97e2",
+      "name": {
+        "ar": "بيربري لندن او دو تواليت شكل جديد للرجال (100 مل)",
+        "en": "Burberry London EDT New Packaging For Him (100ml)"
+      },
+      "price": 3090.0,
+      "reason": "new_discount",
+      "sale_price": 1545.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26223730,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2e400d1f5861e6588e99841e133ed0084768271a640a0e75bcb6da2e072a97e2",
+      "name": {
+        "ar": "بيربري لندن او دو تواليت شكل جديد للرجال (100 مل)",
+        "en": "Burberry London EDT New Packaging For Him (100ml)"
+      },
+      "price": 3090.0,
+      "sale_price": 1545.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "26764360": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 26764360,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/cica-7-relief-kit-3-step-cosrx-official-1-Photoroom-10.png",
+      "name": {
+        "ar": "لطافة خمرة قهوة او دي بارفان للجنسين (100 مل)",
+        "en": "Lattafa Khamrah Qahwa EDP For Unisex (100ml)"
+      },
+      "price": 1670.0,
+      "reason": "new_discount",
+      "sale_price": 835.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26764360,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/cica-7-relief-kit-3-step-cosrx-official-1-Photoroom-10.png",
+      "name": {
+        "ar": "لطافة خمرة قهوة او دي بارفان للجنسين (100 مل)",
+        "en": "Lattafa Khamrah Qahwa EDP For Unisex (100ml)"
+      },
+      "price": 1670.0,
+      "sale_price": 835.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "27571536": {
     "notified": {
       "discount_percent": 50.0,
@@ -151,6 +375,118 @@
       },
       "price": 320.0,
       "sale_price": 160.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "27892643": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 27892643,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/6290360595764.png",
+      "name": {
+        "ar": "لطافة ترياق او دو بارفان للجنسين (100 مل)",
+        "en": "Lattafa Teriaq EDP For Unisex (100ml)"
+      },
+      "price": 1750.0,
+      "reason": "new_discount",
+      "sale_price": 875.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 27892643,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/6290360595764.png",
+      "name": {
+        "ar": "لطافة ترياق او دو بارفان للجنسين (100 مل)",
+        "en": "Lattafa Teriaq EDP For Unisex (100ml)"
+      },
+      "price": 1750.0,
+      "sale_price": 875.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "27894035": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 27894035,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/85805390600.png",
+      "name": {
+        "ar": "اليزابيث اردن فيفث افينيو او دو بارفان للنساء (125 مل)",
+        "en": "Elizabeth Arden 5th Avenue EDP For Her (125ml)"
+      },
+      "price": 2190.0,
+      "reason": "new_discount",
+      "sale_price": 1095.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 27894035,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/85805390600.png",
+      "name": {
+        "ar": "اليزابيث اردن فيفث افينيو او دو بارفان للنساء (125 مل)",
+        "en": "Elizabeth Arden 5th Avenue EDP For Her (125ml)"
+      },
+      "price": 2190.0,
+      "sale_price": 1095.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "28697061": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 28697061,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/3614272761445.png",
+      "name": {
+        "ar": "فالنتينو دونا بورن ان روم او دو بارفان للنساء (100 مل)",
+        "en": "Valentino Donna Born In Roma EDP For Her (100ml)"
+      },
+      "price": 8190.0,
+      "reason": "new_discount",
+      "sale_price": 4095.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 28697061,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/3614272761445.png",
+      "name": {
+        "ar": "فالنتينو دونا بورن ان روم او دو بارفان للنساء (100 مل)",
+        "en": "Valentino Donna Born In Roma EDP For Her (100ml)"
+      },
+      "price": 8190.0,
+      "sale_price": 4095.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "29230451": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 29230451,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/7640177366160-Photoroom-1.png",
+      "name": {
+        "ar": "شوبارد ويش او دو بارفان للنساء (75 مل)",
+        "en": "Chopard Wish EDP For Her (75ml)"
+      },
+      "price": 1850.0,
+      "reason": "new_discount",
+      "sale_price": 925.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 29230451,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/7640177366160-Photoroom-1.png",
+      "name": {
+        "ar": "شوبارد ويش او دو بارفان للنساء (75 مل)",
+        "en": "Chopard Wish EDP For Her (75ml)"
+      },
+      "price": 1850.0,
+      "sale_price": 925.0,
       "stock": 1
     },
     "pending": false
@@ -239,6 +575,118 @@
     },
     "pending": false
   },
+  "31137110": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 31137110,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1e1e1ed4392f475959313bf4050d2816ed16867284372d7c3427f6e550864cad",
+      "name": {
+        "ar": "لطافة انا الابيض او دي بارفان للجنسين (60 مل)",
+        "en": "Lattafa Ana Abiyedh EDP For Unisex (60ml)"
+      },
+      "price": 850.0,
+      "reason": "new_discount",
+      "sale_price": 425.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 31137110,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1e1e1ed4392f475959313bf4050d2816ed16867284372d7c3427f6e550864cad",
+      "name": {
+        "ar": "لطافة انا الابيض او دي بارفان للجنسين (60 مل)",
+        "en": "Lattafa Ana Abiyedh EDP For Unisex (60ml)"
+      },
+      "price": 850.0,
+      "sale_price": 425.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "31914560": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 31914560,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/041c5cd836dbe71f3079c4c1a4bc7ee2ba2450b93a2cabde523dfb324ec61f3c",
+      "name": {
+        "ar": "ارماف كلوب دي نوي اوربان مان اليكسير او دو بارفان للرجال (105 مل)",
+        "en": "Armaf Club De Nuit Urban Man Elixir EDP For Him (105ml)"
+      },
+      "price": 2530.0,
+      "reason": "new_discount",
+      "sale_price": 1265.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 31914560,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/041c5cd836dbe71f3079c4c1a4bc7ee2ba2450b93a2cabde523dfb324ec61f3c",
+      "name": {
+        "ar": "ارماف كلوب دي نوي اوربان مان اليكسير او دو بارفان للرجال (105 مل)",
+        "en": "Armaf Club De Nuit Urban Man Elixir EDP For Him (105ml)"
+      },
+      "price": 2530.0,
+      "sale_price": 1265.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "32204949": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 32204949,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c6e93033e4e9d93114b5904e4ca3788c70e019dac64d3730da9e687fae439ed8",
+      "name": {
+        "ar": "دولتشي آند غابانا ذا ون أو دو بارفان للرجال (150 مل)",
+        "en": "Dolce & Gabbana The One EDP For Him (150ml)"
+      },
+      "price": 6890.0,
+      "reason": "new_discount",
+      "sale_price": 3445.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 32204949,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c6e93033e4e9d93114b5904e4ca3788c70e019dac64d3730da9e687fae439ed8",
+      "name": {
+        "ar": "دولتشي آند غابانا ذا ون أو دو بارفان للرجال (150 مل)",
+        "en": "Dolce & Gabbana The One EDP For Him (150ml)"
+      },
+      "price": 6890.0,
+      "sale_price": 3445.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "32205229": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 32205229,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/69fe3c65ec2b8c72b336a70eb1cea4e25684f3c3a38e017160874e8da4dc5db1",
+      "name": {
+        "ar": "جوتشي راش او دو تواليت للنساء (75 مل)",
+        "en": "Gucci Rush EDT For Her (75ml)"
+      },
+      "price": 4750.0,
+      "reason": "new_discount",
+      "sale_price": 2375.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 32205229,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/69fe3c65ec2b8c72b336a70eb1cea4e25684f3c3a38e017160874e8da4dc5db1",
+      "name": {
+        "ar": "جوتشي راش او دو تواليت للنساء (75 مل)",
+        "en": "Gucci Rush EDT For Her (75ml)"
+      },
+      "price": 4750.0,
+      "sale_price": 2375.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "3367277": {
     "notified": {
       "discount_percent": 57.0,
@@ -295,6 +743,62 @@
     },
     "pending": false
   },
+  "40227626": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 40227626,
+      "image": "https://i.ibb.co/Z1dGMdkc/61-PFkl-Es-KHL-UF1000-1000-QL80-Picsart-Ai-Image-Enhancer.png",
+      "name": {
+        "ar": "إسكادا ماجنيتيزم أو دي بارفان للنساء (75 مل)",
+        "en": "Escada Magnetism EDP For Her (75ml)"
+      },
+      "price": 2690.0,
+      "reason": "new_discount",
+      "sale_price": 1345.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 40227626,
+      "image": "https://i.ibb.co/Z1dGMdkc/61-PFkl-Es-KHL-UF1000-1000-QL80-Picsart-Ai-Image-Enhancer.png",
+      "name": {
+        "ar": "إسكادا ماجنيتيزم أو دي بارفان للنساء (75 مل)",
+        "en": "Escada Magnetism EDP For Her (75ml)"
+      },
+      "price": 2690.0,
+      "sale_price": 1345.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "42164936": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 42164936,
+      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614273961707/2f1dbb8ee716924c.jpg",
+      "name": {
+        "ar": "برادا بارادوكس إنتنس أو دو بارفان للنساء (90 مل)",
+        "en": "Prada Paradoxe Intense EDP For Her (90ml)"
+      },
+      "price": 8910.0,
+      "reason": "new_discount",
+      "sale_price": 4455.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 42164936,
+      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614273961707/2f1dbb8ee716924c.jpg",
+      "name": {
+        "ar": "برادا بارادوكس إنتنس أو دو بارفان للنساء (90 مل)",
+        "en": "Prada Paradoxe Intense EDP For Her (90ml)"
+      },
+      "price": 8910.0,
+      "sale_price": 4455.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "43042158": {
     "notified": {
       "discount_percent": 50.0,
@@ -320,6 +824,62 @@
       "price": 990.0,
       "sale_price": 495.0,
       "stock": 1
+    },
+    "pending": false
+  },
+  "49494316": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 49494316,
+      "image": "https://m.media-amazon.com/images/I/71rBNOnSWLL._AC_UF894,1000_QL80_.jpg",
+      "name": {
+        "ar": "إيف سان لوران بلاك أوبیوم لو برفيوم او دو بارفان للنساء (90 مل)",
+        "en": "Yves Saint Laurent Black Opium Le Parfum EDP For Her (90ml)"
+      },
+      "price": 9900.0,
+      "reason": "new_discount",
+      "sale_price": 4950.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 49494316,
+      "image": "https://m.media-amazon.com/images/I/71rBNOnSWLL._AC_UF894,1000_QL80_.jpg",
+      "name": {
+        "ar": "إيف سان لوران بلاك أوبیوم لو برفيوم او دو بارفان للنساء (90 مل)",
+        "en": "Yves Saint Laurent Black Opium Le Parfum EDP For Her (90ml)"
+      },
+      "price": 9900.0,
+      "sale_price": 4950.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "50902838": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 50902838,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3e598a947fc9e9e6d35183807a93effd919cb2af828a969047415e93b36e1b81",
+      "name": {
+        "ar": "برادا بارادايم أو دو بارفان للرجال (100 مل)",
+        "en": "Prada Paradigme EDP For Him (100ml)"
+      },
+      "price": 8290.0,
+      "reason": "new_discount",
+      "sale_price": 4145.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 50902838,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3e598a947fc9e9e6d35183807a93effd919cb2af828a969047415e93b36e1b81",
+      "name": {
+        "ar": "برادا بارادايم أو دو بارفان للرجال (100 مل)",
+        "en": "Prada Paradigme EDP For Him (100ml)"
+      },
+      "price": 8290.0,
+      "sale_price": 4145.0,
+      "stock": 2
     },
     "pending": false
   },
@@ -428,6 +988,34 @@
       "price": 580.0,
       "sale_price": 290.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "53794141": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 53794141,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b4a97b727cd3e2c094453430a2313da4e0519e5eec182f6537cfb652cdaebcfa",
+      "name": {
+        "ar": "جس سيداكتيف هوم او دو تواليت للرجال (100 مل + جل استحمام 100 مل + بخاخ للجسم 226 مل + حقيبة)",
+        "en": "Guess Seductive Homme EDT For Him Set (100ml+ Shower Gel 100ml+Body Spray 226ml + Pouch)"
+      },
+      "price": 2590.0,
+      "reason": "new_discount",
+      "sale_price": 1295.0,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53794141,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b4a97b727cd3e2c094453430a2313da4e0519e5eec182f6537cfb652cdaebcfa",
+      "name": {
+        "ar": "جس سيداكتيف هوم او دو تواليت للرجال (100 مل + جل استحمام 100 مل + بخاخ للجسم 226 مل + حقيبة)",
+        "en": "Guess Seductive Homme EDT For Him Set (100ml+ Shower Gel 100ml+Body Spray 226ml + Pouch)"
+      },
+      "price": 2590.0,
+      "sale_price": 1295.0,
+      "stock": 3
     },
     "pending": false
   },
@@ -559,6 +1147,34 @@
     },
     "pending": false
   },
+  "59112574": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 59112574,
+      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614274521238/717a68814ba2d9a5.jpg",
+      "name": {
+        "ar": "إيف سان لوران ليبر بيري كراش أو دو بارفان للنساء (90 مل)",
+        "en": "Yves Saint Laurent Libre Berry Crush EDP for Her (90ml)"
+      },
+      "price": 8370.0,
+      "reason": "new_discount",
+      "sale_price": 4185.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 59112574,
+      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614274521238/717a68814ba2d9a5.jpg",
+      "name": {
+        "ar": "إيف سان لوران ليبر بيري كراش أو دو بارفان للنساء (90 مل)",
+        "en": "Yves Saint Laurent Libre Berry Crush EDP for Her (90ml)"
+      },
+      "price": 8370.0,
+      "sale_price": 4185.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "59524535": {
     "notified": {
       "discount_percent": 50.0,
@@ -615,34 +1231,6 @@
     },
     "pending": false
   },
-  "59524564": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 59524564,
-      "image": "https://storage.googleapis.com/bf-shopsos-images/images/6223007904995/2427ab3bdfad90c3.jpg",
-      "name": {
-        "ar": "ديرما ايل جلايكو تونر حمض الجليكوليك (350مل)",
-        "en": "Dermaelle GlycoToner Glycolic Acid Toner (350ml)"
-      },
-      "price": 440.0,
-      "reason": "new_discount",
-      "sale_price": 220.0,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 59524564,
-      "image": "https://storage.googleapis.com/bf-shopsos-images/images/6223007904995/2427ab3bdfad90c3.jpg",
-      "name": {
-        "ar": "ديرما ايل جلايكو تونر حمض الجليكوليك (350مل)",
-        "en": "Dermaelle GlycoToner Glycolic Acid Toner (350ml)"
-      },
-      "price": 440.0,
-      "sale_price": 220.0,
-      "stock": 2
-    },
-    "pending": false
-  },
   "59524568": {
     "notified": {
       "discount_percent": 50.0,
@@ -696,6 +1284,34 @@
       "price": 156.0,
       "sale_price": 78.0,
       "stock": 1
+    },
+    "pending": false
+  },
+  "61135592": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 61135592,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/96ba9dfa6c759ca44f85a7607a8633c236b086ab2a14a54b3f4a3f0957538875",
+      "name": {
+        "ar": "ملاي جهاز T14 Pro لإزالة الشعر بتقنية IPL لون روز جولد",
+        "en": "Mlay T14 Pro Hair Removal Rose Gold"
+      },
+      "price": 12300.0,
+      "reason": "new_discount",
+      "sale_price": 6150.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 61135592,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/96ba9dfa6c759ca44f85a7607a8633c236b086ab2a14a54b3f4a3f0957538875",
+      "name": {
+        "ar": "ملاي جهاز T14 Pro لإزالة الشعر بتقنية IPL لون روز جولد",
+        "en": "Mlay T14 Pro Hair Removal Rose Gold"
+      },
+      "price": 12300.0,
+      "sale_price": 6150.0,
+      "stock": 2
     },
     "pending": false
   },
@@ -824,6 +1440,34 @@
       "price": 600.0,
       "sale_price": 300.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "74130377": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 74130377,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3b78a7c743b7dfc2c60ec979e8281e243304556b98bb2e564ec9206fc4a75bde",
+      "name": {
+        "ar": "رصاصي هواس فاير أو دو بارفان للرجال (100 مل)",
+        "en": "Rasasi Hawas Fire EDP for Him (100ml)"
+      },
+      "price": 2750.0,
+      "reason": "new_discount",
+      "sale_price": 1375.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 74130377,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3b78a7c743b7dfc2c60ec979e8281e243304556b98bb2e564ec9206fc4a75bde",
+      "name": {
+        "ar": "رصاصي هواس فاير أو دو بارفان للرجال (100 مل)",
+        "en": "Rasasi Hawas Fire EDP for Him (100ml)"
+      },
+      "price": 2750.0,
+      "sale_price": 1375.0,
+      "stock": 1
     },
     "pending": false
   }
