@@ -283,34 +283,6 @@
     },
     "pending": false
   },
-  "28006056": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 28006056,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/8435415076944-1.png",
-      "name": {
-        "ar": "جان بول غوتييه لو ميل اليكسير او دو بارفان للرجال (125 مل)",
-        "en": "Jean Paul Gaultier Le Male Elixir EDP For Him (125ml)"
-      },
-      "price": 7950.0,
-      "reason": "new_discount",
-      "sale_price": 3975.0,
-      "stock": 1
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 28006056,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/8435415076944-1.png",
-      "name": {
-        "ar": "جان بول غوتييه لو ميل اليكسير او دو بارفان للرجال (125 مل)",
-        "en": "Jean Paul Gaultier Le Male Elixir EDP For Him (125ml)"
-      },
-      "price": 7950.0,
-      "sale_price": 3975.0,
-      "stock": 1
-    },
-    "pending": false
-  },
   "29214038": {
     "notified": null,
     "observed": {
@@ -603,34 +575,6 @@
       },
       "price": 580.0,
       "sale_price": 290.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "54137838": {
-    "notified": {
-      "discount_percent": 50.0,
-      "id": 54137838,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1ef7cc75f563e1bd6d705fb724219e0e6528beb507c9c9f882c4ab0dcf9e44c3",
-      "name": {
-        "ar": "لطافة اكلير بيستاشيو او دو بارفان للنساء (100 مل)",
-        "en": "Lattafa Eclaire Pistachio EDP For Her (100ml)"
-      },
-      "price": 1650.0,
-      "reason": "new_discount",
-      "sale_price": 825.0,
-      "stock": 2
-    },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 54137838,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1ef7cc75f563e1bd6d705fb724219e0e6528beb507c9c9f882c4ab0dcf9e44c3",
-      "name": {
-        "ar": "لطافة اكلير بيستاشيو او دو بارفان للنساء (100 مل)",
-        "en": "Lattafa Eclaire Pistachio EDP For Her (100ml)"
-      },
-      "price": 1650.0,
-      "sale_price": 825.0,
       "stock": 0
     },
     "pending": false
