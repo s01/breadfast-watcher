@@ -775,22 +775,6 @@
     },
     "pending": false
   },
-  "31146007": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 31146007,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/93a8227e904bd35526fedee3ce567aea2a16c8c3df79da4ec83b25eb92eefa5d",
-      "name": {
-        "ar": "لطافة عود مود او دي بارفان للجنسين (100 مل)",
-        "en": "Lattafa Oud Mood EDP For Unisex (100ml)"
-      },
-      "price": 1080.0,
-      "sale_price": 540.0,
-      "stock": 0
-    },
-    "pending": false
-  },
   "31406387": {
     "notified": null,
     "observed": {
@@ -1123,22 +1107,6 @@
     },
     "pending": false
   },
-  "46502475": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 46502475,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/c2100a3cb3aaf26a0bcfb01bcd46ba7ce203c90239fc03a2a5eeb2c458b4277f",
-      "name": {
-        "ar": "ابراهيم القرشي بينك دايموند ساكورا او دو برفيوم للنساء (150 مل)",
-        "en": "Ibrahim Al Qurashi Pink Diamond Sakura EDP For Unisex (150ml)"
-      },
-      "price": 2349.0,
-      "sale_price": 1174.5,
-      "stock": 0
-    },
-    "pending": false
-  },
   "49015903": {
     "notified": {
       "discount_percent": 50.0,
@@ -1192,22 +1160,6 @@
       "price": 9900.0,
       "sale_price": 4950.0,
       "stock": 1
-    },
-    "pending": false
-  },
-  "49746566": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 49746566,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/8c174368f70b065c559da99e1262d52b7e6fceb46c4f449c02e148708fdb1944",
-      "name": {
-        "ar": "أفنان سوبرماسي كولكترز أو دو برفيوم للرجال (100 مل)",
-        "en": "Afnan Supremacy Collectors EDP For Him (100ml)"
-      },
-      "price": 2900.0,
-      "sale_price": 1450.0,
-      "stock": 0
     },
     "pending": false
   },
@@ -1831,22 +1783,6 @@
       },
       "price": 150.0,
       "sale_price": 75.0,
-      "stock": 0
-    },
-    "pending": false
-  },
-  "69026379": {
-    "notified": null,
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 69026379,
-      "image": "https://m.media-amazon.com/images/I/71vVeONiLDL._AC_SL1500_.jpg",
-      "name": {
-        "ar": "لطافة إعجازي أو دو برفان للرجال (100 مل)",
-        "en": "Lattafa Ejaazi EDP for Him (100 ml)"
-      },
-      "price": 915.18,
-      "sale_price": 457.59,
       "stock": 0
     },
     "pending": false
