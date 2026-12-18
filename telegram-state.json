@@ -55,6 +55,54 @@
     },
     "pending": false
   },
+  "19040127": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 19040127,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/7c8c194caa3339cab3e01b9485581d91b390f16c64e35ae88642c6ffc773a964",
+      "name": {
+        "ar": "جورجيو آرمانى سترونجر ويذ يو ابسيلوتلي او دى بارفان للرجال (100 مل)",
+        "en": "Giorgio Armani Stronger With You Absolutely EDP for Him (100ml)"
+      },
+      "price": 6750.0,
+      "sale_price": 3375.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "19040643": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 19040643,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6d883757ffdd8b8ad3a8d8523708aeae611e258d6c398bbc11d95d6b9ff1435c",
+      "name": {
+        "ar": "جيس مارسيانو او دو بارفان للنساء (100 مل)",
+        "en": "Guess Marciano EDP For Her (100ml)"
+      },
+      "price": 1873.19,
+      "sale_price": 936.59,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "19041865": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 19041865,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5c06fbc0b28e1029a510c0c3c12719a5d84ca81bf82cda2229065f7a3bff488f",
+      "name": {
+        "ar": "جاك بوجارت وان مان شو او دو تواليت للرجال (100 مل)",
+        "en": "Jacques Bogart One Man Show EDT For Him (100ml)"
+      },
+      "price": 985.0,
+      "sale_price": 492.5,
+      "stock": 0
+    },
+    "pending": false
+  },
   "19042011": {
     "notified": {
       "discount_percent": 50.0,
@@ -99,6 +147,38 @@
     },
     "pending": false
   },
+  "21728871": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 21728871,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/67e9975872cadd36769369d1b81dc2e7c3390e7031306a03e6e02f86ac53ff67",
+      "name": {
+        "ar": "جيس مارسيانو او دو تواليت للرجال (100 مل)",
+        "en": "Guess Marciano EDT For Him (100ml)"
+      },
+      "price": 1690.0,
+      "sale_price": 845.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "24102819": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 24102819,
+      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614273069557/9637ba0106ef5b30.jpg",
+      "name": {
+        "ar": "ايف سان لوران ليبر انتنس او دو بارفان للنساء (90 مل)",
+        "en": "Yves Saint Laurent Libre Intense EDP For Her (90ml)"
+      },
+      "price": 8820.0,
+      "sale_price": 4410.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "24102846": {
     "notified": {
       "discount_percent": 50.0,
@@ -123,7 +203,7 @@
       },
       "price": 825.0,
       "sale_price": 412.5,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -295,6 +375,38 @@
     },
     "pending": false
   },
+  "26197371": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26197371,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/6291108735411.jpg",
+      "name": {
+        "ar": "لطافة أسد او دي بارفان للرجال (100 مل)",
+        "en": "Lattafa Asad EDP For Him (100ml)"
+      },
+      "price": 1288.3,
+      "sale_price": 644.15,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "26197533": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26197533,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/6291108737194.png",
+      "name": {
+        "ar": "لطافة خمرة او دي بارفان للجنسين (100 مل)",
+        "en": "Lattafa Khamrah EDP For Unisex (100ml)"
+      },
+      "price": 1700.0,
+      "sale_price": 850.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "26198724": {
     "notified": {
       "discount_percent": 50.0,
@@ -375,6 +487,54 @@
       },
       "price": 1670.0,
       "sale_price": 835.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "26764516": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26764516,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/6291108730515.png",
+      "name": {
+        "ar": "لطافة يارا او دي بارفان للنساء (100 مل)",
+        "en": "Lattafa Yara EDP For Her (100ml)"
+      },
+      "price": 1270.0,
+      "sale_price": 635.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "26768835": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26768835,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/3348901368247-2_1_600x-Photoroom.png",
+      "name": {
+        "ar": "ديور سوفاج او دو بارفان للرجال (100 مل)",
+        "en": "Dior Sauvage EDP For Him (100ml)"
+      },
+      "price": 9100.0,
+      "sale_price": 4550.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "26848464": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26848464,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/615148085-1.png",
+      "name": {
+        "ar": "دولتشي آند غابانا ذا ون أو دو بارفان للرجال (100 مل)",
+        "en": "Dolce & Gabbana The One EDP For Him (100ml)"
+      },
+      "price": 5290.0,
+      "sale_price": 2645.0,
       "stock": 0
     },
     "pending": false
@@ -519,6 +679,54 @@
     },
     "pending": false
   },
+  "29008789": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 29008789,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/3614273521307-Photoroom-1.png",
+      "name": {
+        "ar": "ازارو ذا موست ونتيد او دو بارفان انتنس للرجال (100 مل)",
+        "en": "Azzaro The Most Wanted EDP Intense For Him (100ml)"
+      },
+      "price": 4899.0,
+      "sale_price": 2449.5,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "29210975": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 29210975,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/Eclaire-Photoroom-1.png",
+      "name": {
+        "ar": "لطافة اكلير او دو بارفان للنساء (100 مل)",
+        "en": "Lattafa Eclaire EDP For Her (100ml)"
+      },
+      "price": 1699.0,
+      "sale_price": 849.5,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "29214038": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 29214038,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/61Q7BtxgDwL._AC_SL1500_.png",
+      "name": {
+        "ar": "تيد لابيدوس رومبا او دو تواليت للنساء (100 مل)",
+        "en": "Ted Lapidus Rumba EDT For Her (100ml)"
+      },
+      "price": 1100.0,
+      "sale_price": 550.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "29230451": {
     "notified": {
       "discount_percent": 50.0,
@@ -572,6 +780,38 @@
       "price": 1249.0,
       "sale_price": 624.5,
       "stock": 1
+    },
+    "pending": false
+  },
+  "30121264": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 30121264,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/81d3c87190bdbea7a9d6008c934ef407487c77a876dfc27bea12f0ad45e8c820",
+      "name": {
+        "ar": "لطافة بديع العود عود فور جلوري او دي بارفان للرجال (100 مل)",
+        "en": "Lattafa Badee Al Oud Oud for Glory EDP For Him (100ml)"
+      },
+      "price": 1370.0,
+      "sale_price": 685.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "30122630": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 30122630,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/bc6f9967cad9dcb6e793db4a99c96a43099091af2ff96b05493193e0d05311c6",
+      "name": {
+        "ar": "لطافة أميرة العرب او دو بارفان للنساء (100 مل)",
+        "en": "Lattafa Ameerat Al Arab EDP For Her (100ml)"
+      },
+      "price": 1075.0,
+      "sale_price": 537.5,
+      "stock": 0
     },
     "pending": false
   },
@@ -631,6 +871,22 @@
     },
     "pending": false
   },
+  "31136619": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 31136619,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d2c492a6e2eac52766539aebac985fb800488e4374b660a628762b037ec9b557",
+      "name": {
+        "ar": "لطافة فخر روز او دي بارفان للنساء (100 مل)",
+        "en": "Lattafa Fakhar Rose EDP For Her (100ml)"
+      },
+      "price": 1290.0,
+      "sale_price": 645.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "31137110": {
     "notified": {
       "discount_percent": 50.0,
@@ -656,6 +912,38 @@
       "price": 850.0,
       "sale_price": 425.0,
       "stock": 1
+    },
+    "pending": false
+  },
+  "31146007": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 31146007,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/93a8227e904bd35526fedee3ce567aea2a16c8c3df79da4ec83b25eb92eefa5d",
+      "name": {
+        "ar": "لطافة عود مود او دي بارفان للجنسين (100 مل)",
+        "en": "Lattafa Oud Mood EDP For Unisex (100ml)"
+      },
+      "price": 1080.0,
+      "sale_price": 540.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "31406387": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 31406387,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0ce641e0f05dfa78d6de7319817f373e2e4073c82fb6403d48c9919b2ab60861",
+      "name": {
+        "ar": "ايف سان لوران ماي سيلف لو بارفوم للرجال (100 مل)",
+        "en": "Yves Saint Laurent Myslf Le Parfum For Him (100ml)"
+      },
+      "price": 8460.0,
+      "sale_price": 4230.0,
+      "stock": 0
     },
     "pending": false
   },
@@ -711,7 +999,7 @@
       },
       "price": 1579.0,
       "sale_price": 789.5,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -771,6 +1059,22 @@
     },
     "pending": false
   },
+  "33389197": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 33389197,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d251601fbc9e83a43c1b2ee628c744e32879854d79ea0f0e62ce76aaa14e4f59",
+      "name": {
+        "ar": "دكتور ألثيا كريم تخفيف 345 (50 مل)",
+        "en": "Dr.Althea 345 Relief Cream (50ml)"
+      },
+      "price": 1199.0,
+      "sale_price": 599.5,
+      "stock": 0
+    },
+    "pending": false
+  },
   "3367277": {
     "notified": {
       "discount_percent": 57.0,
@@ -795,6 +1099,22 @@
       },
       "price": 38.0,
       "sale_price": 16.34,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "35221845": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 35221845,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d91bcdabe9dba5db865787ae79fa8a61eea20b30d1369b069dc0e8b9f2d6d92c",
+      "name": {
+        "ar": "لطافة هيز كونفيشن او دي بارفان للرجال (100 مل)",
+        "en": "Lattafa His Confession EDP For Him (100ml)"
+      },
+      "price": 2390.0,
+      "sale_price": 1195.0,
       "stock": 0
     },
     "pending": false
@@ -827,6 +1147,22 @@
     },
     "pending": false
   },
+  "37282172": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 37282172,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/40c78b339cbace93afdf277b48b667c07d5447602f273e68fc4e572e77799d38",
+      "name": {
+        "ar": "لطافة انغام او دي بارفان للجنسين (100 مل)",
+        "en": "Lattafa Angham EDP For Unisex (100ml)"
+      },
+      "price": 1690.0,
+      "sale_price": 845.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "38974124": {
     "notified": {
       "discount_percent": 50.0,
@@ -851,6 +1187,22 @@
       },
       "price": 33.0,
       "sale_price": 16.5,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "40227621": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 40227621,
+      "image": "https://i.ibb.co/jZVQ74NM/coolwater-men-by-davidoff-edt-spray-67-oz-200-ml-m-3607342359789.jpg",
+      "name": {
+        "ar": "دافيدوف كول ووتر أو دي تواليت للرجال (200 مل)",
+        "en": "Davidoff Cool Water EDT For Him (200ml)"
+      },
+      "price": 2990.0,
+      "sale_price": 1495.0,
       "stock": 0
     },
     "pending": false
@@ -911,6 +1263,22 @@
     },
     "pending": false
   },
+  "42590985": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 42590985,
+      "image": "https://i.ibb.co/TMzzNDRK/canva-34.jpg",
+      "name": {
+        "ar": "إبراهيم القرشي نود كورال دايموند او دي برفان للجنسين (150 مل)",
+        "en": "Ibrahim Al Qurashi Nude Coral Diamond EDP For Unisex (150ml)"
+      },
+      "price": 2550.0,
+      "sale_price": 1275.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "43042158": {
     "notified": {
       "discount_percent": 50.0,
@@ -935,6 +1303,38 @@
       },
       "price": 990.0,
       "sale_price": 495.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "43923052": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 43923052,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f45d2fb21b33e64b08ae62f7cbdd035383f3e4fc5001fb4eceb970dc9a9ac3af",
+      "name": {
+        "ar": "أفنان 9 بي إم اليكسير أو دي بارفان للجنسين (100 مل)",
+        "en": "Afnan 9 PM Elixir EDP For Unisex (100ml)"
+      },
+      "price": 1890.0,
+      "sale_price": 945.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "46502475": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 46502475,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c2100a3cb3aaf26a0bcfb01bcd46ba7ce203c90239fc03a2a5eeb2c458b4277f",
+      "name": {
+        "ar": "ابراهيم القرشي بينك دايموند ساكورا او دو برفيوم للنساء (150 مل)",
+        "en": "Ibrahim Al Qurashi Pink Diamond Sakura EDP For Unisex (150ml)"
+      },
+      "price": 2349.0,
+      "sale_price": 1174.5,
       "stock": 0
     },
     "pending": false
@@ -995,6 +1395,38 @@
     },
     "pending": false
   },
+  "49746566": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 49746566,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/8c174368f70b065c559da99e1262d52b7e6fceb46c4f449c02e148708fdb1944",
+      "name": {
+        "ar": "أفنان سوبرماسي كولكترز أو دو برفيوم للرجال (100 مل)",
+        "en": "Afnan Supremacy Collectors EDP For Him (100ml)"
+      },
+      "price": 2900.0,
+      "sale_price": 1450.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "50902834": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 50902834,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d89c0c4c9b2e966b6cf248abe8ac35870c1b28cf32abde5c8c4a1e41a3d6cb9c",
+      "name": {
+        "ar": "لانكوم لا في إي بيل فانيّيل نود برفيوم للنساء (100 مل)",
+        "en": "Lancome La Vie Est Belle Vanille Nude EDP For Her (100ml)"
+      },
+      "price": 7990.0,
+      "sale_price": 3995.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "50902838": {
     "notified": {
       "discount_percent": 50.0,
@@ -1023,6 +1455,38 @@
     },
     "pending": false
   },
+  "50902842": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 50902842,
+      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614274329384/5f86cc4bcf034217.jpg",
+      "name": {
+        "ar": "إيف سان لوران ماي سيلف لابسولو برفيوم للرجال (100 مل)",
+        "en": "Yves Saint Laurent MYSLF L’Absolu Parfum For Him (100ml)"
+      },
+      "price": 8730.0,
+      "sale_price": 4365.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "52289518": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 52289518,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/acc300ec72804eb9fd7cdf6baaf34d2641cbe4d26ac47563794645d83d8f2201",
+      "name": {
+        "ar": "أفنان 9 نايت اوت بي ام او دو بارفان للرجال (100 مل)",
+        "en": "Afnan 9 PM Night Out EDP For Him (100ml)"
+      },
+      "price": 1880.0,
+      "sale_price": 940.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "52555728": {
     "notified": {
       "discount_percent": 60.0,
@@ -1048,6 +1512,22 @@
       "price": 383.0,
       "sale_price": 153.2,
       "stock": 1
+    },
+    "pending": false
+  },
+  "53220694": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53220694,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/72c896b9665a4dfc73d6e376f6a1fbfdbb2bb2c3c335e1d03c6fb27d6f323fc1",
+      "name": {
+        "ar": "لطافة يارا اليكسير او دي بارفان للنساء (100 مل)",
+        "en": "Lattafa Yara Elixir EDP For Her (100ml)"
+      },
+      "price": 1275.0,
+      "sale_price": 637.5,
+      "stock": 0
     },
     "pending": false
   },
@@ -1315,6 +1795,22 @@
     },
     "pending": false
   },
+  "58518820": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 58518820,
+      "image": "https://iili.io/BQiMbMQ.png",
+      "name": {
+        "ar": "عساف ميس جريس أو دو برفيوم للنساء (100 مل)",
+        "en": "Assaf Miss Gris EDP for Her (100ml)"
+      },
+      "price": 2690.0,
+      "sale_price": 1345.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "59112574": {
     "notified": {
       "discount_percent": 50.0,
@@ -1527,6 +2023,22 @@
     },
     "pending": false
   },
+  "63364144": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 63364144,
+      "image": "https://storage.googleapis.com/bf-shopsos-images/images/3614274485004/e4d3016adc7271fb.jpg",
+      "name": {
+        "ar": "برادا باراديجمي لو بارفان للرجال (100 مل)",
+        "en": "Prada Paradigme Le Parfum for Him (100 ml)"
+      },
+      "price": 8910.0,
+      "sale_price": 4455.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "64499108": {
     "notified": {
       "discount_percent": 50.0,
@@ -1583,6 +2095,38 @@
     },
     "pending": false
   },
+  "69026379": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 69026379,
+      "image": "https://m.media-amazon.com/images/I/71vVeONiLDL._AC_SL1500_.jpg",
+      "name": {
+        "ar": "لطافة إعجازي أو دو برفان للرجال (100 مل)",
+        "en": "Lattafa Ejaazi EDP for Him (100 ml)"
+      },
+      "price": 915.18,
+      "sale_price": 457.59,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "69026380": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 69026380,
+      "image": "https://images.barcodelookup.com/143465/1434655571-2.jpg",
+      "name": {
+        "ar": "لطافة بترا أو دو برفان للنساء (100 مل)",
+        "en": "Lattafa Petra EDP for Her (100 ml)"
+      },
+      "price": 1850.0,
+      "sale_price": 925.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "69026382": {
     "notified": {
       "discount_percent": 50.0,
@@ -1611,6 +2155,22 @@
     },
     "pending": false
   },
+  "69381173": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 69381173,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c64364ca119627a3027a5dcada7729dbf28185bb1d745a33129024fb30ab2272",
+      "name": {
+        "ar": "لطافة خمره واحة أو دو برفان للجنسين (100 مل)",
+        "en": "Lattafa Khamrah Waha EDP for Unisex (100ml)"
+      },
+      "price": 2160.0,
+      "sale_price": 1080.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "73276594": {
     "notified": {
       "discount_percent": 50.0,
@@ -1635,6 +2195,22 @@
       },
       "price": 600.0,
       "sale_price": 300.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "73418344": {
+    "notified": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 73418344,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/69c828588c6632894abe8a3a1e3ff0e47ab63de2ed4f3feb6b5105ff401467d1",
+      "name": {
+        "ar": "عساف وايلد كولت الكسير او دي برفان للجنسين (200 مل)",
+        "en": "Assaf Wild Colt Elixir EDP For Unisex (200ml)"
+      },
+      "price": 2600.0,
+      "sale_price": 1300.0,
       "stock": 0
     },
     "pending": false
