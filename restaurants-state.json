@@ -1253,7 +1253,7 @@
       },
       "price": 80.0,
       "sale_price": 40.0,
-      "stock": 1000
+      "stock": 0
     },
     "pending": false
   },
@@ -1287,7 +1287,7 @@
       },
       "price": 80.0,
       "sale_price": 40.0,
-      "stock": 1000
+      "stock": 0
     },
     "pending": false
   },
@@ -1321,7 +1321,7 @@
       },
       "price": 80.0,
       "sale_price": 40.0,
-      "stock": 1000
+      "stock": 0
     },
     "pending": false
   },
