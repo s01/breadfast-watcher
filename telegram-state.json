@@ -155,6 +155,62 @@
     },
     "pending": false
   },
+  "29243507": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 29243507,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/7640111493723.png",
+      "name": {
+        "ar": "جاجوار كلاسيك جولد او دو تواليت للرجال (100 مل)",
+        "en": "Jaguar Classic Gold EDT For Him (100ml)"
+      },
+      "price": 1249.0,
+      "reason": "new_discount",
+      "sale_price": 624.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 29243507,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/12/7640111493723.png",
+      "name": {
+        "ar": "جاجوار كلاسيك جولد او دو تواليت للرجال (100 مل)",
+        "en": "Jaguar Classic Gold EDT For Him (100ml)"
+      },
+      "price": 1249.0,
+      "sale_price": 624.5,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "30412762": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 30412762,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b594d73424ac1cf9826903c98bf761161942541b44efb7d98cdbddabe9336502",
+      "name": {
+        "ar": "جيس بيلا فيتا روزا او دو تواليت للنساء (100 مل)",
+        "en": "Guess Bella Vita Rosa EDT For Her (100ml)"
+      },
+      "price": 2499.0,
+      "reason": "new_discount",
+      "sale_price": 1249.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 30412762,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b594d73424ac1cf9826903c98bf761161942541b44efb7d98cdbddabe9336502",
+      "name": {
+        "ar": "جيس بيلا فيتا روزا او دو تواليت للنساء (100 مل)",
+        "en": "Guess Bella Vita Rosa EDT For Her (100ml)"
+      },
+      "price": 2499.0,
+      "sale_price": 1249.5,
+      "stock": 2
+    },
+    "pending": false
+  },
   "30816853": {
     "notified": {
       "discount_percent": 50.0,
@@ -236,6 +292,34 @@
       "price": 33.0,
       "sale_price": 16.5,
       "stock": 0
+    },
+    "pending": false
+  },
+  "43042158": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 43042158,
+      "image": "https://i.ibb.co/BHjqm8bL/61-2-Q4-Dgw-L.jpg",
+      "name": {
+        "ar": "سيليماكس ذا فيتا أ ريتينال شوت تايتنينغ بوست (15 مل)",
+        "en": "Celimax The Vita A Retinal Shot Tightening Booster (15ml)"
+      },
+      "price": 990.0,
+      "reason": "new_discount",
+      "sale_price": 495.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 43042158,
+      "image": "https://i.ibb.co/BHjqm8bL/61-2-Q4-Dgw-L.jpg",
+      "name": {
+        "ar": "سيليماكس ذا فيتا أ ريتينال شوت تايتنينغ بوست (15 مل)",
+        "en": "Celimax The Vita A Retinal Shot Tightening Booster (15ml)"
+      },
+      "price": 990.0,
+      "sale_price": 495.0,
+      "stock": 1
     },
     "pending": false
   },
@@ -347,6 +431,34 @@
     },
     "pending": false
   },
+  "54137838": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 54137838,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1ef7cc75f563e1bd6d705fb724219e0e6528beb507c9c9f882c4ab0dcf9e44c3",
+      "name": {
+        "ar": "لطافة اكلير بيستاشيو او دو بارفان للنساء (100 مل)",
+        "en": "Lattafa Eclaire Pistachio EDP For Her (100ml)"
+      },
+      "price": 1650.0,
+      "reason": "new_discount",
+      "sale_price": 825.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 54137838,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1ef7cc75f563e1bd6d705fb724219e0e6528beb507c9c9f882c4ab0dcf9e44c3",
+      "name": {
+        "ar": "لطافة اكلير بيستاشيو او دو بارفان للنساء (100 مل)",
+        "en": "Lattafa Eclaire Pistachio EDP For Her (100ml)"
+      },
+      "price": 1650.0,
+      "sale_price": 825.0,
+      "stock": 2
+    },
+    "pending": false
+  },
   "56593081": {
     "notified": {
       "discount_percent": 50.0,
@@ -415,6 +527,34 @@
       },
       "price": 750.0,
       "sale_price": 375.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "58518817": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 58518817,
+      "image": "https://iili.io/BQiGI1I.png",
+      "name": {
+        "ar": "عساف بينك أروجيت أو دو برفيوم للنساء (200 مل)",
+        "en": "Assaf Pink Arrogate EDP for Her (200ml)"
+      },
+      "price": 2899.0,
+      "reason": "new_discount",
+      "sale_price": 1449.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 58518817,
+      "image": "https://iili.io/BQiGI1I.png",
+      "name": {
+        "ar": "عساف بينك أروجيت أو دو برفيوم للنساء (200 مل)",
+        "en": "Assaf Pink Arrogate EDP for Her (200ml)"
+      },
+      "price": 2899.0,
+      "sale_price": 1449.5,
       "stock": 1
     },
     "pending": false
@@ -628,6 +768,34 @@
       "price": 480.0,
       "sale_price": 240.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "69026382": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 69026382,
+      "image": "https://m.media-amazon.com/images/I/81-PIWiBjTL.jpg",
+      "name": {
+        "ar": "لطافة حبيب أو دو برفان للنساء (100 مل)",
+        "en": "Lattafa Habik EDP for Her (100 ml)"
+      },
+      "price": 1350.0,
+      "reason": "new_discount",
+      "sale_price": 675.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 69026382,
+      "image": "https://m.media-amazon.com/images/I/81-PIWiBjTL.jpg",
+      "name": {
+        "ar": "لطافة حبيب أو دو برفان للنساء (100 مل)",
+        "en": "Lattafa Habik EDP for Her (100 ml)"
+      },
+      "price": 1350.0,
+      "sale_price": 675.0,
+      "stock": 1
     },
     "pending": false
   },
