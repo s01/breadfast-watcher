@@ -1,25 +1,13 @@
 {
-  "consecutive_failures": 0,
-  "failed": false,
-  "last_counts": {
-    "grocery": 1372,
-    "restaurants": 8334
-  },
-  "last_digest_date": "2026-12-19",
+  "consecutive_failures": 1,
+  "failed": true,
   "last_errors": [
     {
-      "catalogue": "grocery",
-      "error": "Unexpected catalogue HTTP status 463",
-      "stage": "discovery"
-    },
-    {
       "catalogue": "restaurants",
-      "error": "Unexpected catalogue HTTP status 463",
+      "error": "Catalogue HTTP request failed (503)",
       "stage": "discovery"
     }
   ],
-  "last_success_at": "2026-12-19T15:01:39.197165+00:00",
-  "offers_count": 0,
-  "offers_date": "2026-12-19",
-  "warnings": []
+  "last_failure_at": "2026-12-19T15:06:11.229265+00:00",
+  "notice_delivered": true
 }
