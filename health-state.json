@@ -1,5 +1,5 @@
 {
-  "consecutive_failures": 1,
+  "consecutive_failures": 2,
   "failed": true,
   "last_errors": [
     {
@@ -8,6 +8,6 @@
       "stage": "discovery"
     }
   ],
-  "last_failure_at": "2026-12-20T21:55:58.275744+00:00",
+  "last_failure_at": "2026-12-20T22:01:10.924790+00:00",
   "notice_delivered": true
 }
