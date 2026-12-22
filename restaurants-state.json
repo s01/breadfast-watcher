@@ -1512,6 +1512,7 @@
     "pending": false
   },
   "2448:66114": {
+    "gone_since": "2026-12-22T23:46:15.174483+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
@@ -1542,7 +1543,7 @@
       },
       "price": 340.0,
       "sale_price": 170.0,
-      "stock": 1000,
+      "stock": 0,
       "usual": 192.0
     },
     "pending": false
@@ -1957,6 +1958,7 @@
     "pending": false
   },
   "2930:50584": {
+    "gone_since": "2026-12-22T23:46:15.174483+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
@@ -1987,7 +1989,7 @@
       },
       "price": 720.0,
       "sale_price": 360.0,
-      "stock": 1000
+      "stock": 0
     },
     "pending": false
   },
