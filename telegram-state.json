@@ -983,14 +983,14 @@
       "discount_percent": 50.0,
       "id": 61264212,
       "image": "https://cdn.breadfast.com/wp-content/uploads/a4caff0abd85e03ee35ea978233ac71e59cdee5eb5dc4621c48731486d92f09e",
-      "left": 2,
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس هير سيروم (90 مل)",
         "en": "Dr. Argan Advanced Cannabis Hair Serum (90ml)"
       },
       "price": 1100.0,
       "sale_price": 550.0,
-      "stock": 2
+      "stock": 1
     },
     "pending": false
   },
