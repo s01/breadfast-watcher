@@ -24,6 +24,8 @@ def extract(data):
         else:
             for item in data.values(): yield from extract(item)
 
+LOW_STOCK=3
+
 def match(product, threshold=50, require_stock=True):
     try:
         price=decimal.Decimal(str(product['price'])); sale=decimal.Decimal(str(product['salePrice']))
@@ -32,8 +34,11 @@ def match(product, threshold=50, require_stock=True):
         discount=(price-sale)/price*100
         if discount<threshold or (require_stock and float(product.get('stock',0))<=0): return None
         offer={'id':product['id'],'name':product.get('name'),'price':float(price),'sale_price':float(sale),'discount_percent':round(float(discount),3),'stock':product.get('stock'),'image':product.get('image')}
-        for key in ('merchant_name','base_price_only','_catalogue'):
+        for key in ('merchant_name','base_price_only','delivery_fee','_catalogue','gift','gift_count','quiet','usual'):
             if key in product:offer[key]=product[key]
+        # `stock` is capped by the order limit; `nowStock` is what the warehouse holds.
+        left=product.get('nowStock')
+        if isinstance(left,(int,float)) and 0<left<=LOW_STOCK:offer['left']=int(left)
         return offer
     except (KeyError,TypeError,ValueError,decimal.InvalidOperation): return None
 
@@ -98,11 +103,11 @@ def save_json(path, data):
 
 def plan_with_retry(source,full,get,attempts=3):
     """Catalogue discovery is one request; retry it instead of losing the whole check."""
-    from catalogue_sources import plan
+    from catalogue_sources import discover
     from catalogue_http import CatalogueBlocked
     last=None
     for attempt in range(attempts):
-        try:return plan(source,full,get)
+        try:return discover(source,full,get)
         except CatalogueBlocked:raise  # Asking again from the same machine will not help.
         except Exception as exc:
             last=exc
@@ -118,7 +123,7 @@ def fatal_report(source,prefix,stage,exc):
 
 def main():
     parser=argparse.ArgumentParser(); parser.add_argument('--full',action='store_true'); parser.add_argument('--auto',action='store_true'); parser.add_argument('--telegram',action='store_true'); parser.add_argument('--threshold',type=float,default=50); parser.add_argument('--catalogue',choices=('grocery','mall','restaurants'),default='grocery'); args=parser.parse_args()
-    from catalogue_sources import plan,food_get,normalize,LABELS,PREFIX,MALL_WAREHOUSE,product_batches
+    from catalogue_sources import food_get,normalize,LABELS,PREFIX,MALL_WAREHOUSE,product_batches
     source=args.catalogue; prefix=PREFIX[source]
     state_path=STATE/('telegram-state.json' if source=='grocery' else prefix+'state.json')
     old=json.loads(state_path.read_text()) if state_path.exists() else {}
@@ -129,10 +134,14 @@ def main():
             args.full=(datetime.datetime.now(datetime.timezone.utc)-last)>=FULL_SCAN_EVERY
         except (OSError,KeyError,ValueError): args.full=True
     try:
-        category_count,planned=plan_with_retry(source,args.full,get)
+        category_count,planned,sections=plan_with_retry(source,args.full,get)
     except Exception as exc:
         return fatal_report(source,prefix,'discovery',exc)
-    planned.extend(product_batches(source,old.keys()))
+    followed=set()
+    if args.telegram:
+        import watchlist
+        followed=watchlist.known_ids(STATE,source)
+    planned.extend(product_batches(source,old.keys()|followed))
     jobs=list({(p,json.dumps(q,sort_keys=True)) for p,q in planned})
     products={}; errors=[]; warnings=[]; completed=0
     def fetch(job):
@@ -164,6 +173,10 @@ def main():
         time.sleep(1.5)
         for job,error in run_pass([job for job,_ in failed]):
             warnings.append({'path':job[0],'error':error})
+    try:
+        from hidden import reveal
+        reveal(products,source,old,STATE,datetime.datetime.now(datetime.timezone.utc),complete=source=='restaurants' or (args.full and not warnings),threshold=args.threshold)
+    except Exception as exc:warnings.append({'path':'hidden','error':type(exc).__name__})  # Marked discounts still count.
     hits=sorted([m for p in products.values() if (m:=match(p,args.threshold))],key=lambda p:p['discount_percent'],reverse=True)
     fatal=bool(jobs) and completed==0
     if not jobs:
@@ -175,6 +188,7 @@ def main():
     report={'checked_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'warehouse':{'id':WAREHOUSE,'name':'6th of October FP #6','area':'6th of October City'},'scope':'all advertised subcategories' if args.full else 'deals in all advertised categories','category_count':category_count,'requested_endpoints':len(jobs),'successful_endpoints':completed,'unique_products':len(products),'fatal':fatal,'errors':errors,'warnings':warnings,'matches':hits}
     report['catalogue']=source
     report['full']=args.full
+    report['sections']=sections
     report['coverage']=LABELS[source]
     if source=='mall':report['warehouse']={'id':MALL_WAREHOUSE,'name':'October Mall catalogue'}
     if source=='restaurants':
@@ -205,6 +219,12 @@ def main():
             detail=str(exc) if isinstance(exc,TelegramError) else 'Unexpected notification error: '+type(exc).__name__
             report['errors'].append({'stage':'telegram','error':detail+'; unsent offers are kept for the next check'})
         save_json(state_path,current)
+        try:
+            # Only a count is reported: the workflow log is public.
+            announced={str(i) for b in report['delivery_batches'] for i in b['product_ids']}
+            report['followed_drops']=watchlist.check(STATE,source,products,datetime.datetime.now(datetime.timezone.utc),already=announced)
+        except TelegramError as exc:report['errors'].append({'stage':'telegram','error':str(exc)})
+        except Exception as exc:report['warnings'].append({'path':'watchlist','error':type(exc).__name__})
     save_json(ROOT/(prefix+'latest-scan.json'),report)
     if not fatal:
         save_json(STATE/(prefix+('full-scan.json' if args.full else 'deals-scan.json')),{k:v for k,v in report.items() if k not in ('matches','new_matches')})

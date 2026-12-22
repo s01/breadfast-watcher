@@ -2,10 +2,8 @@
 import json,os,subprocess
 from urllib.parse import urlencode
 MALL_WAREHOUSE='6aa6ec75e4d228c43c14ce1d'
-# Mall is paused. Every mall endpoint the app exposes returns salePrice 0 for all
-# products (3,438 checked) and an empty deals feed for all 11 categories, so it can
-# never produce an offer. Wire the real mall discounts feed before adding it back.
-SOURCES=('grocery','restaurants')
+# Mall was paused from 13 to 22 Dec 2026 while every sale price came back as 0.
+SOURCES=('grocery','restaurants','mall')
 LABELS={'grocery':'Grocery | October FP #6','mall':'Mall | October Mall catalogue','restaurants':'Restaurants | near District 5, October'}
 PREFIX={'grocery':'','mall':'mall-','restaurants':'restaurants-'}
 
@@ -44,9 +42,14 @@ def restaurant_list():
     return list(unique.values())
 
 def plan(source,full,get):
+    count,jobs,_=discover(source,full,get)
+    return count,jobs
+
+def discover(source,full,get):
+    """What to read, plus the names of current restaurants or campaigns."""
     if source=='restaurants':
         restaurants=restaurant_list()
-        return len(restaurants),[(f"restaurants/{r['id']}/catalog",{'_restaurant_id':r['id'],'_restaurant_name':r['name'],'_open':r['operatingStatus']=='OPEN'}) for r in restaurants]
+        return len(restaurants),[(f"restaurants/{r['id']}/catalog",{'_restaurant_id':r['id'],'_restaurant_name':r['name'],'_open':r['operatingStatus']=='OPEN','_delivery_fee':r.get('deliveryFee')}) for r in restaurants],{str(r['id']):r['name'] for r in restaurants}
     params={'screen':'Shops','warehouseId':MALL_WAREHOUSE} if source=='mall' else {}
     navigation=get('subcategories',**params)['data']
     categories=navigation['categories']
@@ -65,22 +68,24 @@ def plan(source,full,get):
     # The app's current campaign tabs use dynamic types (Black Friday, flash
     # sales, etc.), not just `deals`. Rediscover them on every check so a new
     # campaign is covered without changing code or waiting for a full scan.
+    campaigns={}
     for campaign in navigation.get('virtualCategories',[]):
         kind=campaign.get('type')
         if not isinstance(kind,str) or not kind:continue
+        campaigns[kind]=campaign.get('name') or kind
         for category in campaign.get('categories',[]):
             query={'type':kind}
             if source=='mall':query['warehouseId']=MALL_WAREHOUSE
             job=('categories/'+str(category['id']),query)
             if job not in jobs:jobs.append(job)
-    return len(categories),jobs
+    return len(categories),jobs,campaigns
 
 def normalize(product,source,query):
     p=dict(product)
     if source!='grocery':p['_catalogue']=source
     if source=='restaurants':
         p['original_id']=p['id'];p['id']=str(query['_restaurant_id'])+':'+str(p['id'])
-        p['merchant_name']=query['_restaurant_name']
+        p['merchant_name']=query['_restaurant_name'];p['delivery_fee']=query.get('_delivery_fee')
         if not query['_open']:p['stock']=0
         p['base_price_only']=bool(p.get('requiresCustomization')) or any(s.get('minSelection',0)>0 for s in p.get('optionSets',[]))
     if p.get('isOutOfStock') is True:p['stock']=0

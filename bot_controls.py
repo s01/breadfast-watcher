@@ -1,17 +1,21 @@
 """Private-chat buttons and commands, read at the start of every check."""
 import json, os, time
 from pathlib import Path
+import watchlist
 from telegram_client import TITLES, api, clock, edit, live_list, send
 OFFERS='🏷 Offers scan'
 FULL='🔎 Full scan'
-KEYBOARD={'keyboard':[[{'text':OFFERS},{'text':FULL}]],'resize_keyboard':True,'is_persistent':True,'input_field_placeholder':'Choose a scan'}
-COMMANDS={OFFERS:'offers',FULL:'full','/offers':'offers','/full':'full','/start':'menu','/menu':'menu','/status':'status'}
+LIST='👀 My list'
+KEYBOARD={'keyboard':[[{'text':OFFERS},{'text':FULL}],[{'text':LIST}]],'resize_keyboard':True,'is_persistent':True,'input_field_placeholder':'Product name to follow'}
+COMMANDS={OFFERS:'offers',FULL:'full',LIST:'list','/list':'list','/offers':'offers','/full':'full','/start':'menu','/menu':'menu','/status':'status'}
 
 MENU='''<b>Breadfast offers</b>
-You get a message when something new drops to 50% off or more. Nothing to do here unless you want to check now:
+You get a message when something new drops to 50% off or more.
 
-<b>Offers scan</b>: the offers pages and restaurants
-<b>Full scan</b>: every grocery shelf and restaurants
+<b>Follow a product:</b> send its name, in English or Arabic, for example <i>nescafe gold</i>. You will hear about any price drop, even a small one.
+<b>My list</b>: what you follow, and how to stop
+<b>Offers scan</b>: check the offers pages now
+<b>Full scan</b>: check every shelf now
 /status: is everything working?
 
 Taps are picked up within about five minutes.'''
@@ -20,7 +24,10 @@ def command_for(update,chat):
     message=update.get('message',{})
     if message.get('chat',{}).get('type')!='private' or str(message.get('chat',{}).get('id'))!=str(chat):return None
     text=message.get('text','').strip()
-    return COMMANDS.get(text.split('@')[0] if text.startswith('/') else text)
+    if not text.startswith('/'):return COMMANDS.get(text) or (('follow',text) if text else None)
+    command,_,argument=text.partition(' ');command=command.split('@')[0].lower()
+    if command in ('/remove','/follow'):return command[1:],argument.strip()
+    return COMMANDS.get(command)
 
 def name_of(source):
     return TITLES.get(source,source.title())
@@ -57,9 +64,11 @@ def poll(root):
     if 'next_offset' not in state:
         state['next_offset']=max((u['update_id']+1 for u in updates),default=0);save()
         return None
-    actions=set()
+    actions=set();edits=[]
     for update in updates:
-        actions.add(command_for(update,os.environ['TELEGRAM_CHAT_ID']))
+        action=command_for(update,os.environ['TELEGRAM_CHAT_ID'])
+        if isinstance(action,tuple):edits.append(action)
+        else:actions.add(action)
         state['next_offset']=max(state['next_offset'],update['update_id']+1)
     # Repeated taps become one scan, and a full scan also covers an offers request.
     scans=actions&{'full','offers'}|({state['pending_scan']} if state.get('pending_scan') else set())
@@ -67,6 +76,8 @@ def poll(root):
     if chosen:state['pending_scan']=chosen
     # Remember the taps before replying, so a failed reply is not repeated forever.
     save()
+    for kind,argument in edits:(watchlist.add if kind=='follow' else watchlist.remove)(root,argument)
+    if 'list' in actions:send(watchlist.list_text(root),html_format=True,reply_markup=KEYBOARD)
     if 'menu' in actions:send(MENU,html_format=True,reply_markup=KEYBOARD)
     if 'status' in actions:send(status_text(root),html_format=True,reply_markup=KEYBOARD)
     if actions&{'full','offers'}:

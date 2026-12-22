@@ -133,17 +133,48 @@ def price_text(p):
 def units(markup):
     return len(visible_text(markup).encode('utf-16-le'))//2
 
+def fee(p):
+    try: return Decimal(str(p.get('delivery_fee') or 0))
+    except ArithmeticError: return Decimal(0)
+
+def saving(p):
+    return Decimal(str(p['price']))-Decimal(str(p['sale_price']))
+
+def deal(p,word=''):
+    """What the offer is and what it costs, as one line."""
+    if p.get('gift'):
+        count=p.get('gift_count') or 1;what=f'{count}+{count} free'
+        # Without a single one to compare with, the pack price is all that is known.
+        cost=price_text(p) if p['gift']=='checked' else f"EGP {money(p['sale_price'])}"
+    else:what=percent(p['discount_percent'])+word;cost=price_text(p)
+    return f'{what} · {cost}'
+
+def notes(p):
+    """The few things worth an extra line."""
+    lines=[];paid=Decimal(str(p['sale_price']))
+    if p.get('gift')=='checked':lines.append(f"One alone costs EGP {money(Decimal(str(p['price']))/(2*(p.get('gift_count') or 1)))}")
+    if p.get('quiet'):lines.append('Price cut that the app does not mark as an offer')
+    if p.get('usual'):
+        usual=Decimal(str(p['usual']))
+        lines.append(f"Usual price is EGP {money(usual)}, so you really save {percent((usual-paid)/usual*100)}" if paid<usual else f'Not a real saving: the usual price is EGP {money(usual)}')
+    if p.get('reason')=='improved_discount' and p.get('previous_price'):lines.append(f"Cheaper than before (EGP {money(p['previous_price'])})")
+    elif p.get('reason')=='back_on_sale':lines.append('Back on sale')
+    saved=saving(p)
+    if fee(p)>=saved:lines.append(f"You save EGP {money(saved)}, {'less than' if fee(p)>saved else 'the same as'} the delivery")
+    return lines
+
 def offer_card(p):
     """Two lines per offer, plus one only when there is something extra to know."""
-    lines=['<b>'+html.escape(offer_name(p))+'</b>',f"{percent(p['discount_percent'])} off · {price_text(p)}"]
-    if p.get('reason')=='improved_discount' and p.get('previous_price'): lines.append(f"<i>Cheaper than before (EGP {money(p['previous_price'])})</i>")
-    elif p.get('reason')=='back_on_sale': lines.append('<i>Back on sale</i>')
-    return '\n'.join(lines)
+    left=p.get('left');stock='' if not left else ' · last one' if left==1 else f' · only {left} left'
+    return '\n'.join(['<b>'+html.escape(offer_name(p))+'</b>',deal(p,' off')+stock]+[f'<i>{line}</i>' for line in notes(p)])
 
 def offer_row(p):
     """One line per offer, for long lists."""
     shop=html.escape(clean_name(p['merchant_name'])[:40])+': ' if p.get('merchant_name') else ''
-    return f"{percent(p['discount_percent'])} · {shop}{html.escape(offer_name(p,70))} · {price_text(p)}"
+    # In a list the delivery is mentioned only where it eats the whole saving.
+    cost=f' · delivery EGP {money(fee(p))}' if fee(p)>=saving(p) else ''
+    what,price=deal(p).split(' · ',1)
+    return f"{what} · {shop}{html.escape(offer_name(p,70))} · {price}{cost}"
 
 def ranked(products):
     """Best discount first, keeping each restaurant's items together."""
@@ -157,7 +188,8 @@ def cards_text(products):
     parts=[];shop=None
     for p in products:
         if p.get('merchant_name') and p['merchant_name']!=shop:
-            shop=p['merchant_name'];parts.append('📍 <b>'+html.escape(clean_name(shop))+'</b>\n'+offer_card(p))
+            shop=p['merchant_name'];cost=f' · delivery EGP {money(fee(p))}' if fee(p) else ''
+            parts.append('📍 <b>'+html.escape(clean_name(shop))+'</b>'+cost+'\n'+offer_card(p))
         else: parts.append(offer_card(p))
     return '\n\n'.join(parts)
 

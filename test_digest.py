@@ -10,7 +10,8 @@ def at(day,hour,minute=0):return datetime.datetime(2026,12,day,hour,minute,tzinf
 OFFER={'id':1,'name':{'en':'Sun Screen 120ml'},'price':450,'sale_price':180,'discount_percent':60.0}
 OK={'catalogue':'grocery','full':True,'unique_products':1369,'matches':[OFFER],'errors':[],'warnings':[],'delivered_offers':0}
 BLOCKED={'catalogue':'grocery','fatal':True,'unique_products':0,'errors':[{'stage':'discovery','error':'Breadfast refused this check (403)'}]}
-FOOD={**OK,'catalogue':'restaurants','unique_products':8500,'matches':[]}
+FOOD={**OK,'catalogue':'restaurants','unique_products':8500,'matches':[],'sections':{'1':'Kansas'}}
+MALL={**OK,'catalogue':'mall','unique_products':3400,'matches':[]}
 
 class Chat:
     """Stands in for Telegram and for the catalogues across many checks."""
@@ -26,7 +27,7 @@ class Chat:
     def poll(self,root):
         if self.down:raise TelegramError('Telegram connection failed')
     def check(self,when,grocery=OK,food=FOOD):
-        reports={'grocery':grocery,'restaurants':food}
+        reports={'grocery':grocery,'restaurants':food,'mall':MALL}
         def scan(source,mode):
             if isinstance(reports[source],Exception):raise reports[source]
             return json.loads(json.dumps(reports[source]))
@@ -58,6 +59,16 @@ class DailyCheckIn(unittest.TestCase):
     def test_quick_checks_do_not_shrink_the_catalogue_size(self):
         c=Chat(self);c.check(at(14,1),grocery={**OK,'unique_products':7272});c.check(at(14,2),grocery={**OK,'full':False,'unique_products':1287})
         self.assertEqual(c.health['last_counts']['grocery'],7272)
+
+class News(unittest.TestCase):
+    def test_new_restaurants_are_listed_once_and_the_first_run_is_quiet(self):
+        c=Chat(self);c.check(at(14,7));self.assertNotIn('New',c.sent[0].split('live now')[0].replace('new offers',''))
+        more={**FOOD,'sections':{'1':'Kansas','2':'Mori & Co'}};c.check(at(14,12),food=more)
+        c.check(at(14,13));c.check(at(14,14),food=more)  # Leaving the list and returning is not news.
+        c.check(at(15,7),food=more,grocery={**OK,'sections':{'glade_1':'Glade'}})
+        self.assertIn('🆕 New restaurants: Mori & Co\n',c.sent[1]);self.assertNotIn('Glade',c.sent[1])
+        c.check(at(15,12),food=more,grocery={**OK,'sections':{'glade_1':'Glade','oreo_2':'Oreo'}});c.check(at(16,7),food=more)
+        self.assertIn('🆕 New in Grocery: Oreo\n',c.sent[2]);self.assertNotIn('Mori',c.sent[2])
 
 class Failures(unittest.TestCase):
     def test_single_failures_are_silent_and_green(self):

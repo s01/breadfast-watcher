@@ -3,7 +3,7 @@ import base64,json,os,re,subprocess,sys,time
 from pathlib import Path
 BRANCH='monitor-state'
 ATTEMPTS=5
-FILES=('telegram-state.json','full-scan.json','health-state.json','bot-state.json','mall-state.json','mall-full-scan.json','restaurants-state.json','restaurants-full-scan.json')
+FILES=('telegram-state.json','full-scan.json','health-state.json','bot-state.json','mall-state.json','mall-full-scan.json','restaurants-state.json','restaurants-full-scan.json','watchlist.json','sections.json','codes.json','usual-grocery.json','usual-restaurants.json','usual-mall.json')
 ROOT=Path(os.environ.get('BREADFAST_STATE_DIR','state'))
 REPO=os.environ.get('GITHUB_REPOSITORY','')
 
@@ -50,8 +50,9 @@ def save():
         raw=json.dumps(value,ensure_ascii=False,sort_keys=True,indent=2)+'\n'
         import hashlib
         digest=hashlib.sha1(b'blob '+str(len(raw.encode())).encode()+b'\0'+raw.encode()).hexdigest()
-        entries.append({'path':name,'mode':'100644','type':'blob','content':raw})
-        changed|=previous.get(name)!=digest
+        # Unchanged files are referenced, not uploaded again: the price books are large.
+        same=previous.get(name)==digest;changed|=not same
+        entries.append({'path':name,'mode':'100644','type':'blob',**({'sha':digest} if same else {'content':raw})})
     if not entries or not changed:
         print('Cloud state unchanged.');return
     newtree=api('git/trees','POST',{'tree':entries})

@@ -120,6 +120,15 @@ class Layout(unittest.TestCase):
         items=[{**o,'merchant_name':'Kansas' if i%2 else 'Pizza 88','base_price_only':True} for i,o in enumerate(offers(4))]
         [m]=prepare_batches(items,'restaurants')
         self.assertEqual(m.text.count('📍'),2);self.assertEqual(m.text.count('Extras you pick'),1)
+    def test_delivery_fee_is_shown_and_compared_with_the_saving(self):
+        base={**offers(1)[0],'merchant_name':'Kansas','price':80,'sale_price':40,'discount_percent':50}
+        self.assertIn('Kansas · delivery EGP 35',visible_text(prepare_batches([{**base,'delivery_fee':35}],'restaurants')[0].text))
+        self.assertNotIn('You save',offer_card({**base,'delivery_fee':35}))
+        self.assertIn('You save EGP 40, less than the delivery',offer_card({**base,'delivery_fee':55}))
+        self.assertIn('the same as the delivery',offer_card({**base,'delivery_fee':40}))
+        self.assertIn('EGP 40 80 · delivery EGP 55',visible_text(telegram_client.offer_row({**base,'delivery_fee':55})))
+        self.assertNotIn('delivery',telegram_client.offer_row({**base,'delivery_fee':35}))
+        for unknown in (None,0,'?'):self.assertNotIn('delivery',prepare_batches([{**base,'delivery_fee':unknown}],'restaurants')[0].text)
     def test_reason_is_explained(self):
         self.assertIn('Cheaper than before (EGP 60)',offer_card({**offers(1)[0],'reason':'improved_discount','previous_price':60}))
         self.assertIn('Back on sale',offer_card({**offers(1)[0],'reason':'back_on_sale','previous_price':10}))
