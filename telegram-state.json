@@ -127,6 +127,34 @@
     },
     "pending": false
   },
+  "22783621": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 22783621,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/Black-Seed.png",
+      "name": {
+        "ar": "بريدفاست عسل حبة البركة (400جم)",
+        "en": "Breadfast Black Seed Honey (400g)"
+      },
+      "price": 127.0,
+      "reason": "new_discount",
+      "sale_price": 63.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 22783621,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/Black-Seed.png",
+      "name": {
+        "ar": "بريدفاست عسل حبة البركة (400جم)",
+        "en": "Breadfast Black Seed Honey (400g)"
+      },
+      "price": 127.0,
+      "sale_price": 63.5,
+      "stock": 2
+    },
+    "pending": false
+  },
   "249929": {
     "notified": {
       "discount_percent": 50.0,
@@ -292,6 +320,34 @@
       "price": 33.0,
       "sale_price": 16.5,
       "stock": 0
+    },
+    "pending": false
+  },
+  "41619156": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 41619156,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d788dcb3037d9a5c90c80d6f8f99cae739181b0e67f1fd33f4ebb7b13bc1beca",
+      "name": {
+        "ar": "فشار مملح من بريدفاست (٤٥ غرامًا)",
+        "en": "Breadfast Salted Popcorn Bucket (45g)"
+      },
+      "price": 115.0,
+      "reason": "new_discount",
+      "sale_price": 57.5,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 41619156,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d788dcb3037d9a5c90c80d6f8f99cae739181b0e67f1fd33f4ebb7b13bc1beca",
+      "name": {
+        "ar": "فشار مملح من بريدفاست (٤٥ غرامًا)",
+        "en": "Breadfast Salted Popcorn Bucket (45g)"
+      },
+      "price": 115.0,
+      "sale_price": 57.5,
+      "stock": 3
     },
     "pending": false
   },
@@ -992,6 +1048,34 @@
       "price": 480.0,
       "sale_price": 240.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "7115033": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 7115033,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-Recovered-46.png",
+      "name": {
+        "ar": "ريال بروتين بطاطس مخبوزة بالجبنة (60 جم)",
+        "en": "Real Protein Baked Chips Cheese (60g)"
+      },
+      "price": 22.0,
+      "reason": "new_discount",
+      "sale_price": 11.0,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 7115033,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-Recovered-46.png",
+      "name": {
+        "ar": "ريال بروتين بطاطس مخبوزة بالجبنة (60 جم)",
+        "en": "Real Protein Baked Chips Cheese (60g)"
+      },
+      "price": 22.0,
+      "sale_price": 11.0,
+      "stock": 11
     },
     "pending": false
   },
