@@ -671,6 +671,34 @@
     },
     "pending": false
   },
+  "5945554": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 5945554,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-16-4.png",
+      "name": {
+        "ar": "بيمبو اوريجنال بسكويت بالبندق (31 جم)",
+        "en": "Bimbo Original Hazelnut Biscuits (31g)"
+      },
+      "price": 6.5,
+      "reason": "new_discount",
+      "sale_price": 3.25,
+      "stock": 8
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 5945554,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-16-4.png",
+      "name": {
+        "ar": "بيمبو اوريجنال بسكويت بالبندق (31 جم)",
+        "en": "Bimbo Original Hazelnut Biscuits (31g)"
+      },
+      "price": 6.5,
+      "sale_price": 3.25,
+      "stock": 8
+    },
+    "pending": false
+  },
   "60673187": {
     "notified": {
       "discount_percent": 50.0,
