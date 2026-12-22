@@ -104,6 +104,40 @@
     },
     "pending": false
   },
+  "22759809": {
+    "notified": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 22759809,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/Screenshot-2024-07-07-171906.png",
+      "left": 1,
+      "name": {
+        "ar": "إنفينيتي كير جل هيدرو بوست بعامل حماية من الشمس 50+ 1+1 مجانًا (60مل)",
+        "en": "Infinity Care Hydro boost Gel SPF50+ 1+1 Free (60ml)"
+      },
+      "price": 700.0,
+      "reason": "new_discount",
+      "sale_price": 350.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 22759809,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/Screenshot-2024-07-07-171906.png",
+      "left": 1,
+      "name": {
+        "ar": "إنفينيتي كير جل هيدرو بوست بعامل حماية من الشمس 50+ 1+1 مجانًا (60مل)",
+        "en": "Infinity Care Hydro boost Gel SPF50+ 1+1 Free (60ml)"
+      },
+      "price": 700.0,
+      "sale_price": 350.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "22783621": {
     "notified": {
       "discount_percent": 50.0,
@@ -524,6 +558,208 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "60756011": {
+    "notified": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756011,
+      "image": "https://i.ibb.co/qLsttfLV/6223013532229-SENSODYNE-MULTICARE-Medium-Toothbrush.jpg",
+      "left": 1,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان مالتي كير متوسطة (1+1 مجاناً)",
+        "en": "Sensodyne Multi Care Toothbrush Medium (1+1 Free)"
+      },
+      "price": 320.0,
+      "reason": "new_discount",
+      "sale_price": 160.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756011,
+      "image": "https://i.ibb.co/qLsttfLV/6223013532229-SENSODYNE-MULTICARE-Medium-Toothbrush.jpg",
+      "left": 1,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان مالتي كير متوسطة (1+1 مجاناً)",
+        "en": "Sensodyne Multi Care Toothbrush Medium (1+1 Free)"
+      },
+      "price": 320.0,
+      "sale_price": 160.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "60756012": {
+    "notified": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756012,
+      "image": "https://i.ibb.co/677fp8nV/6223013532168-SENSODYNE-MULTICARE-Soft-Toothbrush.jpg",
+      "left": 2,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان مالتي كير ناعمة (1+1 مجاناً)",
+        "en": "Sensodyne Multi Care Toothbrush Soft (1+1 Free)"
+      },
+      "price": 320.0,
+      "reason": "new_discount",
+      "sale_price": 160.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756012,
+      "image": "https://i.ibb.co/677fp8nV/6223013532168-SENSODYNE-MULTICARE-Soft-Toothbrush.jpg",
+      "left": 2,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان مالتي كير ناعمة (1+1 مجاناً)",
+        "en": "Sensodyne Multi Care Toothbrush Soft (1+1 Free)"
+      },
+      "price": 320.0,
+      "sale_price": 160.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "60756013": {
+    "notified": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756013,
+      "image": "https://i.ibb.co/rKxZCczy/6223013532175-SENSODYNE-DEEP-CLEAN-Soft-toothbrush.jpg",
+      "left": 1,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان ديب كلين ناعمة (1+1 مجاناً)",
+        "en": "Sensodyne Deep Clean Toothbrush Soft (1+1 Free)"
+      },
+      "price": 320.0,
+      "reason": "new_discount",
+      "sale_price": 160.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756013,
+      "image": "https://i.ibb.co/rKxZCczy/6223013532175-SENSODYNE-DEEP-CLEAN-Soft-toothbrush.jpg",
+      "left": 1,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان ديب كلين ناعمة (1+1 مجاناً)",
+        "en": "Sensodyne Deep Clean Toothbrush Soft (1+1 Free)"
+      },
+      "price": 320.0,
+      "sale_price": 160.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "60756014": {
+    "notified": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756014,
+      "image": "https://i.ibb.co/LXT6xxT9/6223013532243-SENSODYNE-COMPLETE-PROTECTION-Medium.jpg",
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان الحماية الكاملة متوسطة (1+1 مجاناً)",
+        "en": "Sensodyne Complete Protection Toothbrush Medium (1+1 Free)"
+      },
+      "price": 351.0,
+      "reason": "new_discount",
+      "sale_price": 175.5,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756014,
+      "image": "https://i.ibb.co/LXT6xxT9/6223013532243-SENSODYNE-COMPLETE-PROTECTION-Medium.jpg",
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان الحماية الكاملة متوسطة (1+1 مجاناً)",
+        "en": "Sensodyne Complete Protection Toothbrush Medium (1+1 Free)"
+      },
+      "price": 351.0,
+      "sale_price": 175.5,
+      "stock": 4
+    },
+    "pending": false
+  },
+  "60756015": {
+    "notified": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756015,
+      "image": "https://i.ibb.co/YBb1tBZ0/6223013532151-SENSODYNE-RAPID-RELIEF-soft-TB.jpg",
+      "left": 3,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان رابيد ريليف ناعمة (1+1 مجاناً)",
+        "en": "Sensodyne Rapid Relief Toothbrush Soft (1+1 Free)"
+      },
+      "price": 351.0,
+      "reason": "new_discount",
+      "sale_price": 175.5,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756015,
+      "image": "https://i.ibb.co/YBb1tBZ0/6223013532151-SENSODYNE-RAPID-RELIEF-soft-TB.jpg",
+      "left": 3,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان رابيد ريليف ناعمة (1+1 مجاناً)",
+        "en": "Sensodyne Rapid Relief Toothbrush Soft (1+1 Free)"
+      },
+      "price": 351.0,
+      "sale_price": 175.5,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "60756016": {
+    "notified": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756016,
+      "image": "https://i.ibb.co/ksDnxRSq/6223013532083-Sensodyne-Advanced-Repair-and-Protect-toothbrush-soft.jpg",
+      "left": 3,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان ترميم وحماية ناعمة (1+1 مجاناً)",
+        "en": "Sensodyne Repair & Protect Toothbrush Soft (1+1 Free)"
+      },
+      "price": 374.5,
+      "reason": "new_discount",
+      "sale_price": 187.25,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": 60756016,
+      "image": "https://i.ibb.co/ksDnxRSq/6223013532083-Sensodyne-Advanced-Repair-and-Protect-toothbrush-soft.jpg",
+      "left": 3,
+      "name": {
+        "ar": "سنسوداين فرشاة أسنان ترميم وحماية ناعمة (1+1 مجاناً)",
+        "en": "Sensodyne Repair & Protect Toothbrush Soft (1+1 Free)"
+      },
+      "price": 374.5,
+      "sale_price": 187.25,
+      "stock": 3
+    },
     "pending": false
   },
   "61262694": {

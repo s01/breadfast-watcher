@@ -1,0 +1,12 @@
+{
+  "live": {
+    "BQMS|1000|200": {
+      "code": "BQMS",
+      "text": "Use your Banque Misr Credit Card and Get EGP 200 OFF\nWith a Minimum Spend of EGP 1,000",
+      "until": "2026-12-31T21:59:00+00:00"
+    }
+  },
+  "sent": {
+    "BQMS|1000|200": "2026-12-22"
+  }
+}
