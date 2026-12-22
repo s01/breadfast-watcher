@@ -1,5 +1,11 @@
 {
-  "failing": {},
+  "failing": {
+    "grocery": {
+      "checks": 1,
+      "error": "Breadfast refused this check (403)",
+      "since": "2026-12-22T14:46:11.813648+00:00"
+    }
+  },
   "last_counts": {
     "grocery": 7267,
     "restaurants": 8605
@@ -7,9 +13,9 @@
   "last_digest_date": "2026-12-22",
   "last_errors": [
     {
+      "at": "2026-12-22T14:46:11.813648+00:00",
       "catalogue": "grocery",
-      "error": "Unexpected catalogue HTTP status 403",
-      "stage": "discovery"
+      "error": "Breadfast refused this check (403)"
     }
   ],
   "last_success_at": "2026-12-22T14:41:17.253280+00:00",
