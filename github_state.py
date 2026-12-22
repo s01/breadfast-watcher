@@ -1,7 +1,8 @@
 """Persist only non-personal discount state on the monitor-state branch."""
-import base64,datetime,json,os,re,subprocess,sys
+import base64,json,os,re,subprocess,sys,time
 from pathlib import Path
 BRANCH='monitor-state'
+ATTEMPTS=5
 FILES=('telegram-state.json','full-scan.json','health-state.json','bot-state.json','mall-state.json','mall-full-scan.json','restaurants-state.json','restaurants-full-scan.json')
 ROOT=Path(os.environ.get('BREADFAST_STATE_DIR','state'))
 REPO=os.environ.get('GITHUB_REPOSITORY','')
@@ -10,10 +11,13 @@ def api(path,method='GET',payload=None,missing_ok=False):
     if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',REPO): raise RuntimeError('Invalid repository configuration')
     cmd=['gh','api','repos/'+REPO+'/'+path,'--method',method]
     if payload is not None: cmd+=['--input','-']
-    r=subprocess.run(cmd,input=json.dumps(payload) if payload is not None else None,text=True,capture_output=True)
-    if r.returncode:
+    # Losing the history would resend every offer, so ride out short GitHub outages.
+    for attempt in range(ATTEMPTS):
+        r=subprocess.run(cmd,input=json.dumps(payload) if payload is not None else None,text=True,capture_output=True)
+        if not r.returncode:break
         if missing_ok and '(HTTP 404)' in r.stderr:return None
-        raise RuntimeError('GitHub state request failed: '+method+' '+path)
+        if attempt+1==ATTEMPTS:raise RuntimeError('GitHub state request failed: '+method+' '+path)
+        time.sleep(2**(attempt+1))
     return json.loads(r.stdout) if r.stdout.strip() else None
 
 def load():

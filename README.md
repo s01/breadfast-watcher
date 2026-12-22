@@ -3,7 +3,7 @@
 For the independent native Mac monitor, see [Breadfast Local](local/README.md).
 Its price checks cover all known grocery/Mall IDs, discover home collections,
 and run independently per catalogue. Its 30-second/3-minute targets are distinct
-from the cloud bot's five-minute/hourly schedule described below.
+from the cloud bot's schedule described below.
 
 Monitors three catalogues and sends **new or improved in-stock discounts of at least 50%**, highest percentage first:
 
@@ -12,32 +12,49 @@ Monitors three catalogues and sends **new or improved in-stock discounts of at l
 
 The Mall catalogue is paused. Its listing, subcategory and deals endpoints return `salePrice` 0 for every product (3,438 checked on 13 Dec 2026) and an empty deals feed for all 11 categories, so it cannot produce an offer from the data available here. `scan.py --catalogue mall` still runs if the app's real mall discounts feed is ever wired in. This is not a claim of citywide restaurant coverage or exact delivery eligibility.
 
+## What you receive
+
+| Message | When | Sound |
+| --- | --- | --- |
+| New offers | As soon as a check finds them, one message per catalogue | Yes, once |
+| Daily check-in | Once a day, after 09:00 Cairo: offers sent since the last one and everything live now | No |
+| Outage note | Once, only when a catalogue has been unreachable for 2 hours. The same message is edited when it works again | No |
+| Scan result | Only after you tap a button. The "running" message turns into the result | No |
+
+There are no messages for single failed checks or recoveries. No daily check-in by 10:00 means the watcher itself is not running.
+
+An offer is sent when it is **new**, when it becomes **cheaper** than the price already sent, or when it is **back** after being gone for at least 24 hours. Sales that blink off, stock that flickers and restaurants that close overnight are not announced again. Undelivered offers are kept and sent on the next check.
+
+Small batches show each offer on two lines. In larger ones the first six are shown and the rest fold into a tap-to-open list; nothing is left out. During very big sales extra messages arrive without sound.
+
 ## Schedule and controls
 
-A free cron-job.org job dispatches `.github/workflows/watch.yml` every five minutes. GitHub's native cron trigger was removed after it produced no automatic events during verification. The watcher does not require the Mac or Codex to stay running. External outages, network failures and runner queues can delay checks.
+A free cron-job.org job dispatches `.github/workflows/watch.yml` every five minutes. GitHub's native cron trigger was removed after it produced no automatic events during verification. The watcher does not require the Mac to stay running. External outages and runner queues can delay checks.
 
-Each regular check reads the Grocery deals feeds and all discovered nearby restaurant menus. A complete scan of the advertised Grocery subcategories is due once an hour. Grocery catalogue discovery is refreshed on each scan, and restaurant discovery follows the service's pagination on each scan.
+- **Every check:** the Grocery deals feeds, every advertised campaign tab (`virtualCategories`, so new campaigns need no code change), every remembered offer by product ID, and all nearby restaurant menus.
+- **Every 15 minutes:** also every Grocery subcategory. Many discounts never appear in a campaign tab: on 22 Dec 2026, 13 of 20 live Grocery offers were only found here.
 
-Quick and full checks also discover every advertised `virtualCategories` campaign
-and query its category/type pairs. This covers dynamically named tabs such as
-Black Friday, flash deals and new arrivals without hardcoding campaign names.
-Product counts are de-duplicated across feeds; these are scan counts, not counts
-of qualifying discounts. The app's captured EGP 1 Nescafe product confirmed that
-campaign tabs use different query types from the ordinary `deals` feed.
-Quick checks additionally refresh previously known qualifying product IDs using
-the app's observed indexed-ID batch endpoint. This checks a known offer even
-when it is not listed in a current campaign tab. Entirely new products absent
-from every advertised campaign still depend on full catalogue discovery.
+The ID lookup leaves out sold-out products, so a remembered product that is missing after a complete scan is treated as gone. A partial scan never marks anything as gone.
 
-The owner's private Telegram chat has **Offers scan** and **Full scan** buttons. `/offers`, `/full`, `/menu`, `/start` and `/status` are also supported. `/status` replies with the last check time, current state, how many offers went out today, how many products each catalogue covered, and any recorded failure. Requests are polled on the next five-minute execution, receive a start reply and completion summary, and retain discount de-duplication. A single daily check-in arrives on the first check after 09:00 Cairo with the products covered, the offers sent that day and the three best live offers, so a quiet chat means no qualifying discounts rather than a stalled watcher. Offers scan covers both deals feeds plus restaurant menus; Full scan covers all three catalogues. Repeated pending taps are combined, prioritizing a full scan. Unchanged offers are not resent.
+The private chat has **Offers scan** and **Full scan** buttons, plus `/offers`, `/full`, `/menu`, `/start` and `/status`. Taps are read at the start of the next check. Repeated taps become one scan.
 
 ## Failures
 
-Transient request failures are retried rather than failing the check. A check that still cannot read a catalogue reports it and the next check retries; only a check that read no data at all is fatal. The first failure is announced in the private chat, and the workflow only turns red, and emails, from the third consecutive failed check. The last error and the current failure count are kept in `health-state.json` on the `monitor-state` branch.
+Breadfast refuses requests from some GitHub runners with HTTP 403. In 119 checks on 22 Dec 2026 it refused all 15 that ran on Amazon-hosted runners (`us-west-2`, `us-east-1`) and none of the 104 on Azure. The watcher does not try to get around this: it skips that catalogue and the next check, usually on another machine, picks it up.
+
+| Problem | What happens |
+| --- | --- |
+| One request fails | Retried within the check |
+| A catalogue cannot be read | Recorded for `/status`; the next check retries |
+| Unreachable for 2 hours | One Telegram note, edited when it ends |
+| Alert history cannot be loaded from GitHub | The check is skipped, because without history every offer would be sent again |
+| Telegram unreachable for 2 hours | The workflow turns red, so GitHub emails you, at most once a day |
+
+Errors in GitHub's own steps, such as checking out the code or saving the history after five attempts, still turn the run red.
 
 ## Prices and availability
 
-Each alert identifies the catalogue and, for restaurant items, the restaurant. English/Arabic names come from the catalogue. Prices, savings and percentages are calculated from the observed original and sale price fields. Product-photo links use observed image hosts. Open Breadfast links open the app landing page; product-specific deep links remain unverified.
+Each alert identifies the catalogue and, for restaurant items, the restaurant. Names are English, or Arabic when there is no English one. Percentages come from the observed original and sale prices and are rounded down. A single offer shows its product photo. The Open Breadfast button opens the app landing page; product-specific deep links remain unverified.
 
 A qualifying offer has positive stock, a positive sale price lower than the original price, and a discount of 50% or more. Items from restaurants not currently marked OPEN do not alert. Restaurant item IDs include the restaurant ID to avoid cross-restaurant collisions. Mandatory customization is flagged as a base item price whose checkout total can change.
 
@@ -65,11 +82,11 @@ Separate histories are persisted on the [`monitor-state`](https://github.com/s01
 - `restaurants-state.json`: restaurant menu offers.
 - `full-scan.json`, `mall-full-scan.json`, `restaurants-full-scan.json`: successful full-scan timestamps.
 - `bot-state.json`: command cursor and pending scan mode, without chat IDs or message text.
-- `health-state.json`: failure/recovery notice state.
+- `health-state.json`: current problems, daily counters and the last check-in date. A failed check never resets the counters.
 
-Git commits preserve revisions of qualifying-offer state, not the complete price history of all products. Each Telegram batch is compared with Telegram's returned text before its offers are acknowledged. A delivery timeout after acceptance can still cause a duplicate retry. A partial catalogue failure is reported explicitly; successfully checked catalogues may still send their offers. Requested scan completion is confirmed only after all catalogues succeed.
+Git commits preserve revisions of qualifying-offer state, not the complete price history of all products. Ended offers are remembered for 30 days. History is saved after every delivered message. A message Telegram accepts counts as delivered; a timeout after acceptance can still cause one duplicate.
 
-Workflow summaries include per-catalogue product counts, endpoint counts, delivery batch IDs, verified offer counts and errors. No new Telegram offer message is expected when there are no new qualifying offers. Inspect cron-job.org execution history and GitHub run logs to verify operation without routine Telegram spam.
+Workflow summaries include per-catalogue product counts, endpoint counts, delivered offer IDs and errors.
 
 ## Commands
 

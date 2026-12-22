@@ -2,7 +2,7 @@ import gzip, http.server, io, json, os, sys, tempfile, threading, types, unittes
 from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
-import catalogue_http, scan, run_once, bot_controls
+import catalogue_http, scan
 
 def serve(handler_cls):
     server=http.server.ThreadingHTTPServer(('127.0.0.1',0),handler_cls)
@@ -100,50 +100,36 @@ class ScanToleranceTests(unittest.TestCase):
         self.assertEqual(report['successful_endpoints'],2)
         self.assertEqual(report['warnings'],[])
 
-class FailurePolicyTests(unittest.TestCase):
-    def run_once(self,fatal,previous):
-        tmp=tempfile.TemporaryDirectory();self.addCleanup(tmp.cleanup)
-        Path(tmp.name,'health-state.json').write_text(json.dumps(previous))
-        report={'catalogue':'grocery','fatal':bool(fatal),'errors':[{'stage':'scan','error':'no data'}] if fatal else [],'warnings':[],'unique_products':0}
-        result=types.SimpleNamespace(returncode=2 if fatal else 0,stdout=json.dumps(report),stderr='')
-        sent=[]
-        with patch.dict(os.environ,{'BREADFAST_STATE_DIR':tmp.name}),\
-             patch.object(run_once,'send',lambda *a,**k:sent.append(a[0]) if a else None),\
-             patch.object(run_once.subprocess,'run',lambda *a,**k:result),\
-             patch.object(bot_controls,'poll',lambda root:None),\
-             patch.object(bot_controls,'complete',lambda root,report:None),redirect_stdout(io.StringIO()):
-            code=run_once.main()
-        return code,sent,json.loads(Path(tmp.name,'health-state.json').read_text())
+    def test_refused_check_is_not_hammered(self):
+        calls=[]
+        def refused(path,**params):calls.append(path);raise catalogue_http.CatalogueBlocked(403)
+        code,report=self.run_scan(refused)
+        self.assertEqual((code,len(calls)),(2,1))
+        self.assertIn('403',report['errors'][0]['error'])
 
-    def test_single_failure_stays_quiet(self):
-        code,sent,state=self.run_once(True,{'failed':False})
-        self.assertEqual(code,0)
-        self.assertEqual(len(sent),1)
-        self.assertEqual(state['consecutive_failures'],1)
-        self.assertEqual(state['last_errors'][0]['error'],'no data')
+    def test_known_products_are_looked_up_and_missing_ones_marked_gone(self):
+        offer={'id':7,'name':{'en':'Known'},'price':100,'sale_price':40,'discount_percent':60.0,'stock':1}
+        asked=[];good=fake_get()
+        def get(path,**params):
+            if path=='products':asked.append(params);return []
+            return good(path,**params)
+        tmp=tempfile.TemporaryDirectory();self.addCleanup(tmp.cleanup);root=Path(tmp.name)
+        (root/'telegram-state.json').write_text(json.dumps({'7':{'observed':offer,'notified':offer,'pending':False}}))
+        messages=[]
+        def send(text,**k):messages.append(text);return {'text_as_sent':True}
+        for argv in ([],['--full']):
+            with patch.object(scan,'ROOT',root),patch.object(scan,'STATE',root),patch.object(scan,'get',get),patch.object(scan.time,'sleep'),\
+                 patch('telegram_client.send',send),patch.object(sys,'argv',['scan.py','--telegram',*argv]),redirect_stdout(io.StringIO()):scan.main()
+        self.assertEqual(asked,[{'ids[0]':'7'},{'ids[0]':'1','ids[1]':'2','ids[2]':'7'}])
+        self.assertEqual(len(messages),1)
+        saved=json.loads((root/'telegram-state.json').read_text())
+        self.assertIn('gone_since',saved['7']);self.assertEqual(saved['1']['notified']['sale_price'],40)
 
-    def test_persistent_failure_escalates_once(self):
-        code,_,state=self.run_once(True,{'failed':True,'consecutive_failures':2})
-        self.assertEqual(code,2)
-        self.assertEqual(state['consecutive_failures'],3)
-
-    def test_undeliverable_notice_escalates(self):
-        tmp=tempfile.TemporaryDirectory();self.addCleanup(tmp.cleanup)
-        Path(tmp.name,'health-state.json').write_text(json.dumps({'failed':False}))
-        report={'catalogue':'grocery','fatal':True,'errors':[{'stage':'scan','error':'no data'}],'warnings':[]}
-        result=types.SimpleNamespace(returncode=2,stdout=json.dumps(report),stderr='')
-        def boom(*a,**k):raise RuntimeError('telegram down')
-        with patch.dict(os.environ,{'BREADFAST_STATE_DIR':tmp.name}),patch.object(run_once,'send',boom),\
-             patch.object(run_once.subprocess,'run',lambda *a,**k:result),\
-             patch.object(bot_controls,'poll',lambda root:None),redirect_stdout(io.StringIO()):
-            self.assertEqual(run_once.main(),2)
-
-    def test_recovery_clears_the_streak(self):
-        code,sent,state=self.run_once(False,{'failed':True,'consecutive_failures':3,'last_errors':[{'error':'old'}]})
-        self.assertEqual(code,0)
-        self.assertTrue(any('recovered' in s for s in sent))
-        self.assertEqual(state['failed'],False)
-        self.assertEqual(state['consecutive_failures'],0)
-        self.assertEqual(state['last_errors'],[{'error':'old'}])
+class StateRetryTests(unittest.TestCase):
+    def test_github_blip_is_retried(self):
+        import github_state
+        replies=[types.SimpleNamespace(returncode=1,stdout='',stderr='HTTP 502')]*2+[types.SimpleNamespace(returncode=0,stdout='{"ok":1}',stderr='')]
+        with patch.object(github_state,'REPO','a/b'),patch.object(github_state.time,'sleep'),patch.object(github_state.subprocess,'run',lambda *a,**k:replies.pop(0)):
+            self.assertEqual(github_state.api('x'),{'ok':1})
 
 if __name__=='__main__':unittest.main()

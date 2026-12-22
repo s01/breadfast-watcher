@@ -14,6 +14,12 @@ class HTTPFailure(RuntimeError):
         self.status=status;self.retry_after=retry_after
         super().__init__('Catalogue HTTP request failed ('+str(status)+')')
 
+class CatalogueBlocked(RuntimeError):
+    """Breadfast refuses this machine outright; it does so for some GitHub runners."""
+    def __init__(self,status):
+        self.status=status
+        super().__init__('Breadfast refused this check ('+str(status)+')')
+
 def statistics():
     with _lock:return dict(_stats)
 
@@ -80,6 +86,7 @@ def read_json(url):
                 stage=cache.with_suffix('.tmp');stage.write_text(raw);stage.replace(cache)
             return data
         last_status=status
+        if status in (401,403):raise CatalogueBlocked(status)
         if status not in RETRYABLE_STATUS:
             raise RuntimeError('Unexpected catalogue HTTP status '+str(status))
     raise HTTPFailure(last_status,retry_hint or 60)

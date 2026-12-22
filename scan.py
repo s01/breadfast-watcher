@@ -37,25 +37,57 @@ def match(product, threshold=50, require_stock=True):
         return offer
     except (KeyError,TypeError,ValueError,decimal.InvalidOperation): return None
 
-def new_offers(products, old, threshold=50):
-    """A new sale episode or a better discount qualifies; price rises do not."""
+# An offer that disappears and returns within this window is the same offer: stock
+# flickers, restaurants close overnight and sales blink off between checks.
+REPEAT_AFTER=datetime.timedelta(hours=24)
+# How long an ended offer is remembered (and still looked up by ID on every check).
+FORGET_AFTER=datetime.timedelta(days=30)
+# Many discounts appear only in the full catalogue, never in a campaign feed.
+FULL_SCAN_EVERY=datetime.timedelta(minutes=15)
+
+def new_offers(products, old, threshold=50, now=None, covered=()):
+    """Decide what is worth a message. Returns (offers, updated memory).
+
+    An offer is sent when it is new, when it gets cheaper than the price already
+    sent, or when it returns after being gone for REPEAT_AFTER. `covered` lists IDs
+    this check definitely looked for, so their absence means they are unavailable.
+    """
+    now=now or datetime.datetime.now(datetime.timezone.utc)
+    stamp=now.isoformat()
+    def age(value):return now-datetime.datetime.fromisoformat(value) if value else datetime.timedelta(0)
     offers=[]; current=dict(old)
-    for p in products.values():
-        key=str(p['id']); qualifying=match(p,threshold,require_stock=False)
-        if not qualifying:
-            current.pop(key,None)
+    unavailable={str(i):None for i in covered if str(i) in old and str(i) not in products}
+    for key,p in {**unavailable,**{str(p['id']):p for p in products.values()}}.items():
+        prior=old.get(key); prior=prior if isinstance(prior,dict) else {}
+        notified=prior.get('notified')
+        qualifying=match(p,threshold,require_stock=False) if p else None
+        if not (p and match(p,threshold)):
+            # Not buyable at this discount right now.
+            gone=prior.get('gone_since') or stamp
+            if notified and age(gone)<FORGET_AFTER:
+                current[key]={'observed':qualifying,'notified':notified,'pending':False,'gone_since':gone}
+            elif qualifying:current[key]={'observed':qualifying,'notified':None,'pending':False}
+            else:current.pop(key,None)
             continue
-        prior=old.get(key,{})
-        notified=prior.get('notified') if isinstance(prior,dict) else None
-        observed=prior.get('observed',notified) if isinstance(prior,dict) else None
-        pending=bool(prior.get('pending')) if isinstance(prior,dict) else False
-        current[key]={'observed':qualifying,'notified':notified,'pending':pending}
-        if not match(p,threshold): continue
-        if notified is None:
-            offers.append({**qualifying,'reason':'new_discount'})
-        elif pending or any(qualifying['discount_percent']>baseline['discount_percent'] and qualifying['sale_price']<=baseline['sale_price'] for baseline in (observed,notified) if baseline):
-            offers.append({**qualifying,'reason':'improved_discount'})
-        if offers and offers[-1]['id']==qualifying['id']: current[key]['pending']=True
+        row={'observed':qualifying,'notified':notified,'pending':False}
+        reason=None
+        if notified is None:reason='new_discount'
+        elif qualifying['discount_percent']>notified['discount_percent'] and qualifying['sale_price']<notified['sale_price']:reason='improved_discount'
+        elif age(prior.get('gone_since'))>=REPEAT_AFTER:reason='back_on_sale'
+        elif qualifying['sale_price']>notified['sale_price']:
+            # A price rise is never news, but once it has settled it becomes the
+            # price that the next drop is measured against.
+            row['raised_since']=prior.get('raised_since') or stamp
+            if age(row['raised_since'])>=REPEAT_AFTER:
+                row['notified']=qualifying;row.pop('raised_since')
+        if reason:
+            offer={**qualifying,'reason':reason}
+            if notified:offer['previous_price']=notified['sale_price']
+            offers.append(offer)
+            row['pending']=True
+            # Kept until delivery, so an undelivered return is announced next time.
+            if prior.get('gone_since'):row['gone_since']=prior['gone_since']
+        current[key]=row
     return sorted(offers,key=lambda x:x['discount_percent'],reverse=True),current
 
 def save_json(path, data):
@@ -67,9 +99,11 @@ def save_json(path, data):
 def plan_with_retry(source,full,get,attempts=3):
     """Catalogue discovery is one request; retry it instead of losing the whole check."""
     from catalogue_sources import plan
+    from catalogue_http import CatalogueBlocked
     last=None
     for attempt in range(attempts):
         try:return plan(source,full,get)
+        except CatalogueBlocked:raise  # Asking again from the same machine will not help.
         except Exception as exc:
             last=exc
             if attempt+1<attempts: time.sleep(1.5*(attempt+1))
@@ -92,13 +126,13 @@ def main():
         previous=STATE/(prefix+'full-scan.json')
         try:
             last=datetime.datetime.fromisoformat(json.loads(previous.read_text())['checked_at'])
-            args.full=(datetime.datetime.now(datetime.timezone.utc)-last).total_seconds()>=3600
+            args.full=(datetime.datetime.now(datetime.timezone.utc)-last)>=FULL_SCAN_EVERY
         except (OSError,KeyError,ValueError): args.full=True
     try:
         category_count,planned=plan_with_retry(source,args.full,get)
     except Exception as exc:
         return fatal_report(source,prefix,'discovery',exc)
-    if not args.full:planned.extend(product_batches(source,old.keys()))
+    planned.extend(product_batches(source,old.keys()))
     jobs=list({(p,json.dumps(q,sort_keys=True)) for p,q in planned})
     products={}; errors=[]; warnings=[]; completed=0
     def fetch(job):
@@ -140,36 +174,37 @@ def main():
     if fatal: errors.append({'stage':'scan','error':'No catalogue data could be read'})
     report={'checked_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'warehouse':{'id':WAREHOUSE,'name':'6th of October FP #6','area':'6th of October City'},'scope':'all advertised subcategories' if args.full else 'deals in all advertised categories','category_count':category_count,'requested_endpoints':len(jobs),'successful_endpoints':completed,'unique_products':len(products),'fatal':fatal,'errors':errors,'warnings':warnings,'matches':hits}
     report['catalogue']=source
+    report['full']=args.full
     report['coverage']=LABELS[source]
     if source=='mall':report['warehouse']={'id':MALL_WAREHOUSE,'name':'October Mall catalogue'}
     if source=='restaurants':
         report.pop('warehouse',None);report['scope']='all discovered nearby restaurant menus'
     report['minimum_discount_percent']=args.threshold
-    report['new_matches'],current=new_offers(products,old,args.threshold)
+    # Every remembered ID is looked up on every check, so after a complete scan a
+    # missing one is sold out or withdrawn. A partial scan proves nothing.
+    covered=old.keys() if not warnings and not fatal else ()
+    report['new_matches'],current=new_offers(products,old,args.threshold,covered=covered)
     # Never acknowledge offers before delivery or after a partial scan.
     if args.telegram and not fatal:
         from telegram_client import send,prepare_batches,TelegramError
-        from zoneinfo import ZoneInfo
-        checked=datetime.datetime.fromisoformat(report['checked_at']).astimezone(ZoneInfo('Africa/Cairo')).strftime('%d %b %Y %H:%M Cairo')
-        batches=prepare_batches(report['new_matches'],checked,coverage=LABELS[source])
-        report['delivery_batches']=[]
+        batches=prepare_batches(report['new_matches'],source)
+        report['delivery_batches']=[];report['delivered_messages']=0;report['delivered_offers']=0
+        by_id={str(p['id']):p for p in report['new_matches']}
         try:
             for batch in batches:
-                receipt=send(batch.text,html_format=True)
-                report['delivery_batches'].append({'product_ids':batch.product_ids,'offer_count':len(batch.product_ids),'returned_text_characters':len(receipt['text']),'content_verified':True})
-                # Acknowledge explicit IDs; formatting no longer determines delivery state.
-                for product_id in batch.product_ids:
-                    offer=next(p for p in report['new_matches'] if p['id']==product_id)
-                    current[str(product_id)]['notified']=offer
-                    current[str(product_id)]['pending']=False
+                receipt=send(batch.text,html_format=True,silent=batch.silent,photo=batch.photo,reply_markup=batch.reply_markup)
+                report['delivery_batches'].append({'product_ids':batch.product_ids,'offer_count':len(batch.product_ids),'text_as_sent':receipt.get('text_as_sent',True)})
+                # Saved after every message so a later failure cannot resend this one.
+                for product_id in map(str,batch.product_ids):
+                    current[product_id]={'observed':current[product_id]['observed'],'notified':by_id[product_id],'pending':False}
                 save_json(state_path,current)
+                report['delivered_messages']+=1
+                report['delivered_offers']+=len(batch.product_ids)
                 time.sleep(1)
-            save_json(state_path,current)
-            report['delivered_messages']=len(batches)
-            report['delivered_offers']=sum(len(batch.product_ids) for batch in batches)
         except Exception as exc:
-            detail=str(exc) if isinstance(exc,TelegramError) else 'Unexpected notification error'
-            report['errors'].append({'stage':'telegram','error':detail+'; unconfirmed offers remain pending'})
+            detail=str(exc) if isinstance(exc,TelegramError) else 'Unexpected notification error: '+type(exc).__name__
+            report['errors'].append({'stage':'telegram','error':detail+'; unsent offers are kept for the next check'})
+        save_json(state_path,current)
     save_json(ROOT/(prefix+'latest-scan.json'),report)
     if not fatal:
         save_json(STATE/(prefix+('full-scan.json' if args.full else 'deals-scan.json')),{k:v for k,v in report.items() if k not in ('matches','new_matches')})

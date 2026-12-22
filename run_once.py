@@ -1,130 +1,163 @@
-"""One scheduled multi-catalogue check with durable private-chat controls."""
-import datetime,html,json,os,subprocess,sys
+"""One scheduled check of every catalogue: prices, private-chat controls, health.
+
+What reaches the owner, and when:
+  offers          as soon as they are found (sent by scan.py)
+  daily check-in  once a day after 09:00 Cairo, without sound
+  outage note     once, only after a catalogue has been unreachable for OUTAGE_AFTER;
+                  the same message is edited when it is back
+  failed workflow (GitHub email) only when Telegram itself is unreachable, at most daily
+Single failed checks are recorded for /status and otherwise stay silent.
+"""
+import datetime, json, os, subprocess, sys
 from pathlib import Path
-from telegram_client import send,clean_name,money
+from telegram_client import cairo, clock, edit, live_list, send, TITLES
 from catalogue_sources import SOURCES
 
-# A single failed request is retried and reported, not escalated. A check only
-# turns the workflow red (and emails) when the watcher stays broken, or when the
-# private-chat notice could not be delivered at all.
-EMAIL_AT_STREAK=(3,)
-EMAIL_EVERY=12
+OUTAGE_AFTER=datetime.timedelta(hours=2)
+EMAIL_EVERY=datetime.timedelta(hours=24)
+DIGEST_HOUR=9
+
+def utc_now():
+    return datetime.datetime.now(datetime.timezone.utc)
+
+def read_state(path):
+    try:value=json.loads(path.read_text())
+    except (OSError,ValueError):return {}
+    return value if isinstance(value,dict) else {}
+
+def label(name):
+    return TITLES.get(name,name.title()).split(' ',1)[-1]
+
+# --- Running the catalogues -------------------------------------------------------
+
+def scan_catalogue(source,mode):
+    command=[sys.executable,str(Path(__file__).with_name('scan.py')),'--telegram','--catalogue',source]
+    if mode:command.append(mode)
+    result=subprocess.run(command,capture_output=True,text=True)
+    try:report=json.loads(result.stdout)
+    except ValueError:
+        # Keep the real exception line so a crash can be diagnosed from the state file.
+        tail=(result.stderr or '').strip().splitlines()
+        report={'catalogue':source,'fatal':True,'errors':[{'stage':'discovery','error':(tail[-1] if tail else 'Catalogue scan failed before producing a report')[:200]}]}
+    if result.returncode and not report.get('errors'):report['errors']=[{'stage':'scan','error':'Catalogue scan did not complete'}]
+    return report
 
 def summarize(reports,requested):
     result={'catalogues':reports,'requested_scan':requested,'errors':[],'warnings':[]}
     for key in ('unique_products','successful_endpoints','requested_endpoints','delivered_messages','delivered_offers'):
-        result[key]=sum(r.get(key,0) for r in reports)
+        result[key]=sum(r.get(key) or 0 for r in reports)
     for r in reports:
-        result['errors'].extend({'catalogue':r['catalogue'],**e} for e in r.get('errors',[]))
-        result['warnings'].extend({'catalogue':r['catalogue'],**w} for w in r.get('warnings',[]))
+        result['errors'].extend({'catalogue':r['catalogue'],**e} for e in r.get('errors') or [])
+        result['warnings'].extend({'catalogue':r['catalogue'],**w} for w in r.get('warnings') or [])
     result['checked_at']=max((r.get('checked_at','') for r in reports),default='')
-    result['scope']='combined Grocery, Mall and restaurant checks'
     return result
 
-def cairo_now():
-    from zoneinfo import ZoneInfo
-    return datetime.datetime.now(ZoneInfo('Africa/Cairo'))
-
-def best_offers(reports,limit=3):
-    """Highest discounts seen in this check, for the daily check-in."""
+def live_offers(reports):
+    """Every offer seen in this check, once."""
     seen={}
     for r in reports:
-        for offer in r.get('matches') or []:
-            key=str(offer.get('id'))
-            if key not in seen or offer['discount_percent']>seen[key][0]['discount_percent']:
-                seen[key]=(offer,r.get('catalogue',''))
-    ranked=sorted(seen.values(),key=lambda item:-item[0]['discount_percent'])[:limit]
-    return [(offer,catalogue) for offer,catalogue in ranked]
+        for offer in r.get('matches') or []:seen.setdefault(str(offer.get('id')),offer)
+    return list(seen.values())
 
-def offer_name(offer):
-    name=offer.get('name')
-    if isinstance(name,dict):return clean_name(name.get('en')) or clean_name(name.get('ar'))
-    return clean_name(name)
+# --- Health -----------------------------------------------------------------------
 
-def digest_text(reports,counts,offers_today):
-    lines=['<b>Breadfast daily check-in</b>','Watching: '+', '.join(f'{name} {value:,}' for name,value in counts.items())+' products','Offers sent today: '+str(offers_today)]
-    top=best_offers(reports)
-    if top:
-        lines.append('')
-        lines.append('<b>Best offers right now</b>')
-        for offer,catalogue in top:
-            discount=f"{offer['discount_percent']:.1f}".rstrip('0').rstrip('.')
-            name=offer_name(offer)[:80] or 'Product '+str(offer.get('id'))
-            lines.append(discount+'% off '+html.escape(name)+' - EGP '+money(offer['sale_price'])+' (was '+money(offer['price'])+') ['+html.escape(str(catalogue).title())+']')
-    else:
-        lines.append('No discounts at 50% or more are live right now.')
-    lines.append('')
-    lines.append('Checks run every five minutes; send /status any time.')
-    return chr(10).join(lines)
+def update_health(previous,reports,control_error,now):
+    """Carry everything forward; a failed check must never erase the daily records."""
+    health={k:previous[k] for k in ('last_success_at','last_counts','offers_date','offers_count','offers_since_digest','last_digest_date','last_email_at','outage','last_errors') if k in previous}
+    problems={}
+    for r in reports:
+        for e in r.get('errors') or []:
+            name='telegram' if e.get('stage')=='telegram' else r['catalogue']
+            problems.setdefault(name,str(e.get('error','unknown'))[:200])
+    if control_error:problems.setdefault('telegram',control_error)
+    before=previous.get('failing') or {}
+    health['failing']={name:{'since':before.get(name,{}).get('since') or now.isoformat(),'checks':before.get(name,{}).get('checks',0)+1,'error':error} for name,error in problems.items()}
+    if problems:health['last_errors']=[{'catalogue':n,'error':e,'at':now.isoformat()} for n,e in problems.items()]
+    else:health['last_success_at']=now.isoformat()
+    counts=dict(health.get('last_counts') or {})
+    # Quick checks see a fraction of the shelves; report the size of the last full one.
+    counts.update({r['catalogue']:r['unique_products'] for r in reports if r.get('unique_products') and (r.get('full') or r['catalogue'] not in counts)})
+    health['last_counts']=counts
+    sent=sum(r.get('delivered_offers') or 0 for r in reports);today=cairo(now).date().isoformat()
+    health['offers_count']=(health.get('offers_count') or 0)*(health.get('offers_date')==today)+sent
+    health['offers_date']=today
+    health['offers_since_digest']=(health.get('offers_since_digest') or 0)+sent
+    return health
+
+def failing_for(entry,now):
+    return now-datetime.datetime.fromisoformat(entry['since'])
+
+def report_outage(health,now):
+    """At most one message per outage, edited in place when it ends."""
+    failing=health['failing'];outage=health.get('outage')
+    if outage and not any(name in failing for name in outage['names']):
+        names=' and '.join(map(label,outage['names']))
+        del health['outage']
+        edit(outage['message_id'],f"✅ <b>{names} back to normal</b>\nCould not be checked from {clock(outage['since'])} to {clock(now)}.")
+    elif not outage:
+        names=[n for n,entry in failing.items() if n!='telegram' and failing_for(entry,now)>=OUTAGE_AFTER]
+        if not names:return
+        since=min(failing[n]['since'] for n in names)
+        result=send(f"⚠️ <b>{' and '.join(map(label,names))} can't be checked right now</b>\nNo answer since {clock(since)}. Still trying every few minutes, and this message will update when it works again.",html_format=True,silent=True)
+        health['outage']={'names':names,'since':since,'message_id':result['message_id']}
+
+def digest_text(offers,health):
+    sent=health.get('offers_since_digest') or 0
+    counts=health.get('last_counts') or {}
+    lines=['☀️ <b>Daily check-in</b>',f"{sent} new offer{'' if sent==1 else 's'} sent since the last one."]
+    failing=[n for n in health.get('failing') or {} if n!='telegram']
+    if failing:lines.append('⚠️ Not reachable right now: '+', '.join(map(label,failing))+'.')
+    elif counts:lines.append('Everything is working.')
+    return '\n'.join(lines)+'\n\n'+live_list(offers)
+
+def daily_digest(health,offers,now):
+    local=cairo(now);today=local.date().isoformat()
+    if local.hour<DIGEST_HOUR or health.get('last_digest_date')==today:return
+    # Prefer a clean check for the summary, but do not wait all day for one.
+    if health['failing'] and local.hour==DIGEST_HOUR:return
+    send(digest_text(offers,health),html_format=True,silent=True)
+    health['last_digest_date']=today;health['offers_since_digest']=0
+
+def needs_email(health,now):
+    """A red workflow is the only channel left when Telegram is down for good."""
+    entry=health['failing'].get('telegram')
+    if not entry or failing_for(entry,now)<OUTAGE_AFTER:return False
+    last=health.get('last_email_at')
+    if last and now-datetime.datetime.fromisoformat(last)<EMAIL_EVERY:return False
+    health['last_email_at']=now.isoformat()
+    return True
+
+# --- Main -------------------------------------------------------------------------
 
 def main():
+    from bot_controls import poll,complete
     root=Path(os.environ.get('BREADFAST_STATE_DIR',str(Path(__file__).resolve().parent)))
     root.mkdir(parents=True,exist_ok=True)
-    health=root/'health-state.json'
-    previous=json.loads(health.read_text()) if health.exists() else {}
-    from bot_controls import poll,complete
-    control_error=None
-    try: requested=poll(root)
-    except Exception as exc:
-        # The scan still runs when the private-chat controls are unreachable.
-        requested=None;control_error=str(exc)[:200]
-    mode='--full' if os.environ.get('BREADFAST_FORCE_FULL','').lower()=='true' or requested=='full' else None if requested=='offers' else '--auto'
+    path=root/'health-state.json';previous=read_state(path)
+    requested=control_error=None
+    try:requested=poll(root)
+    except Exception as exc:control_error=str(exc)[:200]  # Prices are still checked.
+    forced=os.environ.get('BREADFAST_FORCE_FULL','').lower()=='true'
+    mode='--full' if forced or requested=='full' else '--auto'
     reports=[]
     for source in SOURCES:
-        command=[sys.executable,str(Path(__file__).with_name('scan.py')),'--telegram','--catalogue',source]
-        if mode:command.append(mode)
-        r=subprocess.run(command,capture_output=True,text=True)
-        try:report=json.loads(r.stdout)
-        except ValueError:
-            # Keep the real exception line: a silent crash here is what made past
-            # failures unreadable without opening the raw job log.
-            tail=(r.stderr or '').strip().splitlines()
-            report={'catalogue':source,'fatal':True,'errors':[{'stage':'discovery','error':(tail[-1] if tail else 'Catalogue scan failed before producing a report')[:200]}]}
-        if r.returncode and not report.get('errors'):report['errors']=[{'stage':'scan','error':'Catalogue scan did not complete'}]
-        reports.append(report)
-    report=summarize(reports,requested)
-    if control_error:report['warnings'].append({'catalogue':'controls','error':control_error})
-    # Keep the summary free of product bodies, credentials, and private coordinates.
-    slim=[]
-    for r in reports:
-        slim.append({k:r.get(k) for k in ('catalogue','coverage','scope','category_count','requested_endpoints','successful_endpoints','unique_products','delivered_messages','delivered_offers','delivery_batches','errors','warnings')})
-    report['catalogues']=slim
+        try:reports.append(scan_catalogue(source,mode))
+        except Exception as exc:reports.append({'catalogue':source,'errors':[{'stage':'internal','error':(type(exc).__name__+': '+str(exc))[:200]}]})
+    now=utc_now();report=summarize(reports,requested);offers=live_offers(reports)
+    health=update_health(previous,reports,control_error,now)
+    steps=[lambda:report_outage(health,now),lambda:daily_digest(health,offers,now)]
+    if requested and not report['errors']:steps.insert(0,lambda:complete(root,report,offers))
+    for step in steps:
+        # These are extras: a failure here is noted and must not disturb the offers.
+        try:step()
+        except Exception as exc:report['warnings'].append({'catalogue':'messages','error':(type(exc).__name__+': '+str(exc))[:200]})
+    email=needs_email(health,now)
+    path.write_text(json.dumps(health,ensure_ascii=False))
+    # The workflow log is public: keep product bodies and private coordinates out of it.
+    keep=('catalogue','coverage','scope','category_count','requested_endpoints','successful_endpoints','unique_products','delivered_messages','delivered_offers','delivery_batches','errors','warnings')
+    report['catalogues']=[{k:r.get(k) for k in keep} for r in reports]
     Path(__file__).with_name('combined-scan.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
-    streak=int(previous.get('consecutive_failures',0) or 0)
-    if report['errors']:
-        streak+=1
-        first=report['errors'][0]
-        notified=True
-        if streak==1:
-            try:send('Breadfast watcher: a check failed ('+str(first.get('catalogue','scan'))+': '+str(first.get('error','unknown'))+'). The next check retries; a complete scan is not confirmed.')
-            except Exception:notified=False
-        elif streak%EMAIL_EVERY==0:
-            try:send('Breadfast watcher: checks are still failing ('+str(streak)+' in a row). The last error was '+str(first.get('error','unknown'))+'.')
-            except Exception:notified=False
-        health.write_text(json.dumps({'failed':True,'consecutive_failures':streak,'last_errors':report['errors'][:5],'last_failure_at':report['checked_at'],'notice_delivered':notified}))
-        print(json.dumps(report,ensure_ascii=False))
-        # Quiet for a blip; red only when it persists or the notice never arrived.
-        if not notified or streak in EMAIL_AT_STREAK or streak%EMAIL_EVERY==0:return 2
-        return 0
-    if previous.get('failed'):
-        try:send('Breadfast watcher recovered. All catalogue checks and Telegram delivery are working again.')
-        except Exception:return 2
-    now=cairo_now();today=now.date().isoformat()
-    counts={str(r.get('catalogue')):int(r.get('unique_products') or 0) for r in reports}
-    offers_today=int(previous.get('offers_count',0) or 0) if previous.get('offers_date')==today else 0
-    offers_today+=int(report.get('delivered_offers') or 0)
-    state={'failed':False,'consecutive_failures':0,'last_success_at':report['checked_at'],'last_errors':previous.get('last_errors',[]),'warnings':report['warnings'][:5],'last_counts':counts,'offers_date':today,'offers_count':offers_today,'last_digest_date':previous.get('last_digest_date')}
-    # One morning message so silence means "no offers", not "watcher died".
-    if now.hour>=9 and state['last_digest_date']!=today:
-        try:
-            send(digest_text(reports,counts,offers_today))
-            state['last_digest_date']=today
-        except Exception as exc:report['warnings'].append({'catalogue':'digest','error':str(exc)[:120]})
-    health.write_text(json.dumps(state))
-    if requested:
-        try:complete(root,report)
-        except Exception as exc:report['warnings'].append({'catalogue':'controls','error':str(exc)[:200]})
     print(json.dumps(report,ensure_ascii=False))
-    return 0
+    return 2 if email else 0
 
 if __name__=='__main__':raise SystemExit(main())

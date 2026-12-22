@@ -3,7 +3,7 @@ from unittest.mock import patch
 import catalogue_sources as sources
 from scan import extract,match
 from run_once import summarize
-from telegram_client import prepare_batches,product_card
+from telegram_client import prepare_batches
 
 class CatalogueSources(unittest.TestCase):
     def test_known_offer_batch_refresh_uses_captured_indexed_ids(self):
@@ -47,16 +47,16 @@ class CatalogueSources(unittest.TestCase):
         b=sources.normalize(p,'restaurants',{'_restaurant_id':6,'_restaurant_name':'Shop B','_open':True})
         self.assertNotEqual(a['id'],b['id'])
         self.assertTrue(a['base_price_only'])
-        self.assertIn('required options',product_card(match(a)))
+        self.assertIn('Extras you pick',prepare_batches([match(a)],'restaurants')[0].text)
     def test_closed_restaurant_and_out_of_stock_do_not_alert(self):
         p={'id':1,'price':100,'salePrice':40,'stock':1}
         p=sources.normalize(p,'restaurants',{'_restaurant_id':5,'_restaurant_name':'Shop','_open':False})
         self.assertIsNone(match(p))
         self.assertIsNone(match(sources.normalize({'id':1,'price':100,'salePrice':40,'stock':1,'isOutOfStock':True},'mall',{})))
     def test_source_label_in_message(self):
-        m=prepare_batches([{'id':1,'name':{'en':'Example'},'price':100,'sale_price':40,'discount_percent':60}], 'Now',coverage='Mall | October Mall catalogue')[0]
-        self.assertIn('Mall | October Mall catalogue',m.text)
-        self.assertNotIn('October FP #6',m.text)
+        offer={'id':1,'name':{'en':'Example'},'price':100,'sale_price':40,'discount_percent':60}
+        self.assertIn('Restaurants',prepare_batches([offer],'restaurants')[0].text)
+        self.assertIn('Grocery',prepare_batches([offer],'grocery')[0].text)
     def test_partial_source_failure_stays_visible(self):
         r=summarize([{'catalogue':'grocery','unique_products':100,'errors':[]},{'catalogue':'mall','errors':[{'stage':'discovery','error':'Failed'}]}],None)
         self.assertEqual(r['unique_products'],100)

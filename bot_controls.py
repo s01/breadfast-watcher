@@ -1,84 +1,94 @@
-"""Authorized private-chat scan controls, polled by the existing cloud schedule."""
-import json,os,time
+"""Private-chat buttons and commands, read at the start of every check."""
+import json, os, time
 from pathlib import Path
-from telegram_client import api,send
+from telegram_client import TITLES, api, clock, edit, live_list, send
 OFFERS='🏷 Offers scan'
 FULL='🔎 Full scan'
 KEYBOARD={'keyboard':[[{'text':OFFERS},{'text':FULL}]],'resize_keyboard':True,'is_persistent':True,'input_field_placeholder':'Choose a scan'}
+COMMANDS={OFFERS:'offers',FULL:'full','/offers':'offers','/full':'full','/start':'menu','/menu':'menu','/status':'status'}
 
-def menu():
-    return send('Choose a Breadfast scan below.\n\nOffers scan: check Grocery offers plus nearby restaurant menus.\nFull scan: check all Grocery subcategories plus nearby restaurant menus.\n\nRequests are picked up on the next five-minute check; GitHub queues may add a delay. Only new or improved in-stock discounts of 50% or more are sent.',reply_markup=KEYBOARD)
+MENU='''<b>Breadfast offers</b>
+You get a message when something new drops to 50% off or more. Nothing to do here unless you want to check now:
+
+<b>Offers scan</b>: the offers pages and restaurants
+<b>Full scan</b>: every grocery shelf and restaurants
+/status: is everything working?
+
+Taps are picked up within about five minutes.'''
 
 def command_for(update,chat):
     message=update.get('message',{})
     if message.get('chat',{}).get('type')!='private' or str(message.get('chat',{}).get('id'))!=str(chat):return None
     text=message.get('text','').strip()
-    commands={OFFERS:'offers',FULL:'full','/offers':'offers','/full':'full','/start':'menu','/menu':'menu','/status':'status'}
-    return commands.get(text.split('@')[0] if text.startswith('/') else text)
+    return COMMANDS.get(text.split('@')[0] if text.startswith('/') else text)
+
+def name_of(source):
+    return TITLES.get(source,source.title())
 
 def status_text(root):
-    """What the watcher knows about itself, from state the last check saved."""
-    health={}
+    """What the watcher knows about itself, from the state the last check saved."""
     try:health=json.loads((root/'health-state.json').read_text())
-    except (OSError,ValueError):pass
-    lines=['Breadfast watcher status']
-    last=health.get('last_success_at') or health.get('last_failure_at') or ''
-    if last:lines.append('Last check: '+str(last)[:16].replace('T',' ')+' UTC')
-    else:lines.append('No completed check recorded yet.')
-    if health.get('failed'):
-        lines.append('State: failing, '+str(health.get('consecutive_failures',0))+' check(s) in a row')
-        for error in (health.get('last_errors') or [])[:2]:
-            lines.append('  '+str(error.get('catalogue','scan'))+': '+str(error.get('error',''))[:120])
-    else:lines.append('State: OK')
-    today=health.get('offers_date')
-    if today:lines.append('Offers sent on '+today+': '+str(health.get('offers_count',0)))
-    counts=health.get('last_counts') or {}
-    if counts:
-        lines.append('Products watched: '+', '.join(f'{k} {v:,}' for k,v in counts.items()))
-    warnings=(health.get('warnings') or [])[:2]
-    for warning in warnings:lines.append('Note: '+str(warning.get('error',''))[:120])
-    lines.append('Checks run every five minutes; the daily check-in arrives each morning.')
+    except (OSError,ValueError):health={}
+    failing=health.get('failing') or {}
+    if not health.get('last_success_at') and not failing:return '<b>Status</b>\nNo check has finished yet.'
+    lines=['⚠️ <b>Partly working</b>' if failing else '✅ <b>Everything is working</b>']
+    if health.get('last_success_at'):lines.append('Last complete check: '+clock(health['last_success_at']))
+    if health.get('offers_date'):lines.append('Offers sent today: '+str(health.get('offers_count') or 0))
+    for source,count in (health.get('last_counts') or {}).items():lines.append(f'{name_of(source)}: {count:,} products')
+    for source,entry in failing.items():
+        lines.append(f"\n<b>{name_of(source)}</b>: no answer since {clock(entry['since'])}. Retrying on every check.")
     return '\n'.join(lines)
 
-def poll(root):
-    path=root/'bot-state.json'
-    state=json.loads(path.read_text()) if path.exists() else {}
-    updates=None
+def read_updates(offset):
     for attempt in range(3):
-        try:
-            updates=api('getUpdates',{'offset':state.get('next_offset',0),'timeout':0,'limit':100,'allowed_updates':['message']})
-            break
+        try:return api('getUpdates',{'offset':offset,'timeout':0,'limit':100,'allowed_updates':['message']})
         except Exception:
             # A Telegram blip must not lose the price check that follows.
-            if attempt==2: raise
+            if attempt==2:raise
             time.sleep(1.5*(attempt+1))
-    # First installation baselines the old pairing/start messages before publishing buttons.
-    if 'next_offset' not in state:
-        state={'next_offset':max((u['update_id']+1 for u in updates),default=0)}
-        path.write_text(json.dumps(state))
-        return None
-    requests=[]
-    for update in updates:
-        action=command_for(update,os.environ['TELEGRAM_CHAT_ID'])
-        if action=='menu':menu()
-        elif action=='status':send(status_text(root))
-        elif action:requests.append(action)
-        state['next_offset']=max(state['next_offset'],update['update_id']+1)
-    # Coalesce repeated taps; a full scan also covers an offers request.
-    queued=requests+([state['pending_scan']] if state.get('pending_scan') else [])
-    chosen='full' if 'full' in queued else 'offers' if queued else None
-    if chosen:
-        if requests:send(('Full catalogue' if chosen=='full' else 'Offers')+' scan started. I will send a completion summary here. Repeated pending taps are combined.',reply_markup=KEYBOARD)
-        state['pending_scan']=chosen
-    path.write_text(json.dumps(state))
-    return chosen or state.get('pending_scan')
 
-def complete(root,report):
+def poll(root):
+    """Answer new commands. Returns the scan to run now, or None."""
+    path=root/'bot-state.json'
+    state=json.loads(path.read_text()) if path.exists() else {}
+    def save():path.write_text(json.dumps(state))
+    updates=read_updates(state.get('next_offset',0))
+    # First installation: skip whatever was typed before the buttons existed.
+    if 'next_offset' not in state:
+        state['next_offset']=max((u['update_id']+1 for u in updates),default=0);save()
+        return None
+    actions=set()
+    for update in updates:
+        actions.add(command_for(update,os.environ['TELEGRAM_CHAT_ID']))
+        state['next_offset']=max(state['next_offset'],update['update_id']+1)
+    # Repeated taps become one scan, and a full scan also covers an offers request.
+    scans=actions&{'full','offers'}|({state['pending_scan']} if state.get('pending_scan') else set())
+    chosen='full' if 'full' in scans else 'offers' if scans else None
+    if chosen:state['pending_scan']=chosen
+    # Remember the taps before replying, so a failed reply is not repeated forever.
+    save()
+    if 'menu' in actions:send(MENU,html_format=True,reply_markup=KEYBOARD)
+    if 'status' in actions:send(status_text(root),html_format=True,reply_markup=KEYBOARD)
+    if actions&{'full','offers'}:
+        result=send('⏳ '+('Full scan' if chosen=='full' else 'Offers scan')+' running. The result will appear here.',reply_markup=KEYBOARD)
+        state['pending_message']=result.get('message_id');save()
+    return chosen
+
+def result_text(scope,report,offers):
+    sent=report.get('delivered_offers') or 0
+    lines=[f"✅ <b>{scope} finished</b> · {clock(report.get('checked_at') or None)}"]
+    for r in report.get('catalogues',[]):lines.append(f"{name_of(r['catalogue'])}: {r.get('unique_products') or 0:,} products checked")
+    lines.append(f"{sent} new offer{'' if sent==1 else 's'} sent." if sent else 'Nothing new since the last message.')
+    return '\n'.join(lines)+'\n\n'+live_list(offers)
+
+def complete(root,report,offers=()):
+    """Turn the 'running' message into the result instead of sending another one."""
     path=root/'bot-state.json'
     state=json.loads(path.read_text())
-    scope='Full catalogue' if report.get('scope')=='all advertised subcategories' or state.get('pending_scan')=='full' else 'Offers'
-    offers=report.get('delivered_offers',0)
-    breakdown=''.join(f"{r['catalogue'].title()}: {r.get('unique_products',0):,} products; {r.get('delivered_offers',0)} new offers sent.\n" for r in report.get('catalogues',[]))
-    send(f"{scope} scan complete.\n{breakdown}\nProducts checked: {report['unique_products']:,}\nCatalogue requests completed: {report['successful_endpoints']}/{report['requested_endpoints']}\nNew or improved offers sent: {offers}\nUnchanged offers were suppressed.\nCoverage: October FP #6 and restaurants near District 5.",reply_markup=KEYBOARD)
-    state.pop('pending_scan',None)
+    text=result_text('Full scan' if state.get('pending_scan')=='full' else 'Offers scan',report,offers)
+    try:
+        if not state.get('pending_message'):raise LookupError('no message to update')
+        edit(state['pending_message'],text)
+    except Exception:send(text,html_format=True,reply_markup=KEYBOARD)
+    state.pop('pending_scan',None);state.pop('pending_message',None)
     path.write_text(json.dumps(state))
