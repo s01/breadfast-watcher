@@ -156,14 +156,14 @@
       "discount_percent": 50.0,
       "id": 22783621,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/Black-Seed.png",
-      "left": 2,
+      "left": 1,
       "name": {
         "ar": "بريدفاست عسل حبة البركة (400جم)",
         "en": "Breadfast Black Seed Honey (400g)"
       },
       "price": 127.0,
       "sale_price": 63.5,
-      "stock": 2
+      "stock": 1
     },
     "pending": false
   },
