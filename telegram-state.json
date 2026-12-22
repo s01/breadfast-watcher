@@ -351,6 +351,34 @@
     },
     "pending": false
   },
+  "45063583": {
+    "notified": {
+      "discount_percent": 50.022,
+      "id": 45063583,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/87e18a47075f7450cf5f7e58a2ef0a9cc70032c91b38f36a4f4cd88844b0a03f",
+      "name": {
+        "ar": "بريدفاست كرينكلز بالبيستو والأعشاب (67 جرام)",
+        "en": "Breadfast Crinkled Chips Pesto & Herbs (67g)"
+      },
+      "price": 22.95,
+      "reason": "new_discount",
+      "sale_price": 11.47,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.022,
+      "id": 45063583,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/87e18a47075f7450cf5f7e58a2ef0a9cc70032c91b38f36a4f4cd88844b0a03f",
+      "name": {
+        "ar": "بريدفاست كرينكلز بالبيستو والأعشاب (67 جرام)",
+        "en": "Breadfast Crinkled Chips Pesto & Herbs (67g)"
+      },
+      "price": 22.95,
+      "sale_price": 11.47,
+      "stock": 4
+    },
+    "pending": false
+  },
   "50902005": {
     "notified": {
       "discount_percent": 50.0,
