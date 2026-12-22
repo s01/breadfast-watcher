@@ -40,6 +40,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1182:28466",
       "image": "https://food-cdn.breadfast.com/1781602402796-Untitled%20design%20(18).png",
@@ -95,6 +96,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1186:35131",
       "image": "https://food-cdn.breadfast.com/1784700276060-f74893cd-5a24-4e0d-bfb4-9d4589d89dea.png",
@@ -130,6 +132,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1188:62551",
       "image": "https://food-cdn.breadfast.com/1792649824810-8c0f285c-a149-4c64-a832-99fef04f7574.png",
@@ -815,6 +818,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1199:23019",
       "image": "https://food-cdn.breadfast.com/1791750879248-9e8a210a-1b0c-421a-97c3-ab2e519b5c54.jpg",
@@ -849,6 +853,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1199:23034",
       "image": "https://food-cdn.breadfast.com/1778678851221-Konafa_w_basbosa_Cream_ku638532648301535058.jpg",
@@ -883,6 +888,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1199:59085",
       "image": "https://food-cdn.breadfast.com/1791750823222-14dfbded-0bdb-42ff-80ed-17b844dc4df6.jpg",
@@ -917,6 +923,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1200:14777",
       "image": "https://food-cdn.breadfast.com/1774859848254-Untitled%20design%20(1).png",
@@ -952,6 +959,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1200:15917",
       "image": "https://food-cdn.breadfast.com/1775409513540-WhatsApp%20Image%202026-04-05%20at%206.02.11%20PM.jpeg",
@@ -986,6 +994,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1200:3000",
       "image": "https://food-cdn.breadfast.com/1774444628553-Twin%20Turbo%20%20.png",
@@ -1020,6 +1029,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1200:42073",
       "image": "https://food-cdn.breadfast.com/1794485296493-e0a77cfc-69f1-4571-9a3d-25ec155147b9.png",
@@ -1054,6 +1064,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1200:488",
       "image": "https://food-cdn.breadfast.com/1771534037670-5%20Chicken%20Pieces%20Box%20%20.png",
@@ -1088,6 +1099,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
       "id": "1200:490",
       "image": "https://food-cdn.breadfast.com/1771534147263-Mix%20and%20Match%20Offer%20%20.png",
@@ -1122,6 +1134,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 52.532,
       "id": "1210:47744",
       "image": "https://food-cdn.breadfast.com/1793176629034-7dcbb01a-b53d-4eee-a71e-4aa570034fc7.png",
@@ -1492,6 +1505,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 96,
       "discount_percent": 50.0,
       "id": "2448:66114",
       "image": "https://food-cdn.breadfast.com/1793722449828-e26804e2-49ca-4b06-977f-df7c5c421666.png",
@@ -1502,7 +1516,8 @@
       },
       "price": 340.0,
       "sale_price": 170.0,
-      "stock": 1000
+      "stock": 1000,
+      "usual": 192.0
     },
     "pending": false
   },
@@ -1632,6 +1647,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 50.985,
       "id": "2515:67907",
       "image": "https://food-cdn.breadfast.com/1794460092430-7db95fec-ec01-4f99-bcee-f34616dcf2f2.png",
@@ -1651,6 +1667,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 50.356,
       "id": "2515:83454",
       "image": "https://food-cdn.breadfast.com/1797507620948-eda496ce-2ad6-4fbb-b6fd-f1223bfc3895.jpg",
@@ -1670,6 +1687,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 57.952,
       "id": "2515:83455",
       "image": "https://food-cdn.breadfast.com/1797507647995-db66540c-52c6-41ee-9573-218985099848.jpg",
@@ -1705,6 +1723,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 52.163,
       "id": "2516:62129",
       "image": "https://food-cdn.breadfast.com/1792578788659-97256937-8f7f-4cac-9425-8422389912e1.png",
@@ -1740,6 +1759,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 52.163,
       "id": "2516:62130",
       "image": "https://food-cdn.breadfast.com/1792578814028-5829ac20-18f2-4e4b-a3d2-53232dfccc58.png",
@@ -1775,6 +1795,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 35,
       "discount_percent": 52.163,
       "id": "2516:62131",
       "image": "https://food-cdn.breadfast.com/1792578844351-ff46b607-e04f-4868-a780-567fada9fd34.png",
@@ -1893,6 +1914,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 51.064,
       "id": "2837:38299",
       "image": "https://food-cdn.breadfast.com/1785670675718-d1802079-77a2-430c-bd8a-5b1c719c6a35.png",
@@ -1927,6 +1949,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 60,
       "discount_percent": 50.0,
       "id": "2930:50584",
       "image": "https://food-cdn.breadfast.com/1789051890149-39638575-09f0-47ec-9437-06c985a5e274.png",
@@ -1961,6 +1984,7 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 103,
       "discount_percent": 50.0,
       "id": "3038:31637",
       "image": "https://food-cdn.breadfast.com/1782747707709-4d15559a-d68b-481f-bdfc-4679f272a6fb.png",
@@ -2016,7 +2040,10 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
       "id": "3069:81272",
       "image": "https://food-cdn.breadfast.com/1774824356713-image.avif",
       "merchant_name": "Pizza 88",
@@ -2050,7 +2077,10 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
       "id": "3069:81273",
       "image": "https://food-cdn.breadfast.com/1774824358740-image.avif",
       "merchant_name": "Pizza 88",
@@ -2105,7 +2135,10 @@
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
+      "delivery_fee": 35,
       "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
       "id": "3069:81275",
       "image": "https://food-cdn.breadfast.com/1774824358931-image.avif",
       "merchant_name": "Pizza 88",
@@ -2115,6 +2148,366 @@
       },
       "price": 500.0,
       "sale_price": 250.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "3069:81276": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81276",
+      "image": "https://food-cdn.breadfast.com/1774824357925-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا دجاج باربكيو كيكرز وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Chicken BBQ Kickers Pizza Get One Free"
+      },
+      "price": 570.0,
+      "reason": "new_discount",
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81276",
+      "image": "https://food-cdn.breadfast.com/1774824357925-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا دجاج باربكيو كيكرز وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Chicken BBQ Kickers Pizza Get One Free"
+      },
+      "price": 570.0,
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "3069:81277": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": "3069:81277",
+      "image": "https://food-cdn.breadfast.com/1774824357732-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا دجاج سانتا فيه كيكرز وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Chicken Santa Fe Kickers Pizza Get One Free"
+      },
+      "price": 570.0,
+      "reason": "new_discount",
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "claimed",
+      "gift_count": 1,
+      "id": "3069:81277",
+      "image": "https://food-cdn.breadfast.com/1774824357732-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا دجاج سانتا فيه كيكرز وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Chicken Santa Fe Kickers Pizza Get One Free"
+      },
+      "price": 570.0,
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "3069:81278": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81278",
+      "image": "https://food-cdn.breadfast.com/1774824357619-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا دجاج رانش وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Chicken Ranch Pizza Get One Free"
+      },
+      "price": 570.0,
+      "reason": "new_discount",
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81278",
+      "image": "https://food-cdn.breadfast.com/1774824357619-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا دجاج رانش وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Chicken Ranch Pizza Get One Free"
+      },
+      "price": 570.0,
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "3069:81279": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81279",
+      "image": "https://food-cdn.breadfast.com/1774824359100-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا رانش تويست وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Ranch Twist Pizza Get One Free"
+      },
+      "price": 570.0,
+      "reason": "new_discount",
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81279",
+      "image": "https://food-cdn.breadfast.com/1774824359100-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا رانش تويست وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Ranch Twist Pizza Get One Free"
+      },
+      "price": 570.0,
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "3069:81280": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81280",
+      "image": "https://food-cdn.breadfast.com/1774824358391-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا سموكد آوت وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Smoked Out Pizza Get One Free"
+      },
+      "price": 570.0,
+      "reason": "new_discount",
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81280",
+      "image": "https://food-cdn.breadfast.com/1774824358391-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا سموكد آوت وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Smoked Out Pizza Get One Free"
+      },
+      "price": 570.0,
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "3069:81281": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81281",
+      "image": "https://food-cdn.breadfast.com/1774824356826-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا عشاق الجبن وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Cheese Lovers Pizza Get One Free"
+      },
+      "price": 570.0,
+      "reason": "new_discount",
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81281",
+      "image": "https://food-cdn.breadfast.com/1774824356826-image.avif",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا عشاق الجبن وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Cheese Lovers Pizza Get One Free"
+      },
+      "price": 570.0,
+      "sale_price": 285.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "3069:81461": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81461",
+      "image": "https://food-cdn.breadfast.com/1797339181398-48041577-7253-4420-a89a-31cfaa2dac12.png",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا 88 ديلوكس سي فود وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium 88's Seafood Deluxe Pizza Get One Free"
+      },
+      "price": 720.0,
+      "reason": "new_discount",
+      "sale_price": 360.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81461",
+      "image": "https://food-cdn.breadfast.com/1797339181398-48041577-7253-4420-a89a-31cfaa2dac12.png",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا 88 ديلوكس سي فود وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium 88's Seafood Deluxe Pizza Get One Free"
+      },
+      "price": 720.0,
+      "sale_price": 360.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "3069:81462": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81462",
+      "image": "https://food-cdn.breadfast.com/1797339276783-2eb4adce-8d21-43d2-84ae-b1e3e8fdd67b.png",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا جمبري رانش وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Shrimp Ranch Pizza Get One Free"
+      },
+      "price": 800.0,
+      "reason": "new_discount",
+      "sale_price": 400.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81462",
+      "image": "https://food-cdn.breadfast.com/1797339276783-2eb4adce-8d21-43d2-84ae-b1e3e8fdd67b.png",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا جمبري رانش وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Shrimp Ranch Pizza Get One Free"
+      },
+      "price": 800.0,
+      "sale_price": 400.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "3069:81463": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81463",
+      "image": "https://food-cdn.breadfast.com/1797339370792-c27f64b8-b3ac-4f7c-ac05-767276211d4c.png",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا تونة رانش وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Tuna Ranch Pizza Get One Free"
+      },
+      "price": 610.0,
+      "reason": "new_discount",
+      "sale_price": 305.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "3069:81463",
+      "image": "https://food-cdn.breadfast.com/1797339370792-c27f64b8-b3ac-4f7c-ac05-767276211d4c.png",
+      "merchant_name": "Pizza 88",
+      "name": {
+        "ar": "اشتري بيتزا تونة رانش وسط واحصل على واحدة مجانًا",
+        "en": "Buy One Medium Tuna Ranch Pizza Get One Free"
+      },
+      "price": 610.0,
+      "sale_price": 305.0,
       "stock": 1000
     },
     "pending": false

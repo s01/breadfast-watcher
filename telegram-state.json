@@ -35,6 +35,7 @@
       "discount_percent": 50.0,
       "id": 22754650,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/retinol.png",
+      "left": 1,
       "name": {
         "ar": "(30 مل) B3 ريتينول سيرم",
         "en": "Infinity Retinol B3 Serum (30ml)"
@@ -63,6 +64,7 @@
       "discount_percent": 50.0,
       "id": 22755695,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/ss.png",
+      "left": 1,
       "name": {
         "ar": "إنفينيتي رغوة تنظيف البشرة بالكولاجين (200 مل)",
         "en": "Infinity Hyalu Collagen Cleansing Foam (200ml)"
@@ -91,6 +93,7 @@
       "discount_percent": 50.0,
       "id": 22755968,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/ssss.png",
+      "left": 1,
       "name": {
         "ar": "إنفينيتي سيروم بالكولاجين (30 مل)",
         "en": "Infinity Hyalu Collagen Serum (30ml)"
@@ -119,6 +122,7 @@
       "discount_percent": 50.0,
       "id": 22783621,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/Black-Seed.png",
+      "left": 2,
       "name": {
         "ar": "بريدفاست عسل حبة البركة (400جم)",
         "en": "Breadfast Black Seed Honey (400g)"
@@ -255,6 +259,7 @@
       "discount_percent": 50.0,
       "id": 41619156,
       "image": "https://cdn.breadfast.com/wp-content/uploads/d788dcb3037d9a5c90c80d6f8f99cae739181b0e67f1fd33f4ebb7b13bc1beca",
+      "left": 3,
       "name": {
         "ar": "فشار مملح من بريدفاست (٤٥ غرامًا)",
         "en": "Breadfast Salted Popcorn Bucket (45g)"
@@ -340,6 +345,7 @@
       "discount_percent": 50.0,
       "id": 50902006,
       "image": "https://cdn.breadfast.com/wp-content/uploads/86c2ac2813b035771d48ebe848c6f55255bb1866ccf8f784585e28859500978e",
+      "left": 2,
       "name": {
         "ar": "إنفينيتي بخاخ واقي الشمس الجاف كير بعامل حماية الشمس 50+",
         "en": "Infinity Care Sunscreen Dry Spray SPF50+"
@@ -368,6 +374,7 @@
       "discount_percent": 50.0,
       "id": 50902018,
       "image": "https://cdn.breadfast.com/wp-content/uploads/83af4f790ce8b909c85e00eab499b8f134a9f3ac79c61cd5c5b58935d8d4ef4c",
+      "left": 1,
       "name": {
         "ar": "إنفينيتي بخاخ الجسم بنكهة التوت العش (250 مل)",
         "en": "Infinity Body Splash Berry Delight (250ml)"
@@ -537,6 +544,7 @@
       "discount_percent": 50.0,
       "id": 61262694,
       "image": "https://cdn.breadfast.com/wp-content/uploads/86909d9ed8bf4be54901ff70fb90eed66430d683220672e3774332d2f343aad4",
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد هير شامبو (400 مل)",
         "en": "Dr. Argan Advanced Hair Shampoo (400ml)"
@@ -565,6 +573,7 @@
       "discount_percent": 50.0,
       "id": 61262801,
       "image": "https://cdn.breadfast.com/wp-content/uploads/f2b20ea041135136c12354b8f856445f2ef2f5100ca9f913352b0081b8b3f693",
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد هير بلسم (400 مل)",
         "en": "Dr. Argan Advanced Hair Conditioner (400ml)"
@@ -593,6 +602,7 @@
       "discount_percent": 50.0,
       "id": 61263330,
       "image": "https://cdn.breadfast.com/wp-content/uploads/f469fc87105476b7a9d6cae8b1ae5f08fc470da25f39037e9b27e32ad47c719b",
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد ليف إن هير بلسم (250 مل)",
         "en": "Dr. Argan Advanced Leave-In Hair Conditioner (250ml)"
@@ -621,6 +631,7 @@
       "discount_percent": 50.0,
       "id": 61263455,
       "image": "https://cdn.breadfast.com/wp-content/uploads/77e1149b9a9485a24029542df04d22f7545746d291cb30308dc5064990d94de6",
+      "left": 2,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس شامبو (400 مل)",
         "en": "Dr. Argan Advanced Cannabis Shampoo (400ml)"
@@ -649,6 +660,7 @@
       "discount_percent": 50.0,
       "id": 61263561,
       "image": "https://cdn.breadfast.com/wp-content/uploads/32c75c9e3716e541183fe544de5bb986ea8bc829f44943a0e2a69155440889b3",
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس هير بلسم (400 مل)",
         "en": "Dr. Argan Advanced Cannabis Hair Conditioner (400ml)"
@@ -677,6 +689,7 @@
       "discount_percent": 50.0,
       "id": 61263889,
       "image": "https://cdn.breadfast.com/wp-content/uploads/b51b35ce0fdd392aa10f5ceae31384557f90b88c815e9d2c0f8c3ca06de67171",
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس هير ماسك (250 مل)",
         "en": "Dr. Argan Advanced Cannabis Hair Mask (250ml)"
@@ -705,6 +718,7 @@
       "discount_percent": 50.0,
       "id": 61264021,
       "image": "https://cdn.breadfast.com/wp-content/uploads/b0fa64cc929241a68e3900470cec658dbbb313545b76f910129463f56fdd466b",
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس ليف إن هير بلسم (250 مل)",
         "en": "Dr. Argan Advanced Cannabis Leave-In Hair Conditioner (250ml)"
@@ -733,6 +747,7 @@
       "discount_percent": 50.0,
       "id": 61264212,
       "image": "https://cdn.breadfast.com/wp-content/uploads/a4caff0abd85e03ee35ea978233ac71e59cdee5eb5dc4621c48731486d92f09e",
+      "left": 2,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس هير سيروم (90 مل)",
         "en": "Dr. Argan Advanced Cannabis Hair Serum (90ml)"
@@ -761,6 +776,7 @@
       "discount_percent": 50.0,
       "id": 61264419,
       "image": "https://cdn.breadfast.com/wp-content/uploads/738b2f2a32c72cf24f0a42e1f0931ebd8af6bc7c10c23ab1fdedc6c1cdddcc25",
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس هير تونيك(150 مل)",
         "en": "Dr. Argan Advanced Cannabis Hair Tonic (150ml)"
@@ -789,6 +805,7 @@
       "discount_percent": 50.0,
       "id": 61717740,
       "image": "https://cdn.breadfast.com/wp-content/uploads/5f96d477af2a0d8d3e097f20c89f40786f7117c910d8d1dc4dbf52bbc7d3e8be",
+      "left": 1,
       "name": {
         "ar": "إنفينيتي كير واقي شمس ألترا فلويد SPF50+ (50 جرام)",
         "en": "Infinity Care Sunscreen Ultra Fluid SPF50+ (50g)"
