@@ -1,5 +1,10 @@
 {
-  "fresh": [],
+  "fresh": [
+    [
+      "restaurants",
+      "Hashville"
+    ]
+  ],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
@@ -19,6 +24,7 @@
       "1109": "IL Mulino",
       "1132": "TBS",
       "1133": "Holmes Burgers",
+      "1134": "Hashville",
       "1137": "Shawerma El Reem",
       "1180": "Crinkle",
       "1181": "Buffalo Burger",
