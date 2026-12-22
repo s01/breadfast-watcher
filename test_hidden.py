@@ -66,6 +66,12 @@ class UsualPrices(Base):
         saved=path.read_text();self.see(item(1,'Tea',100),item(2,'Jam',50),hours=1);self.assertEqual(path.read_text(),saved)
         self.see(item(1,'Tea',100),item(2,'Jam',50),hours=7);self.assertIn('"2"',path.read_text())
 
+    def test_quick_checks_never_postpone_the_full_shelves(self):
+        path=self.root/'usual-grocery.json';self.see(item(1,'Tea',100),complete=False);self.assertFalse(path.exists())
+        self.see(item(1,'Tea',100));self.see(item(1,'Tea',90),hours=7,complete=False);self.assertNotIn('90',path.read_text())
+        self.see(*[item(i,'Tea',100) for i in range(200)],hours=1);self.assertIn('"199"',path.read_text())
+        self.assertEqual(len(self.see(item(199,'Tea',50),hours=2,complete=False)[1]),1)
+
 class Stock(unittest.TestCase):
     def test_low_stock_uses_the_warehouse_count(self):
         def text(left):return visible_text(offer_card(match(item(1,'Tea',100,50,stock=2,nowStock=left))))

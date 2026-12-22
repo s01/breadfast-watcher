@@ -13,6 +13,7 @@ from watchlist import price_now, words
 
 SETTLED_DAYS=14     # A changed price becomes the usual price after this long.
 SAVE_EVERY=datetime.timedelta(hours=6)
+MANY_NEW=100        # This many unknown products are worth saving right away.
 MAX_BOOK=40000
 
 # --- Buy one, get one free --------------------------------------------------------
@@ -82,7 +83,7 @@ def usual_price(entry,price,tag,today):
     if (today-datetime.date.fromisoformat(since)).days>=SETTLED_DAYS:return price,plain
     return usual,f'{usual:.10g}|{tag}|{since}'
 
-def reveal_price_changes(products,path,now,threshold):
+def reveal_price_changes(products,path,now,threshold,complete):
     path=Path(path)
     try:book=json.loads(path.read_text())
     except (OSError,ValueError):book={}
@@ -98,10 +99,12 @@ def reveal_price_changes(products,path,now,threshold):
         if usual>price*1.02 and (1-paid/price)*100<threshold:p.update(price=usual,salePrice=paid,quiet=True)
         elif usual<price*0.98 and paid<price:p['usual']=min(usual,p.get('usual',usual))
     if len(book)>MAX_BOOK:book={k:v for k,v in book.items() if k in products}
-    # Nothing is lost between saves: an unsaved change is simply noticed again.
-    if book!=before and (not saved or now-datetime.datetime.fromisoformat(saved)>=SAVE_EVERY):
+    # Nothing is lost between saves: an unsaved change is simply noticed again. Quick
+    # checks never save, or they would keep postponing the shelves they do not read.
+    due=not saved or now-datetime.datetime.fromisoformat(saved)>=SAVE_EVERY or len(book)-len(before)>=MANY_NEW
+    if complete and due and book!=before:
         path.write_text(json.dumps({**book,'_saved':now.isoformat()}))
 
 def reveal(products,source,old,root,now,complete,threshold=50):
     reveal_gifts(products,old,complete)
-    reveal_price_changes(products,Path(root)/f'usual-{source}.json',now,threshold)
+    reveal_price_changes(products,Path(root)/f'usual-{source}.json',now,threshold,complete)
