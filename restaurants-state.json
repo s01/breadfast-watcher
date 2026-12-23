@@ -2077,7 +2077,7 @@
       "_catalogue": "restaurants",
       "base_price_only": true,
       "delivery_fee": 35,
-      "discount_percent": 56.14,
+      "discount_percent": 50.0,
       "gift": "checked",
       "gift_count": 1,
       "id": "3069:81273",
@@ -2088,7 +2088,7 @@
         "en": "Buy One Medium 88's Meat Deluxe Pizza Get One Free"
       },
       "price": 570.0,
-      "sale_price": 250.0,
+      "sale_price": 285.0,
       "stock": 0
     },
     "pending": false
@@ -2136,7 +2136,7 @@
       "_catalogue": "restaurants",
       "base_price_only": true,
       "delivery_fee": 35,
-      "discount_percent": 56.14,
+      "discount_percent": 50.0,
       "gift": "checked",
       "gift_count": 1,
       "id": "3069:81275",
@@ -2147,7 +2147,7 @@
         "en": "Buy One Medium 88's Chicken Deluxe Pizza Get One Free"
       },
       "price": 570.0,
-      "sale_price": 250.0,
+      "sale_price": 285.0,
       "stock": 0
     },
     "pending": false
