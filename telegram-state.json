@@ -330,7 +330,6 @@
     "pending": false
   },
   "46183031": {
-    "gone_since": "2026-12-23T10:00:43.067601+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 46183031,
@@ -345,7 +344,19 @@
       "sale_price": 27.54,
       "stock": 3
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 46183031,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ad0ef634cba8f769d1b0b0a4068503bfa3f456afcd1a490567e646d8146a36a8",
+      "left": 3,
+      "name": {
+        "ar": "3x بريدفاست كرينكلز بالبيستو والأعشاب (67 جرام)",
+        "en": "3x Breadfast Crinkled Chips Pesto & Herbs (67g)"
+      },
+      "price": 68.85,
+      "sale_price": 27.54,
+      "stock": 3
+    },
     "pending": false
   },
   "50902005": {
