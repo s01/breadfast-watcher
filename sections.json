@@ -1,10 +1,16 @@
 {
-  "fresh": [],
+  "fresh": [
+    [
+      "grocery",
+      "Beauty Deals"
+    ]
+  ],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
       "coffee_picks_1796145934": "Coffee Picks",
       "deals": "Deals",
+      "flash_deals_1794919727": "Beauty Deals",
       "glade_1797340701": "Glade",
       "new_arrivals_1791295811": "New Arrivals",
       "quick_bites_1784557917": "Fresh & Ready",
