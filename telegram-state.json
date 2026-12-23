@@ -139,6 +139,7 @@
     "pending": false
   },
   "22783621": {
+    "gone_since": "2026-12-23T00:35:38.193312+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22783621,
@@ -152,19 +153,7 @@
       "sale_price": 63.5,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22783621,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/Black-Seed.png",
-      "left": 1,
-      "name": {
-        "ar": "بريدفاست عسل حبة البركة (400جم)",
-        "en": "Breadfast Black Seed Honey (400g)"
-      },
-      "price": 127.0,
-      "sale_price": 63.5,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "249929": {
@@ -293,14 +282,13 @@
       "discount_percent": 50.0,
       "id": 41619156,
       "image": "https://cdn.breadfast.com/wp-content/uploads/d788dcb3037d9a5c90c80d6f8f99cae739181b0e67f1fd33f4ebb7b13bc1beca",
-      "left": 3,
       "name": {
         "ar": "فشار مملح من بريدفاست (٤٥ غرامًا)",
         "en": "Breadfast Salted Popcorn Bucket (45g)"
       },
       "price": 115.0,
       "sale_price": 57.5,
-      "stock": 3
+      "stock": 12
     },
     "pending": false
   },
@@ -328,7 +316,7 @@
       },
       "price": 22.95,
       "sale_price": 11.47,
-      "stock": 12
+      "stock": 10
     },
     "pending": false
   },
