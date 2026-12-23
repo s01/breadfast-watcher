@@ -320,6 +320,7 @@
     "pending": false
   },
   "46183031": {
+    "gone_since": "2026-12-23T13:35:50.357349+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 46183031,
@@ -334,19 +335,7 @@
       "sale_price": 27.54,
       "stock": 3
     },
-    "observed": {
-      "discount_percent": 60.0,
-      "id": 46183031,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/ad0ef634cba8f769d1b0b0a4068503bfa3f456afcd1a490567e646d8146a36a8",
-      "left": 3,
-      "name": {
-        "ar": "3x بريدفاست كرينكلز بالبيستو والأعشاب (67 جرام)",
-        "en": "3x Breadfast Crinkled Chips Pesto & Herbs (67g)"
-      },
-      "price": 68.85,
-      "sale_price": 27.54,
-      "stock": 3
-    },
+    "observed": null,
     "pending": false
   },
   "50902005": {
@@ -1220,6 +1209,7 @@
     "pending": false
   },
   "79503610": {
+    "gone_since": "2026-12-23T13:35:50.357349+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 79503610,
@@ -1233,18 +1223,7 @@
       "sale_price": 165.0,
       "stock": 5
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 79503610,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/047c9c11fa56e71d1b05207a6af58145c590353113969d403d0be5cba1c40ab0",
-      "name": {
-        "ar": "2x فشار بالكراميل من بريدفاست (270 غرامًا)",
-        "en": "2x Breadfast Caramel Popcorn Bucket (270g)"
-      },
-      "price": 330.0,
-      "sale_price": 165.0,
-      "stock": 5
-    },
+    "observed": null,
     "pending": false
   },
   "79504515": {
