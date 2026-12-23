@@ -37,6 +37,7 @@
     "pending": false
   },
   "22754650": {
+    "gone_since": "2026-12-23T21:45:44.987213+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22754650,
@@ -50,22 +51,11 @@
       "sale_price": 270.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22754650,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/retinol.png",
-      "left": 1,
-      "name": {
-        "ar": "(30 مل) B3 ريتينول سيرم",
-        "en": "Infinity Retinol B3 Serum (30ml)"
-      },
-      "price": 540.0,
-      "sale_price": 270.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "22755695": {
+    "gone_since": "2026-12-23T21:45:44.987213+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22755695,
@@ -79,22 +69,11 @@
       "sale_price": 140.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22755695,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/ss.png",
-      "left": 1,
-      "name": {
-        "ar": "إنفينيتي رغوة تنظيف البشرة بالكولاجين (200 مل)",
-        "en": "Infinity Hyalu Collagen Cleansing Foam (200ml)"
-      },
-      "price": 280.0,
-      "sale_price": 140.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "22755968": {
+    "gone_since": "2026-12-23T21:45:44.987213+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22755968,
@@ -108,19 +87,7 @@
       "sale_price": 245.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22755968,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/ssss.png",
-      "left": 1,
-      "name": {
-        "ar": "إنفينيتي سيروم بالكولاجين (30 مل)",
-        "en": "Infinity Hyalu Collagen Serum (30ml)"
-      },
-      "price": 490.0,
-      "sale_price": 245.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "22759809": {
@@ -353,21 +320,11 @@
       "sale_price": 100.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 50902005,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/64e2c4cdcfc2f8f7a337cafd5b39462eee2841d0a6d7af7c1f7976b3df8160d4",
-      "name": {
-        "ar": "إنفينيتي كريم المرطب (120 مل)",
-        "en": "Infinity Moisturizing Cream (120ml)"
-      },
-      "price": 200.0,
-      "sale_price": 100.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "50902006": {
+    "gone_since": "2026-12-23T21:45:44.987213+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 50902006,
@@ -381,22 +338,11 @@
       "sale_price": 245.0,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 50902006,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/86c2ac2813b035771d48ebe848c6f55255bb1866ccf8f784585e28859500978e",
-      "left": 2,
-      "name": {
-        "ar": "إنفينيتي بخاخ واقي الشمس الجاف كير بعامل حماية الشمس 50+",
-        "en": "Infinity Care Sunscreen Dry Spray SPF50+"
-      },
-      "price": 490.0,
-      "sale_price": 245.0,
-      "stock": 2
-    },
+    "observed": null,
     "pending": false
   },
   "50902018": {
+    "gone_since": "2026-12-23T21:45:44.987213+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 50902018,
@@ -410,19 +356,7 @@
       "sale_price": 125.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 50902018,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/83af4f790ce8b909c85e00eab499b8f134a9f3ac79c61cd5c5b58935d8d4ef4c",
-      "left": 1,
-      "name": {
-        "ar": "إنفينيتي بخاخ الجسم بنكهة التوت العش (250 مل)",
-        "en": "Infinity Body Splash Berry Delight (250ml)"
-      },
-      "price": 250.0,
-      "sale_price": 125.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "50902019": {
@@ -440,18 +374,7 @@
       "sale_price": 125.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 50902019,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/172ee52a5906f4f7f45f969c036b312dc9c2cf7538cf9e74be594f022238d42a",
-      "name": {
-        "ar": "إنفينيتي بخاخ الجسم برائحة ألف ليلة وليلة (250 مل)",
-        "en": "Infinity Body Splash Arabian Nights (250ml)"
-      },
-      "price": 250.0,
-      "sale_price": 125.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "50902022": {
@@ -469,18 +392,7 @@
       "sale_price": 125.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 50902022,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/9b922e9ab941802e1aff65df0ba3adb8b8e515d1da209293dee70fa699832258",
-      "name": {
-        "ar": "إنفينيتي بخاخ الجسم دارك ألور (250 مل)",
-        "en": "Infinity Body Splash Dark Allure (250ml)"
-      },
-      "price": 250.0,
-      "sale_price": 125.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "52555728": {
@@ -1061,6 +973,7 @@
     "pending": false
   },
   "61717740": {
+    "gone_since": "2026-12-23T21:45:44.987213+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 61717740,
@@ -1074,19 +987,7 @@
       "sale_price": 155.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 61717740,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/5f96d477af2a0d8d3e097f20c89f40786f7117c910d8d1dc4dbf52bbc7d3e8be",
-      "left": 1,
-      "name": {
-        "ar": "إنفينيتي كير واقي شمس ألترا فلويد SPF50+ (50 جرام)",
-        "en": "Infinity Care Sunscreen Ultra Fluid SPF50+ (50g)"
-      },
-      "price": 310.0,
-      "sale_price": 155.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "6201984": {
