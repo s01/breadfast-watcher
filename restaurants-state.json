@@ -1392,7 +1392,6 @@
     "pending": false
   },
   "1282:45809": {
-    "gone_since": "2026-12-23T15:36:22.503709+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -1409,7 +1408,22 @@
       "sale_price": 168.25,
       "stock": 1000
     },
-    "observed": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 87,
+      "discount_percent": 50.0,
+      "id": "1282:45809",
+      "image": "https://food-cdn.breadfast.com/1787567822866-b7034fa2-4011-4c6e-a9c4-01272f574f24.png",
+      "merchant_name": "El Dahan",
+      "name": {
+        "ar": "عرض كفتة مع ارز",
+        "en": "Kofta with Rice Offer"
+      },
+      "price": 336.5,
+      "sale_price": 168.25,
+      "stock": 1000
+    },
     "pending": false
   },
   "1282:66236": {

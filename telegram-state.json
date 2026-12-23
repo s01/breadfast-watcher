@@ -1226,14 +1226,14 @@
       "discount_percent": 50.0,
       "id": 79503610,
       "image": "https://cdn.breadfast.com/wp-content/uploads/047c9c11fa56e71d1b05207a6af58145c590353113969d403d0be5cba1c40ab0",
-      "left": 2,
+      "left": 1,
       "name": {
         "ar": "2x فشار بالكراميل من بريدفاست (270 غرامًا)",
         "en": "2x Breadfast Caramel Popcorn Bucket (270g)"
       },
       "price": 330.0,
       "sale_price": 165.0,
-      "stock": 2
+      "stock": 1
     },
     "pending": false
   },
