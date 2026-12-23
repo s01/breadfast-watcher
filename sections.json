@@ -1,10 +1,5 @@
 {
-  "fresh": [
-    [
-      "restaurants",
-      "Hashville"
-    ]
-  ],
+  "fresh": [],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
