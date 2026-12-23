@@ -18,8 +18,8 @@
       "error": "Breadfast refused this check (403)"
     }
   ],
-  "last_success_at": "2026-12-23T00:36:16.680667+00:00",
-  "offers_count": 0,
+  "last_success_at": "2026-12-23T00:42:28.502393+00:00",
+  "offers_count": 2,
   "offers_date": "2026-12-23",
-  "offers_since_digest": 17
+  "offers_since_digest": 19
 }

@@ -1,4 +1,34 @@
 {
+  "1081612": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 1081612,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/D8AAD985D8B1-D8A7D984D8B7D8ADD8A7D986-700.png",
+      "left": 2,
+      "name": {
+        "ar": "الطحان تمر (700 جرام)",
+        "en": "Al Tahhan Dates (700g)"
+      },
+      "price": 105.0,
+      "reason": "new_discount",
+      "sale_price": 52.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 1081612,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/D8AAD985D8B1-D8A7D984D8B7D8ADD8A7D986-700.png",
+      "left": 2,
+      "name": {
+        "ar": "الطحان تمر (700 جرام)",
+        "en": "Al Tahhan Dates (700g)"
+      },
+      "price": 105.0,
+      "sale_price": 52.5,
+      "stock": 2
+    },
+    "pending": false
+  },
   "17471569": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -139,7 +169,6 @@
     "pending": false
   },
   "22783621": {
-    "gone_since": "2026-12-23T00:35:38.193312+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22783621,
@@ -153,7 +182,19 @@
       "sale_price": 63.5,
       "stock": 2
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 22783621,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/Black-Seed.png",
+      "left": 2,
+      "name": {
+        "ar": "بريدفاست عسل حبة البركة (400جم)",
+        "en": "Breadfast Black Seed Honey (400g)"
+      },
+      "price": 127.0,
+      "sale_price": 63.5,
+      "stock": 2
+    },
     "pending": false
   },
   "249929": {
@@ -1098,6 +1139,34 @@
     },
     "pending": false
   },
+  "64032165": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 64032165,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0d9bd6f5874b32210cf539be912252f7c6d7447dc9e03f47942c0fee43a18971",
+      "name": {
+        "ar": "مستر هونج صلصة الفلفل الحار بالأناناس (700مل)",
+        "en": "Mr Hung Pineapple Chili Sauce (700ml)"
+      },
+      "price": 404.0,
+      "reason": "new_discount",
+      "sale_price": 202.0,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 64032165,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0d9bd6f5874b32210cf539be912252f7c6d7447dc9e03f47942c0fee43a18971",
+      "name": {
+        "ar": "مستر هونج صلصة الفلفل الحار بالأناناس (700مل)",
+        "en": "Mr Hung Pineapple Chili Sauce (700ml)"
+      },
+      "price": 404.0,
+      "sale_price": 202.0,
+      "stock": 4
+    },
+    "pending": false
+  },
   "64499108": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -1117,7 +1186,6 @@
     "pending": false
   },
   "7115033": {
-    "gone_since": "2026-12-23T00:30:49.423879+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 7115033,
@@ -1131,7 +1199,18 @@
       "sale_price": 11.0,
       "stock": 11
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 7115033,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-Recovered-46.png",
+      "name": {
+        "ar": "ريال بروتين بطاطس مخبوزة بالجبنة (60 جم)",
+        "en": "Real Protein Baked Chips Cheese (60g)"
+      },
+      "price": 22.0,
+      "sale_price": 11.0,
+      "stock": 11
+    },
     "pending": false
   },
   "73276594": {
