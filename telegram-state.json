@@ -268,13 +268,14 @@
       "discount_percent": 50.0,
       "id": 41397925,
       "image": "https://cdn.breadfast.com/wp-content/uploads/f8339e47460a58ab60845ce4090d44dd3d7e7f2338a6b2b117526a629124bacd",
+      "left": 3,
       "name": {
         "ar": "بريدفاست خبز التورتيلا الحبة الكاملة 5 قطع",
         "en": "Breadfast Whole Wheat Tortilla 5 Pcs"
       },
       "price": 62.0,
       "sale_price": 31.0,
-      "stock": 5
+      "stock": 3
     },
     "pending": false
   },
