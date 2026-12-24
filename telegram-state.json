@@ -1196,14 +1196,14 @@
       "discount_percent": 50.002,
       "id": 79504606,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2ecc18c321c916b4cd0c927d06931002cc2847397ab87ed01be76cd84ef2cc23",
-      "left": 2,
+      "left": 1,
       "name": {
         "ar": "2x بريدفاست ميني كونز - شوكولاتة دارك بلجيكية  (100 جرام)",
         "en": "2x Breadfast Muddy Bites - Belgian Dark Chocolate (100g)"
       },
       "price": 414.1,
       "sale_price": 207.04,
-      "stock": 2
+      "stock": 1
     },
     "pending": false
   }
