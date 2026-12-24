@@ -478,6 +478,36 @@
     },
     "pending": false
   },
+  "56642170": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 56642170,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b3e869336bc815e7d9d28b48d85b3fb1c5be8dc93e66f083d51fc7432ecf2abd",
+      "name": {
+        "ar": "شهد إستربس دجاج (750 جم)",
+        "en": "Shahd Original Chicken Strips (750g)"
+      },
+      "price": 398.5,
+      "reason": "new_discount",
+      "sale_price": 199.25,
+      "stock": 4,
+      "usual": 343.0
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 56642170,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b3e869336bc815e7d9d28b48d85b3fb1c5be8dc93e66f083d51fc7432ecf2abd",
+      "name": {
+        "ar": "شهد إستربس دجاج (750 جم)",
+        "en": "Shahd Original Chicken Strips (750g)"
+      },
+      "price": 398.5,
+      "sale_price": 199.25,
+      "stock": 4,
+      "usual": 343.0
+    },
+    "pending": false
+  },
   "60673187": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
