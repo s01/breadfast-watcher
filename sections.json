@@ -1,5 +1,10 @@
 {
-  "fresh": [],
+  "fresh": [
+    [
+      "grocery",
+      "40% Discount"
+    ]
+  ],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
@@ -10,6 +15,7 @@
       "new_arrivals_1791295811": "New Arrivals",
       "quick_bites_1784557917": "Fresh & Ready",
       "trending_products_1796144327": "Trending",
+      "up_to_40_1795096150": "40% Discount",
       "whiskas__pedigree_1795364511": "Whiskas & Pedigree"
     },
     "restaurants": {
