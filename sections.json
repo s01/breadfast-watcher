@@ -1,10 +1,5 @@
 {
-  "fresh": [
-    [
-      "grocery",
-      "40% Discount"
-    ]
-  ],
+  "fresh": [],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
