@@ -37,6 +37,7 @@
     "pending": false
   },
   "22685622": {
+    "gone_since": "2026-12-25T04:25:45.565725+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22685622,
@@ -51,19 +52,7 @@
       "sale_price": 69.5,
       "stock": 3
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22685622,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/Capture-16.png",
-      "left": 3,
-      "name": {
-        "ar": "(سامينج نودلز كوري دجاج حار 3 اكس (140جم",
-        "en": "Samyang Buldak Hot Chicken Flavour Ramen 3X Spicy (140g)"
-      },
-      "price": 139.0,
-      "sale_price": 69.5,
-      "stock": 3
-    },
+    "observed": null,
     "pending": false
   },
   "22754650": {
