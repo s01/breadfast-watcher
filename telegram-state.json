@@ -1087,6 +1087,7 @@
     "pending": false
   },
   "64032165": {
+    "gone_since": "2026-12-26T00:30:43.829127+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 64032165,
@@ -1100,18 +1101,7 @@
       "sale_price": 202.0,
       "stock": 4
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 64032165,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/0d9bd6f5874b32210cf539be912252f7c6d7447dc9e03f47942c0fee43a18971",
-      "name": {
-        "ar": "مستر هونج صلصة الفلفل الحار بالأناناس (700مل)",
-        "en": "Mr Hung Pineapple Chili Sauce (700ml)"
-      },
-      "price": 404.0,
-      "sale_price": 202.0,
-      "stock": 4
-    },
+    "observed": null,
     "pending": false
   },
   "64499108": {
