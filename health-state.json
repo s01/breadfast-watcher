@@ -1,5 +1,21 @@
 {
-  "failing": {},
+  "failing": {
+    "grocery": {
+      "checks": 1,
+      "error": "Unexpected catalogue HTTP status 463",
+      "since": "2026-12-26T09:00:47.759333+00:00"
+    },
+    "mall": {
+      "checks": 1,
+      "error": "Unexpected catalogue HTTP status 463",
+      "since": "2026-12-26T09:00:47.759333+00:00"
+    },
+    "restaurants": {
+      "checks": 1,
+      "error": "Unexpected catalogue HTTP status 463",
+      "since": "2026-12-26T09:00:47.759333+00:00"
+    }
+  },
   "last_counts": {
     "grocery": 7216,
     "mall": 3345,
@@ -8,14 +24,19 @@
   "last_digest_date": "2026-12-26",
   "last_errors": [
     {
-      "at": "2026-12-26T08:31:08.753467+00:00",
+      "at": "2026-12-26T09:00:47.759333+00:00",
       "catalogue": "grocery",
-      "error": "Breadfast refused this check (403)"
+      "error": "Unexpected catalogue HTTP status 463"
     },
     {
-      "at": "2026-12-26T08:31:08.753467+00:00",
+      "at": "2026-12-26T09:00:47.759333+00:00",
+      "catalogue": "restaurants",
+      "error": "Unexpected catalogue HTTP status 463"
+    },
+    {
+      "at": "2026-12-26T09:00:47.759333+00:00",
       "catalogue": "mall",
-      "error": "Breadfast refused this check (403)"
+      "error": "Unexpected catalogue HTTP status 463"
     }
   ],
   "last_success_at": "2026-12-26T08:58:37.589103+00:00",
