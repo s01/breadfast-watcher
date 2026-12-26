@@ -1,5 +1,6 @@
 {
   "1018974": {
+    "gone_since": "2026-12-26T23:31:59.131373+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 1018974,
@@ -13,18 +14,7 @@
       "sale_price": 13.5,
       "stock": 4
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 1018974,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/6223001510000-spaghetti-1.png",
-      "name": {
-        "ar": "ايطاليانو مكرونة اسباجيتي (400 جرام)",
-        "en": "Italiano Spaghetti Pasta (400g)"
-      },
-      "price": 27.0,
-      "sale_price": 13.5,
-      "stock": 4
-    },
+    "observed": null,
     "pending": false
   },
   "1081612": {
@@ -241,18 +231,7 @@
       "sale_price": 160.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22788392,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/43cb09b39583cee9b5db9cbbf3749157a1274d719567d44bed8bcfb6d2de6e10",
-      "name": {
-        "ar": "كوين باي لورد مقشر للجسم برائحة الرمان (300 مل)",
-        "en": "Queen By Lord Body Sugar Scrub With Pomegranate Scent (300ml)"
-      },
-      "price": 320.0,
-      "sale_price": 160.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "249929": {
@@ -485,6 +464,7 @@
     "pending": false
   },
   "47500494": {
+    "gone_since": "2026-12-26T23:31:59.131373+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 47500494,
@@ -498,21 +478,11 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 47500494,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/db7325befab77125dd4a54ef50718d4f773c01461c4bee94a3d54b6b267beee8",
-      "name": {
-        "ar": "كادبوري ديري ميلك ويفر شوكو رولز 2 فينجرز (22جم)",
-        "en": "Cadbury Dairy Milk Wafer Choco Rolls 2 Fingers (22g)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "48519349": {
+    "gone_since": "2026-12-26T23:31:59.131373+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 48519349,
@@ -526,18 +496,7 @@
       "sale_price": 87.5,
       "stock": 12
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 48519349,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/3d51f391f402d484ba659114ad728e40d3535aa629012cc84e70e639aef01687",
-      "name": {
-        "ar": "ديبسي بيتسي بيكان مكرمل تشيز كيك (85 جم)",
-        "en": "Dipsy Bitsy Caramelised Pecan Cheesecake (85g)"
-      },
-      "price": 175.0,
-      "sale_price": 87.5,
-      "stock": 11
-    },
+    "observed": null,
     "pending": false
   },
   "50902005": {
@@ -1308,6 +1267,7 @@
     "pending": false
   },
   "64032181": {
+    "gone_since": "2026-12-26T23:31:59.131373+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 64032181,
@@ -1321,18 +1281,7 @@
       "sale_price": 213.5,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 64032181,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/138e34ad92344caa93c5f97a5c18e394124f71f425ed76b60ac4a4f948b392f3",
-      "name": {
-        "ar": "بايسري معجون الكاري الأصفر (400جم)",
-        "en": "Bysri Yellow Curry Paste (400gm)"
-      },
-      "price": 427.0,
-      "sale_price": 213.5,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "64499108": {
