@@ -198,13 +198,14 @@
       "discount_percent": 50.0,
       "id": 249930,
       "image": "https://cdn.breadfast.com/wp-content/uploads/38a6422fdb84e6c180ec0cac80faab5e55b9561bc6c4002e480a03ddae8689fc",
+      "left": 2,
       "name": {
         "ar": "المراعي تريتس زبادي بتارت الفراولة ( 105 جم )",
         "en": "Almarai Treats Strawberry Tarte Yogurt (105g)"
       },
       "price": 13.0,
       "sale_price": 6.5,
-      "stock": 4
+      "stock": 2
     },
     "pending": false
   },
