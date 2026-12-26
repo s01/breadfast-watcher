@@ -47,6 +47,7 @@
     "pending": false
   },
   "16873084": {
+    "gone_since": "2026-12-26T23:20:46.141799+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 16873084,
@@ -60,18 +61,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 93.333,
-      "id": 16873084,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/f198c0c42d36b48d31e91fca894f5cbeded71273a2308cfd76da70a7204ce8e6",
-      "name": {
-        "ar": "تودو كب كيك شوكولاتة محشو بكريمة الكاكاو (قطعة)",
-        "en": "Todo Chocolate Cupcake filled With Chocolate (Piece)"
-      },
-      "price": 15.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "17471569": {
@@ -218,6 +208,7 @@
     "pending": false
   },
   "22787868": {
+    "gone_since": "2026-12-26T23:20:46.141799+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22787868,
@@ -231,21 +222,11 @@
       "sale_price": 110.0,
       "stock": 6
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22787868,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2d12a4d3c6d4c22ad576e3b1e4f109db9e1422839ee37284c60d8ae169c4a802",
-      "name": {
-        "ar": "كوين باي لورد لوشن مرطب للجسم  برائحة التوت الأحمر (200 مل)",
-        "en": "Queen By Lord Hydrating Body Lotion With Red Berry Scent (200ml)"
-      },
-      "price": 220.0,
-      "sale_price": 110.0,
-      "stock": 6
-    },
+    "observed": null,
     "pending": false
   },
   "22788392": {
+    "gone_since": "2026-12-26T23:20:46.141799+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22788392,
@@ -264,14 +245,13 @@
       "discount_percent": 50.0,
       "id": 22788392,
       "image": "https://cdn.breadfast.com/wp-content/uploads/43cb09b39583cee9b5db9cbbf3749157a1274d719567d44bed8bcfb6d2de6e10",
-      "left": 1,
       "name": {
         "ar": "كوين باي لورد مقشر للجسم برائحة الرمان (300 مل)",
         "en": "Queen By Lord Body Sugar Scrub With Pomegranate Scent (300ml)"
       },
       "price": 320.0,
       "sale_price": 160.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -342,6 +322,7 @@
     "pending": false
   },
   "279189": {
+    "gone_since": "2026-12-26T23:20:46.141799+00:00",
     "notified": {
       "discount_percent": 65.0,
       "id": 279189,
@@ -355,18 +336,7 @@
       "sale_price": 11.2,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 65.0,
-      "id": 279189,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/bee6bb487479520d3f14088e3a9962dc73e5dd222e690b41d119234ace811a05",
-      "name": {
-        "ar": "ريچينا مكرونة فيوزيللي (400 جرام)",
-        "en": "Regina Fusilli Pasta (400g)"
-      },
-      "price": 32.0,
-      "sale_price": 11.2,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "30816853": {
@@ -406,6 +376,7 @@
     "pending": false
   },
   "36490386": {
+    "gone_since": "2026-12-26T23:20:46.141799+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 36490386,
@@ -419,18 +390,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 36490386,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/14919992bfe0d017325065204ff332b62c2681f8379cd6cb399ccd26e94fdd8a",
-      "name": {
-        "ar": "توك بسكويت ملح اوريجنال 6+2 (30.5 جم)",
-        "en": "Tuc Original Salt Biscuit 6+2 (30.5g)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "38974124": {
@@ -576,7 +536,7 @@
       },
       "price": 175.0,
       "sale_price": 87.5,
-      "stock": 12
+      "stock": 11
     },
     "pending": false
   },
@@ -744,6 +704,7 @@
     "pending": false
   },
   "57489106": {
+    "gone_since": "2026-12-26T23:20:46.141799+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 57489106,
@@ -757,18 +718,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 93.333,
-      "id": 57489106,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/50d30f6428596182189ff5bfcf4f24f73163577f9ca989e84f8926a957f2b510",
-      "name": {
-        "ar": "تودو بومب بكريمة البندق (قطعة)",
-        "en": "Todo Bomb Hazelnut Cream (Piece)"
-      },
-      "price": 15.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "60673187": {
