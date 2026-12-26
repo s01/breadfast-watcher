@@ -485,6 +485,7 @@
     "pending": false
   },
   "47500494": {
+    "gone_since": "2026-12-26T23:45:48.259111+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 47500494,
@@ -498,18 +499,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 47500494,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/db7325befab77125dd4a54ef50718d4f773c01461c4bee94a3d54b6b267beee8",
-      "name": {
-        "ar": "كادبوري ديري ميلك ويفر شوكو رولز 2 فينجرز (22جم)",
-        "en": "Cadbury Dairy Milk Wafer Choco Rolls 2 Fingers (22g)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "48519349": {
