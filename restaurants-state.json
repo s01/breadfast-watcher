@@ -1490,10 +1490,29 @@
     "pending": false
   },
   "2448:66114": {
-    "gone_since": "2026-12-22T23:46:15.174483+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 96,
+      "discount_percent": 50.0,
+      "id": "2448:66114",
+      "image": "https://food-cdn.breadfast.com/1793722449828-e26804e2-49ca-4b06-977f-df7c5c421666.png",
+      "merchant_name": "Akleh",
+      "name": {
+        "ar": "اشتري شاورما دجاج واحصل على واحدة مجانًا",
+        "en": "Buy One Chicken Shawerma and Get One Free"
+      },
+      "previous_price": 170.0,
+      "price": 340.0,
+      "reason": "back_on_sale",
+      "sale_price": 170.0,
+      "stock": 1000,
+      "usual": 192.0
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "delivery_fee": 96,
       "discount_percent": 50.0,
       "id": "2448:66114",
       "image": "https://food-cdn.breadfast.com/1793722449828-e26804e2-49ca-4b06-977f-df7c5c421666.png",
@@ -1503,11 +1522,10 @@
         "en": "Buy One Chicken Shawerma and Get One Free"
       },
       "price": 340.0,
-      "reason": "new_discount",
       "sale_price": 170.0,
-      "stock": 1000
+      "stock": 1000,
+      "usual": 192.0
     },
-    "observed": null,
     "pending": false
   },
   "2515:62110": {
