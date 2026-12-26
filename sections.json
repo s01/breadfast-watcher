@@ -1,10 +1,16 @@
 {
-  "fresh": [],
+  "fresh": [
+    [
+      "grocery",
+      "December Madness"
+    ]
+  ],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
       "coffee_picks_1796145934": "Coffee Picks",
       "deals": "Deals",
+      "december_madness_1797368947": "December Madness",
       "flash_deals_1794919727": "Beauty Deals",
       "glade_1797340701": "Glade",
       "new_arrivals_1791295811": "New Arrivals",

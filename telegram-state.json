@@ -1,4 +1,32 @@
 {
+  "1018974": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 1018974,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/6223001510000-spaghetti-1.png",
+      "name": {
+        "ar": "ايطاليانو مكرونة اسباجيتي (400 جرام)",
+        "en": "Italiano Spaghetti Pasta (400g)"
+      },
+      "price": 27.0,
+      "reason": "new_discount",
+      "sale_price": 13.5,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 1018974,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/6223001510000-spaghetti-1.png",
+      "name": {
+        "ar": "ايطاليانو مكرونة اسباجيتي (400 جرام)",
+        "en": "Italiano Spaghetti Pasta (400g)"
+      },
+      "price": 27.0,
+      "sale_price": 13.5,
+      "stock": 4
+    },
+    "pending": false
+  },
   "1081612": {
     "gone_since": "2026-12-23T01:10:44.036336+00:00",
     "notified": {
@@ -16,6 +44,34 @@
       "stock": 2
     },
     "observed": null,
+    "pending": false
+  },
+  "16873084": {
+    "notified": {
+      "discount_percent": 93.333,
+      "id": 16873084,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f198c0c42d36b48d31e91fca894f5cbeded71273a2308cfd76da70a7204ce8e6",
+      "name": {
+        "ar": "تودو كب كيك شوكولاتة محشو بكريمة الكاكاو (قطعة)",
+        "en": "Todo Chocolate Cupcake filled With Chocolate (Piece)"
+      },
+      "price": 15.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 16873084,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f198c0c42d36b48d31e91fca894f5cbeded71273a2308cfd76da70a7204ce8e6",
+      "name": {
+        "ar": "تودو كب كيك شوكولاتة محشو بكريمة الكاكاو (قطعة)",
+        "en": "Todo Chocolate Cupcake filled With Chocolate (Piece)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "17471569": {
@@ -161,6 +217,64 @@
     "observed": null,
     "pending": false
   },
+  "22787868": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 22787868,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2d12a4d3c6d4c22ad576e3b1e4f109db9e1422839ee37284c60d8ae169c4a802",
+      "name": {
+        "ar": "كوين باي لورد لوشن مرطب للجسم  برائحة التوت الأحمر (200 مل)",
+        "en": "Queen By Lord Hydrating Body Lotion With Red Berry Scent (200ml)"
+      },
+      "price": 220.0,
+      "reason": "new_discount",
+      "sale_price": 110.0,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 22787868,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2d12a4d3c6d4c22ad576e3b1e4f109db9e1422839ee37284c60d8ae169c4a802",
+      "name": {
+        "ar": "كوين باي لورد لوشن مرطب للجسم  برائحة التوت الأحمر (200 مل)",
+        "en": "Queen By Lord Hydrating Body Lotion With Red Berry Scent (200ml)"
+      },
+      "price": 220.0,
+      "sale_price": 110.0,
+      "stock": 6
+    },
+    "pending": false
+  },
+  "22788392": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 22788392,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/43cb09b39583cee9b5db9cbbf3749157a1274d719567d44bed8bcfb6d2de6e10",
+      "left": 1,
+      "name": {
+        "ar": "كوين باي لورد مقشر للجسم برائحة الرمان (300 مل)",
+        "en": "Queen By Lord Body Sugar Scrub With Pomegranate Scent (300ml)"
+      },
+      "price": 320.0,
+      "reason": "new_discount",
+      "sale_price": 160.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 22788392,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/43cb09b39583cee9b5db9cbbf3749157a1274d719567d44bed8bcfb6d2de6e10",
+      "left": 1,
+      "name": {
+        "ar": "كوين باي لورد مقشر للجسم برائحة الرمان (300 مل)",
+        "en": "Queen By Lord Body Sugar Scrub With Pomegranate Scent (300ml)"
+      },
+      "price": 320.0,
+      "sale_price": 160.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "249929": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -227,6 +341,34 @@
     "observed": null,
     "pending": false
   },
+  "279189": {
+    "notified": {
+      "discount_percent": 65.0,
+      "id": 279189,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/bee6bb487479520d3f14088e3a9962dc73e5dd222e690b41d119234ace811a05",
+      "name": {
+        "ar": "ريچينا مكرونة فيوزيللي (400 جرام)",
+        "en": "Regina Fusilli Pasta (400g)"
+      },
+      "price": 32.0,
+      "reason": "new_discount",
+      "sale_price": 11.2,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 65.0,
+      "id": 279189,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/bee6bb487479520d3f14088e3a9962dc73e5dd222e690b41d119234ace811a05",
+      "name": {
+        "ar": "ريچينا مكرونة فيوزيللي (400 جرام)",
+        "en": "Regina Fusilli Pasta (400g)"
+      },
+      "price": 32.0,
+      "sale_price": 11.2,
+      "stock": 1
+    },
+    "pending": false
+  },
   "30816853": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -261,6 +403,34 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "36490386": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 36490386,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/14919992bfe0d017325065204ff332b62c2681f8379cd6cb399ccd26e94fdd8a",
+      "name": {
+        "ar": "توك بسكويت ملح اوريجنال 6+2 (30.5 جم)",
+        "en": "Tuc Original Salt Biscuit 6+2 (30.5g)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 36490386,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/14919992bfe0d017325065204ff332b62c2681f8379cd6cb399ccd26e94fdd8a",
+      "name": {
+        "ar": "توك بسكويت ملح اوريجنال 6+2 (30.5 جم)",
+        "en": "Tuc Original Salt Biscuit 6+2 (30.5g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "38974124": {
@@ -352,6 +522,62 @@
       "stock": 3
     },
     "observed": null,
+    "pending": false
+  },
+  "47500494": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 47500494,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/db7325befab77125dd4a54ef50718d4f773c01461c4bee94a3d54b6b267beee8",
+      "name": {
+        "ar": "كادبوري ديري ميلك ويفر شوكو رولز 2 فينجرز (22جم)",
+        "en": "Cadbury Dairy Milk Wafer Choco Rolls 2 Fingers (22g)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 47500494,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/db7325befab77125dd4a54ef50718d4f773c01461c4bee94a3d54b6b267beee8",
+      "name": {
+        "ar": "كادبوري ديري ميلك ويفر شوكو رولز 2 فينجرز (22جم)",
+        "en": "Cadbury Dairy Milk Wafer Choco Rolls 2 Fingers (22g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "48519349": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 48519349,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3d51f391f402d484ba659114ad728e40d3535aa629012cc84e70e639aef01687",
+      "name": {
+        "ar": "ديبسي بيتسي بيكان مكرمل تشيز كيك (85 جم)",
+        "en": "Dipsy Bitsy Caramelised Pecan Cheesecake (85g)"
+      },
+      "price": 175.0,
+      "reason": "new_discount",
+      "sale_price": 87.5,
+      "stock": 12
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 48519349,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3d51f391f402d484ba659114ad728e40d3535aa629012cc84e70e639aef01687",
+      "name": {
+        "ar": "ديبسي بيتسي بيكان مكرمل تشيز كيك (85 جم)",
+        "en": "Dipsy Bitsy Caramelised Pecan Cheesecake (85g)"
+      },
+      "price": 175.0,
+      "sale_price": 87.5,
+      "stock": 12
+    },
     "pending": false
   },
   "50902005": {
@@ -529,6 +755,34 @@
     },
     "pending": false
   },
+  "57489106": {
+    "notified": {
+      "discount_percent": 93.333,
+      "id": 57489106,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/50d30f6428596182189ff5bfcf4f24f73163577f9ca989e84f8926a957f2b510",
+      "name": {
+        "ar": "تودو بومب بكريمة البندق (قطعة)",
+        "en": "Todo Bomb Hazelnut Cream (Piece)"
+      },
+      "price": 15.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 57489106,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/50d30f6428596182189ff5bfcf4f24f73163577f9ca989e84f8926a957f2b510",
+      "name": {
+        "ar": "تودو بومب بكريمة البندق (قطعة)",
+        "en": "Todo Bomb Hazelnut Cream (Piece)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "60673187": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -575,8 +829,8 @@
         "ar": "سنسوداين فرشاة أسنان مالتي كير متوسطة (1+1 مجاناً)",
         "en": "Sensodyne Multi Care Toothbrush Medium (1+1 Free)"
       },
-      "price": 320.0,
-      "sale_price": 160.0,
+      "price": 288.0,
+      "sale_price": 144.0,
       "stock": 1
     },
     "pending": false
@@ -609,8 +863,8 @@
         "ar": "سنسوداين فرشاة أسنان مالتي كير ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Multi Care Toothbrush Soft (1+1 Free)"
       },
-      "price": 320.0,
-      "sale_price": 160.0,
+      "price": 288.0,
+      "sale_price": 144.0,
       "stock": 2
     },
     "pending": false
@@ -643,8 +897,8 @@
         "ar": "سنسوداين فرشاة أسنان ديب كلين ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Deep Clean Toothbrush Soft (1+1 Free)"
       },
-      "price": 320.0,
-      "sale_price": 160.0,
+      "price": 288.0,
+      "sale_price": 144.0,
       "stock": 1
     },
     "pending": false
@@ -676,8 +930,8 @@
         "ar": "سنسوداين فرشاة أسنان الحماية الكاملة متوسطة (1+1 مجاناً)",
         "en": "Sensodyne Complete Protection Toothbrush Medium (1+1 Free)"
       },
-      "price": 351.0,
-      "sale_price": 175.5,
+      "price": 315.9,
+      "sale_price": 157.95,
       "stock": 2
     },
     "pending": false
@@ -710,8 +964,8 @@
         "ar": "سنسوداين فرشاة أسنان رابيد ريليف ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Rapid Relief Toothbrush Soft (1+1 Free)"
       },
-      "price": 351.0,
-      "sale_price": 175.5,
+      "price": 315.9,
+      "sale_price": 157.95,
       "stock": 3
     },
     "pending": false
@@ -744,8 +998,8 @@
         "ar": "سنسوداين فرشاة أسنان ترميم وحماية ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Repair & Protect Toothbrush Soft (1+1 Free)"
       },
-      "price": 374.5,
-      "sale_price": 187.25,
+      "price": 338.18,
+      "sale_price": 169.09,
       "stock": 3
     },
     "pending": false
@@ -1112,6 +1366,34 @@
       "price": 404.0,
       "sale_price": 202.0,
       "stock": 4
+    },
+    "pending": false
+  },
+  "64032181": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 64032181,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/138e34ad92344caa93c5f97a5c18e394124f71f425ed76b60ac4a4f948b392f3",
+      "name": {
+        "ar": "بايسري معجون الكاري الأصفر (400جم)",
+        "en": "Bysri Yellow Curry Paste (400gm)"
+      },
+      "price": 427.0,
+      "reason": "new_discount",
+      "sale_price": 213.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 64032181,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/138e34ad92344caa93c5f97a5c18e394124f71f425ed76b60ac4a4f948b392f3",
+      "name": {
+        "ar": "بايسري معجون الكاري الأصفر (400جم)",
+        "en": "Bysri Yellow Curry Paste (400gm)"
+      },
+      "price": 427.0,
+      "sale_price": 213.5,
+      "stock": 1
     },
     "pending": false
   },
