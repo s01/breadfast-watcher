@@ -513,6 +513,7 @@
     "pending": false
   },
   "48519349": {
+    "gone_since": "2026-12-26T23:40:45.469692+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 48519349,
@@ -526,18 +527,7 @@
       "sale_price": 87.5,
       "stock": 12
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 48519349,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/3d51f391f402d484ba659114ad728e40d3535aa629012cc84e70e639aef01687",
-      "name": {
-        "ar": "ديبسي بيتسي بيكان مكرمل تشيز كيك (85 جم)",
-        "en": "Dipsy Bitsy Caramelised Pecan Cheesecake (85g)"
-      },
-      "price": 175.0,
-      "sale_price": 87.5,
-      "stock": 10
-    },
+    "observed": null,
     "pending": false
   },
   "50902005": {
