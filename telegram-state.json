@@ -268,18 +268,7 @@
       "sale_price": 9.75,
       "stock": 6
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 176670,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/Capture-1-1.png",
-      "name": {
-        "ar": "نستلة مياه فوارة (240 مل)",
-        "en": "Nestle Sparkling Water (240ml)"
-      },
-      "price": 19.5,
-      "sale_price": 9.75,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "17829167": {
