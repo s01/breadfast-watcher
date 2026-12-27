@@ -662,6 +662,36 @@
     "observed": null,
     "pending": false
   },
+  "34531077": {
+    "notified": {
+      "discount_percent": 50.002,
+      "id": 34531077,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/69f9cf32607ba05b009bde59ef7fc7e52063adefa8afd080e44b11bafabcd621",
+      "left": 1,
+      "name": {
+        "ar": "بريدفاست ميني كونز - شوكولاتة دارك بلجيكية  (100 جرام)",
+        "en": "Breadfast Muddy Bites - Belgian Dark Chocolate (100g)"
+      },
+      "price": 207.05,
+      "reason": "new_discount",
+      "sale_price": 103.52,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.002,
+      "id": 34531077,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/69f9cf32607ba05b009bde59ef7fc7e52063adefa8afd080e44b11bafabcd621",
+      "left": 1,
+      "name": {
+        "ar": "بريدفاست ميني كونز - شوكولاتة دارك بلجيكية  (100 جرام)",
+        "en": "Breadfast Muddy Bites - Belgian Dark Chocolate (100g)"
+      },
+      "price": 207.05,
+      "sale_price": 103.52,
+      "stock": 1
+    },
+    "pending": false
+  },
   "35581965": {
     "notified": {
       "discount_percent": 50.0,
