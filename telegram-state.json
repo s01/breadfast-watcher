@@ -2464,18 +2464,7 @@
       "sale_price": 1.0,
       "stock": 6
     },
-    "observed": {
-      "discount_percent": 93.103,
-      "id": 66415594,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b830ced528bd3b5fb75f558de8957cd5559ca0bbc0248ea3dd590a905c4398dd",
-      "name": {
-        "ar": "(ماجى كفتة ميكس حار (35 جم",
-        "en": "Maggi Kofta Mix Spicy (35gm)"
-      },
-      "price": 14.5,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "66417229": {
@@ -2493,18 +2482,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 93.103,
-      "id": 66417229,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1f49d825ae4127736236fe8053ff24d7bba7f6478390f9020498e73de2c05211",
-      "name": {
-        "ar": "(ماجى حواوشى ميكس حار (35 جم",
-        "en": "Maggi Hawawshi Mix Spicy (35gm)"
-      },
-      "price": 14.5,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "66501165": {
@@ -2739,7 +2717,7 @@
       },
       "price": 390.0,
       "sale_price": 156.0,
-      "stock": 5
+      "stock": 4
     },
     "pending": false
   },
