@@ -462,6 +462,7 @@
     "pending": false
   },
   "36490386": {
+    "gone_since": "2026-12-27T05:20:57.956972+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 36490386,
@@ -479,14 +480,13 @@
       "discount_percent": 90.0,
       "id": 36490386,
       "image": "https://cdn.breadfast.com/wp-content/uploads/14919992bfe0d017325065204ff332b62c2681f8379cd6cb399ccd26e94fdd8a",
-      "left": 1,
       "name": {
         "ar": "توك بسكويت ملح اوريجنال 6+2 (30.5 جم)",
         "en": "Tuc Original Salt Biscuit 6+2 (30.5g)"
       },
       "price": 10.0,
       "sale_price": 1.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
