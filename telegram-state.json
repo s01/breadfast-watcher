@@ -1668,6 +1668,7 @@
     "pending": false
   },
   "56055995": {
+    "gone_since": "2026-12-27T20:06:57.148746+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 56055995,
@@ -1681,18 +1682,7 @@
       "sale_price": 77.5,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 56055995,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/831699527107d40eaa8a1a02f641ec741fc584e984d7d4095d7efd9da365d493",
-      "name": {
-        "ar": "سكرنش شوكولاتة بالحليب البلجيكية خالية من السكر (سادة) (70 جم)",
-        "en": "Scrunch Sugar Free Belgian Milk Chocolate Plain (70g)"
-      },
-      "price": 155.0,
-      "sale_price": 77.5,
-      "stock": 2
-    },
+    "observed": null,
     "pending": false
   },
   "56405920": {
