@@ -46,6 +46,7 @@
     "pending": false
   },
   "1018985": {
+    "gone_since": "2026-12-27T13:55:58.411374+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 1018985,
@@ -63,14 +64,13 @@
       "discount_percent": 60.0,
       "id": 1018985,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2024/01/6223001510826-sperintini.png",
-      "left": 1,
       "name": {
         "ar": "ايطاليانو مكرونة سربنتيني (400 جرام)",
         "en": "Italiano Serpentini Pasta (400g)"
       },
       "price": 27.0,
       "sale_price": 10.8,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -91,6 +91,36 @@
       "stock": 2
     },
     "observed": null,
+    "pending": false
+  },
+  "10947855": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 10947855,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/05/Untitled-1-Recovered-Recovered-35.png",
+      "left": 3,
+      "name": {
+        "ar": "دريم ايس كريم بالشيكولاتة بودر (80 جم)",
+        "en": "Dreem Ice Cream Chocolate Powder (80g)"
+      },
+      "price": 27.0,
+      "reason": "new_discount",
+      "sale_price": 13.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 10947855,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/05/Untitled-1-Recovered-Recovered-35.png",
+      "left": 3,
+      "name": {
+        "ar": "دريم ايس كريم بالشيكولاتة بودر (80 جم)",
+        "en": "Dreem Ice Cream Chocolate Powder (80g)"
+      },
+      "price": 27.0,
+      "sale_price": 13.5,
+      "stock": 1
+    },
     "pending": false
   },
   "1169257": {
@@ -354,6 +384,36 @@
     "observed": null,
     "pending": false
   },
+  "22785064": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 22785064,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/6222001567212.png",
+      "left": 3,
+      "name": {
+        "ar": "لورد شامبو إيفري مان الاستخدام اليومي (400مل)",
+        "en": "Lord Every Man Daily Use Shampoo (400ml)"
+      },
+      "price": 180.0,
+      "reason": "new_discount",
+      "sale_price": 90.0,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 22785064,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/6222001567212.png",
+      "left": 3,
+      "name": {
+        "ar": "لورد شامبو إيفري مان الاستخدام اليومي (400مل)",
+        "en": "Lord Every Man Daily Use Shampoo (400ml)"
+      },
+      "price": 180.0,
+      "sale_price": 90.0,
+      "stock": 3
+    },
+    "pending": false
+  },
   "22787868": {
     "gone_since": "2026-12-26T23:20:46.141799+00:00",
     "notified": {
@@ -370,6 +430,34 @@
       "stock": 6
     },
     "observed": null,
+    "pending": false
+  },
+  "22788073": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 22788073,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9f1eff9160130176714d624a5ed23ce452dd2b419d0b1ee16bd927de7a4b862f",
+      "name": {
+        "ar": "كوين باي لورد لوشن مرطب للجسم برائحة الفانيليا وجوز الهند (200 مل)",
+        "en": "Queen By Lord Hydrating Body Lotion With Vanilla Coconut Scent (200ml)"
+      },
+      "price": 220.0,
+      "reason": "new_discount",
+      "sale_price": 110.0,
+      "stock": 5
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 22788073,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9f1eff9160130176714d624a5ed23ce452dd2b419d0b1ee16bd927de7a4b862f",
+      "name": {
+        "ar": "كوين باي لورد لوشن مرطب للجسم برائحة الفانيليا وجوز الهند (200 مل)",
+        "en": "Queen By Lord Hydrating Body Lotion With Vanilla Coconut Scent (200ml)"
+      },
+      "price": 220.0,
+      "sale_price": 110.0,
+      "stock": 5
+    },
     "pending": false
   },
   "22788197": {
@@ -487,6 +575,36 @@
     "observed": null,
     "pending": false
   },
+  "27106625": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 27106625,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Queen-By-Lord-Foam-1000X10006222001567021.png",
+      "left": 2,
+      "name": {
+        "ar": "كوين باي لورد كريم الحلاقة للسيدات (200مل)",
+        "en": "Queen By Lord New Shaving Foam For Women (200ml)"
+      },
+      "price": 285.0,
+      "reason": "new_discount",
+      "sale_price": 142.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 27106625,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Queen-By-Lord-Foam-1000X10006222001567021.png",
+      "left": 2,
+      "name": {
+        "ar": "كوين باي لورد كريم الحلاقة للسيدات (200مل)",
+        "en": "Queen By Lord New Shaving Foam For Women (200ml)"
+      },
+      "price": 285.0,
+      "sale_price": 142.5,
+      "stock": 2
+    },
+    "pending": false
+  },
   "279189": {
     "gone_since": "2026-12-26T23:20:46.141799+00:00",
     "notified": {
@@ -523,6 +641,36 @@
     "observed": null,
     "pending": false
   },
+  "31706103": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 31706103,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e6996b7903033ccb0a6b8edb56c56798efce18391439ddde3eb7200d61e9ed95",
+      "left": 1,
+      "name": {
+        "ar": "كوين من لورد – مجموعة الجمال المطلقة",
+        "en": "Queen By Lord - Ultimate Beauty Kit"
+      },
+      "price": 1392.0,
+      "reason": "new_discount",
+      "sale_price": 696.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 31706103,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e6996b7903033ccb0a6b8edb56c56798efce18391439ddde3eb7200d61e9ed95",
+      "left": 1,
+      "name": {
+        "ar": "كوين من لورد – مجموعة الجمال المطلقة",
+        "en": "Queen By Lord - Ultimate Beauty Kit"
+      },
+      "price": 1392.0,
+      "sale_price": 696.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "3367277": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -557,6 +705,62 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "339257": {
+    "notified": {
+      "discount_percent": 55.004,
+      "id": 339257,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-1-1.png",
+      "name": {
+        "ar": "الضحى برغل ناعم (500 جرام)",
+        "en": "Al Doha Bulgur (Burghol-Grit) (500g)"
+      },
+      "price": 70.25,
+      "reason": "new_discount",
+      "sale_price": 31.61,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 55.004,
+      "id": 339257,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-1-1.png",
+      "name": {
+        "ar": "الضحى برغل ناعم (500 جرام)",
+        "en": "Al Doha Bulgur (Burghol-Grit) (500g)"
+      },
+      "price": 70.25,
+      "sale_price": 31.61,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "35581965": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 35581965,
+      "image": "https://i.ibb.co/7NWM4cFT/4.jpg",
+      "name": {
+        "ar": "كوين باي لورد كريم واقي شمس للوجه والجسم (SPF 50)",
+        "en": "Queen by Lord Face & Body Sunscreen Cream (SPF 50)"
+      },
+      "price": 300.0,
+      "reason": "new_discount",
+      "sale_price": 150.0,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 35581965,
+      "image": "https://i.ibb.co/7NWM4cFT/4.jpg",
+      "name": {
+        "ar": "كوين باي لورد كريم واقي شمس للوجه والجسم (SPF 50)",
+        "en": "Queen by Lord Face & Body Sunscreen Cream (SPF 50)"
+      },
+      "price": 300.0,
+      "sale_price": 150.0,
+      "stock": 4
+    },
     "pending": false
   },
   "36490386": {
@@ -1114,6 +1318,7 @@
       "discount_percent": 93.333,
       "id": 57489106,
       "image": "https://cdn.breadfast.com/wp-content/uploads/50d30f6428596182189ff5bfcf4f24f73163577f9ca989e84f8926a957f2b510",
+      "left": 3,
       "name": {
         "ar": "تودو بومب بكريمة البندق (قطعة)",
         "en": "Todo Bomb Hazelnut Cream (Piece)"
@@ -1664,6 +1869,34 @@
     },
     "pending": false
   },
+  "61647505": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 61647505,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/de3990ea97154f0c4f2550a96dcc2a7a5aba34242b5a7dfc11910f7cd20a3fba",
+      "name": {
+        "ar": "لامبادا كرواسان بحشوة الشوكولاتة والبندق  قطعة(50g)",
+        "en": "Lambada Croissant Mix Chocolate & Hazelnut 1 Pc (50g)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 61647505,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/de3990ea97154f0c4f2550a96dcc2a7a5aba34242b5a7dfc11910f7cd20a3fba",
+      "name": {
+        "ar": "لامبادا كرواسان بحشوة الشوكولاتة والبندق  قطعة(50g)",
+        "en": "Lambada Croissant Mix Chocolate & Hazelnut 1 Pc (50g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "61717740": {
     "gone_since": "2026-12-23T21:45:44.987213+00:00",
     "notified": {
@@ -1707,6 +1940,34 @@
       "price": 189.0,
       "sale_price": 94.5,
       "stock": 4
+    },
+    "pending": false
+  },
+  "62439337": {
+    "notified": {
+      "discount_percent": 80.0,
+      "id": 62439337,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9eb34e63f6d7afb041fb41ce7218e6c1af959c45cd35a676f5b9e935f77e17f6",
+      "name": {
+        "ar": "اولكر بسكويت شاى36 جم",
+        "en": "Ulker Tea Biscuits (36g)"
+      },
+      "price": 5.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 80.0,
+      "id": 62439337,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9eb34e63f6d7afb041fb41ce7218e6c1af959c45cd35a676f5b9e935f77e17f6",
+      "name": {
+        "ar": "اولكر بسكويت شاى36 جم",
+        "en": "Ulker Tea Biscuits (36g)"
+      },
+      "price": 5.0,
+      "sale_price": 1.0,
+      "stock": 1
     },
     "pending": false
   },
@@ -2014,6 +2275,34 @@
       "stock": 2
     },
     "observed": null,
+    "pending": false
+  },
+  "903216": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 903216,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1374feca2424fa5fa619a7add68f2290a96f3ef41f8357ff59348a62fd923417",
+      "name": {
+        "ar": "تشكلتس لبان بنكهة الفراولة (10 قطعة)",
+        "en": "Chiclets Gum With Strawberry (10 Pcs)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 903216,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1374feca2424fa5fa619a7add68f2290a96f3ef41f8357ff59348a62fd923417",
+      "name": {
+        "ar": "تشكلتس لبان بنكهة الفراولة (10 قطعة)",
+        "en": "Chiclets Gum With Strawberry (10 Pcs)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   }
 }
