@@ -110,6 +110,7 @@
     "pending": false
   },
   "12407870": {
+    "gone_since": "2026-12-27T16:02:10.688525+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 12407870,
@@ -133,7 +134,7 @@
       },
       "price": 309.0,
       "sale_price": 154.5,
-      "stock": 4
+      "stock": 0
     },
     "pending": false
   },
@@ -173,8 +174,35 @@
     "observed": null,
     "pending": false
   },
+  "1413189": {
+    "notified": {
+      "discount_percent": 50.004,
+      "id": 1413189,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/smoked-turkey.png",
+      "name": {
+        "ar": "ريتش صدور رومي مدخن (250 جرام)",
+        "en": "Rich Smoked Turkey Breast (250g)"
+      },
+      "price": 113.25,
+      "reason": "new_discount",
+      "sale_price": 56.62,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.004,
+      "id": 1413189,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/smoked-turkey.png",
+      "name": {
+        "ar": "ريتش صدور رومي مدخن (250 جرام)",
+        "en": "Rich Smoked Turkey Breast (250g)"
+      },
+      "price": 113.25,
+      "sale_price": 56.62,
+      "stock": 11
+    },
+    "pending": false
+  },
   "14775706": {
-    "gone_since": "2026-12-27T10:15:48.024329+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 14775706,
@@ -188,7 +216,46 @@
       "sale_price": 66.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 14775706,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Capture-37.png",
+      "name": {
+        "ar": "(ناتورستا مستردة (266 جم",
+        "en": "Naturesta Mustard Yellow (266g)"
+      },
+      "price": 132.0,
+      "sale_price": 66.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "15004578": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 15004578,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/STRIPS-SPICY-1.png",
+      "name": {
+        "ar": "تمري مجمد ستربس حار (1 كجم)",
+        "en": "Temry Chicken Strips Spicy (1Kg)"
+      },
+      "price": 327.0,
+      "reason": "new_discount",
+      "sale_price": 163.5,
+      "stock": 4
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 15004578,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/STRIPS-SPICY-1.png",
+      "name": {
+        "ar": "تمري مجمد ستربس حار (1 كجم)",
+        "en": "Temry Chicken Strips Spicy (1Kg)"
+      },
+      "price": 327.0,
+      "sale_price": 163.5,
+      "stock": 4
+    },
     "pending": false
   },
   "16873084": {
@@ -227,7 +294,36 @@
     "observed": null,
     "pending": false
   },
+  "17829167": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 17829167,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/Juhayna_6X1_FC-EN-1-1.png",
+      "name": {
+        "ar": "جهينة كرتون  كامل الدسم عرض 6 عبوات وفر 10 جنية (1 لتر)",
+        "en": "Juhayna Full Cream Milk Multipack Pack Of 6 Save 10LE (1L)"
+      },
+      "price": 342.0,
+      "reason": "new_discount",
+      "sale_price": 171.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 17829167,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/Juhayna_6X1_FC-EN-1-1.png",
+      "name": {
+        "ar": "جهينة كرتون  كامل الدسم عرض 6 عبوات وفر 10 جنية (1 لتر)",
+        "en": "Juhayna Full Cream Milk Multipack Pack Of 6 Save 10LE (1L)"
+      },
+      "price": 342.0,
+      "sale_price": 171.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "18616046": {
+    "gone_since": "2026-12-27T16:02:10.688525+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 18616046,
@@ -241,17 +337,34 @@
       "sale_price": 41.0,
       "stock": 6
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 18616046,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/03/WhatsApp-Image-2024-03-13-at-15.44.19_f25560c3-1.png",
+    "observed": null,
+    "pending": false
+  },
+  "1907861": {
+    "notified": {
+      "discount_percent": 50.007,
+      "id": 1907861,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/pommes-frites-1.png",
       "name": {
-        "ar": "دولفين تونة قطعة واحدة (200 جم)",
-        "en": "Dolphin Tuna Solid (200g)"
+        "ar": "فارم فريتس بوم فريت (1 كيلو)",
+        "en": "Farm Frites Pomme Frites (1Kg)"
       },
-      "price": 82.0,
-      "sale_price": 41.0,
-      "stock": 6
+      "price": 74.81,
+      "reason": "new_discount",
+      "sale_price": 37.4,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.007,
+      "id": 1907861,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/pommes-frites-1.png",
+      "name": {
+        "ar": "فارم فريتس بوم فريت (1 كيلو)",
+        "en": "Farm Frites Pomme Frites (1Kg)"
+      },
+      "price": 74.81,
+      "sale_price": 37.4,
+      "stock": 11
     },
     "pending": false
   },
@@ -271,6 +384,34 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "21505846": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 21505846,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/06/TK-125g.png",
+      "name": {
+        "ar": "هاينز كاتشب (125 جم)",
+        "en": "Heinz Ketchup (125g)"
+      },
+      "price": 25.0,
+      "reason": "new_discount",
+      "sale_price": 12.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 21505846,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/06/TK-125g.png",
+      "name": {
+        "ar": "هاينز كاتشب (125 جم)",
+        "en": "Heinz Ketchup (125g)"
+      },
+      "price": 25.0,
+      "sale_price": 12.5,
+      "stock": 1
+    },
     "pending": false
   },
   "22685622": {
@@ -568,6 +709,64 @@
     "observed": null,
     "pending": false
   },
+  "26552336": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 26552336,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Oxi-LS-81-Kg-Spring-6223002555826.png",
+      "name": {
+        "ar": "أوكسي مسحوق غسيل للغسالات الأوتوماتيك نسيم الربيع 8+1 كيلو هدية (9كجم)",
+        "en": "Oxi Automatic Powder Detergent Spring Breeze 8kg+1kg Free (9kg)"
+      },
+      "price": 608.0,
+      "reason": "new_discount",
+      "sale_price": 304.0,
+      "stock": 7
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 26552336,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Oxi-LS-81-Kg-Spring-6223002555826.png",
+      "name": {
+        "ar": "أوكسي مسحوق غسيل للغسالات الأوتوماتيك نسيم الربيع 8+1 كيلو هدية (9كجم)",
+        "en": "Oxi Automatic Powder Detergent Spring Breeze 8kg+1kg Free (9kg)"
+      },
+      "price": 608.0,
+      "sale_price": 304.0,
+      "stock": 7
+    },
+    "pending": false
+  },
+  "27101596": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 27101596,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Lord-New-Shaving-Foam-1000X10006222001567038.png",
+      "left": 2,
+      "name": {
+        "ar": "لورد فوم الحلاقة الجديد للرجال (200 مل)",
+        "en": "Lord New Shaving Foam For Men (200ml)"
+      },
+      "price": 160.0,
+      "reason": "new_discount",
+      "sale_price": 80.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 27101596,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Lord-New-Shaving-Foam-1000X10006222001567038.png",
+      "left": 2,
+      "name": {
+        "ar": "لورد فوم الحلاقة الجديد للرجال (200 مل)",
+        "en": "Lord New Shaving Foam For Men (200ml)"
+      },
+      "price": 160.0,
+      "sale_price": 80.0,
+      "stock": 2
+    },
+    "pending": false
+  },
   "27106625": {
     "gone_since": "2026-12-27T15:41:46.717087+00:00",
     "notified": {
@@ -588,7 +787,6 @@
     "pending": false
   },
   "279189": {
-    "gone_since": "2026-12-26T23:20:46.141799+00:00",
     "notified": {
       "discount_percent": 65.0,
       "id": 279189,
@@ -602,7 +800,47 @@
       "sale_price": 11.2,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 65.0,
+      "id": 279189,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/bee6bb487479520d3f14088e3a9962dc73e5dd222e690b41d119234ace811a05",
+      "left": 1,
+      "name": {
+        "ar": "ريچينا مكرونة فيوزيللي (400 جرام)",
+        "en": "Regina Fusilli Pasta (400g)"
+      },
+      "price": 32.0,
+      "sale_price": 11.2,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "2992763": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 2992763,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-32.png",
+      "name": {
+        "ar": "صن شاين تونة قطعة واحدة سهلة الفتح (200 جرام)",
+        "en": "Sunshine Solid Tuna-Easy Open (200g)"
+      },
+      "price": 82.0,
+      "reason": "new_discount",
+      "sale_price": 41.0,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 2992763,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-32.png",
+      "name": {
+        "ar": "صن شاين تونة قطعة واحدة سهلة الفتح (200 جرام)",
+        "en": "Sunshine Solid Tuna-Easy Open (200g)"
+      },
+      "price": 82.0,
+      "sale_price": 41.0,
+      "stock": 6
+    },
     "pending": false
   },
   "30816853": {
@@ -754,6 +992,34 @@
     },
     "pending": false
   },
+  "35476810": {
+    "notified": {
+      "discount_percent": 60.0,
+      "id": 35476810,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0e1cba545285733356d2824b43112a59bdf136379755f3e5f953ec3d328ad594",
+      "name": {
+        "ar": "فريش فارم بسطرمه بقري فاكيوم (200 جم)",
+        "en": "Fresh Farm Beef Pastrami Vacuum (200 gm)"
+      },
+      "price": 185.0,
+      "reason": "new_discount",
+      "sale_price": 74.0,
+      "stock": 12
+    },
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 35476810,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0e1cba545285733356d2824b43112a59bdf136379755f3e5f953ec3d328ad594",
+      "name": {
+        "ar": "فريش فارم بسطرمه بقري فاكيوم (200 جم)",
+        "en": "Fresh Farm Beef Pastrami Vacuum (200 gm)"
+      },
+      "price": 185.0,
+      "sale_price": 74.0,
+      "stock": 12
+    },
+    "pending": false
+  },
   "35581965": {
     "gone_since": "2026-12-27T15:41:46.717087+00:00",
     "notified": {
@@ -808,6 +1074,34 @@
     "observed": null,
     "pending": false
   },
+  "39305083": {
+    "notified": {
+      "discount_percent": 90.698,
+      "id": 39305083,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e00cc32a8fa2bc2e360c17fe520be28a8bac88598df18328f185a7ac79f494dd",
+      "name": {
+        "ar": "ماكفيتيز جوي كريم تشيز كيك بالتوت 6 قطع (42غ)",
+        "en": "Mcvitie's Joy Berry Cheesecake Cream 6Pcs (42g)"
+      },
+      "price": 10.75,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 90.698,
+      "id": 39305083,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e00cc32a8fa2bc2e360c17fe520be28a8bac88598df18328f185a7ac79f494dd",
+      "name": {
+        "ar": "ماكفيتيز جوي كريم تشيز كيك بالتوت 6 قطع (42غ)",
+        "en": "Mcvitie's Joy Berry Cheesecake Cream 6Pcs (42g)"
+      },
+      "price": 10.75,
+      "sale_price": 1.0,
+      "stock": 11
+    },
+    "pending": false
+  },
   "41397925": {
     "gone_since": "2026-12-24T12:00:45.131454+00:00",
     "notified": {
@@ -844,6 +1138,34 @@
     "observed": null,
     "pending": false
   },
+  "41684382": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 41684382,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/8ecb087ea046080ef19821d92cf5d2a10abc461a6c471b6b70f82c0cc8401ed0",
+      "name": {
+        "ar": "المراعي حليب كامل الدسم عرض 4 عبوات وفر 25 (1.5 لتر)",
+        "en": "Almarai Milk FF 4 Bundle Save 25 (1.5L)"
+      },
+      "price": 328.0,
+      "reason": "new_discount",
+      "sale_price": 164.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 41684382,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/8ecb087ea046080ef19821d92cf5d2a10abc461a6c471b6b70f82c0cc8401ed0",
+      "name": {
+        "ar": "المراعي حليب كامل الدسم عرض 4 عبوات وفر 25 (1.5 لتر)",
+        "en": "Almarai Milk FF 4 Bundle Save 25 (1.5L)"
+      },
+      "price": 328.0,
+      "sale_price": 164.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "42353493": {
     "gone_since": "2026-12-27T11:15:48.463838+00:00",
     "notified": {
@@ -863,7 +1185,6 @@
     "pending": false
   },
   "43344747": {
-    "gone_since": "2026-12-27T06:05:48.059923+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 43344747,
@@ -877,7 +1198,47 @@
       "sale_price": 10.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 43344747,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/af00323f14e93baacc1934b90b7175e5ae6e17bea05cc43394c351a7562e8428",
+      "left": 2,
+      "name": {
+        "ar": "ترايدنت علكة بالبطيخ خالية من السكر (7 قطع)",
+        "en": "Trident Watermelon Sugar Free Chewing Gum (7 Pcs)"
+      },
+      "price": 20.0,
+      "sale_price": 10.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "43344748": {
+    "notified": {
+      "discount_percent": 93.333,
+      "id": 43344748,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a128163a7286c2214ccc225604c23991ce6e846f21a14f2f863680708168591d",
+      "name": {
+        "ar": "كلورتس علكة بنكهة القرفة والنعناع (12 قطعة)",
+        "en": "Clorets Cinnamint Chewing Gum (12 Pcs)"
+      },
+      "price": 15.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 43344748,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a128163a7286c2214ccc225604c23991ce6e846f21a14f2f863680708168591d",
+      "name": {
+        "ar": "كلورتس علكة بنكهة القرفة والنعناع (12 قطعة)",
+        "en": "Clorets Cinnamint Chewing Gum (12 Pcs)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 11
+    },
     "pending": false
   },
   "44656865": {
@@ -896,6 +1257,64 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "446931": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 446931,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/1584620646_498_45423_21-removebg-preview.png",
+      "name": {
+        "ar": "جهينه زبادي يوناني 2% نصف دسم (180 جرام)",
+        "en": "Juhayna Greek Yogurt 2% Fat Half (180g)"
+      },
+      "price": 45.0,
+      "reason": "new_discount",
+      "sale_price": 22.5,
+      "stock": 11,
+      "usual": 43.25
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 446931,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/1584620646_498_45423_21-removebg-preview.png",
+      "name": {
+        "ar": "جهينه زبادي يوناني 2% نصف دسم (180 جرام)",
+        "en": "Juhayna Greek Yogurt 2% Fat Half (180g)"
+      },
+      "price": 45.0,
+      "sale_price": 22.5,
+      "stock": 11,
+      "usual": 43.25
+    },
+    "pending": false
+  },
+  "446933": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 446933,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/8d55b6422e25eaca1fce9614ae29910058aca488bca4d3d3ff812e07ee84484a",
+      "name": {
+        "ar": "جهينه زبادي يوناني 0.2% خالي الدسم (180 جرام)",
+        "en": "Juhayna Greek Yogurt 0.2% Fat Free (180g)"
+      },
+      "price": 45.0,
+      "reason": "new_discount",
+      "sale_price": 22.5,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 446933,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/8d55b6422e25eaca1fce9614ae29910058aca488bca4d3d3ff812e07ee84484a",
+      "name": {
+        "ar": "جهينه زبادي يوناني 0.2% خالي الدسم (180 جرام)",
+        "en": "Juhayna Greek Yogurt 0.2% Fat Free (180g)"
+      },
+      "price": 45.0,
+      "sale_price": 22.5,
+      "stock": 11
+    },
     "pending": false
   },
   "44790480": {
@@ -1024,6 +1443,34 @@
       "stock": 12
     },
     "observed": null,
+    "pending": false
+  },
+  "5041247": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 5041247,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3964ab4477af34e6975ad806248c0bb9d8e4e344f59cc0bd59ecffadcdf60475",
+      "name": {
+        "ar": "الرشيدى الميزان عسل اسود بلاستيك (320 جم)",
+        "en": "El Rashidi El Mizan Molasses (320g)"
+      },
+      "price": 31.5,
+      "reason": "new_discount",
+      "sale_price": 15.75,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 5041247,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3964ab4477af34e6975ad806248c0bb9d8e4e344f59cc0bd59ecffadcdf60475",
+      "name": {
+        "ar": "الرشيدى الميزان عسل اسود بلاستيك (320 جم)",
+        "en": "El Rashidi El Mizan Molasses (320g)"
+      },
+      "price": 31.5,
+      "sale_price": 15.75,
+      "stock": 1
+    },
     "pending": false
   },
   "50902005": {
@@ -1289,7 +1736,6 @@
     "pending": false
   },
   "53720302": {
-    "gone_since": "2026-12-27T10:10:58.181586+00:00",
     "notified": {
       "discount_percent": 90.909,
       "id": 53720302,
@@ -1303,11 +1749,21 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.909,
+      "id": 53720302,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d8fe04abdb21962a158d120622ec5c159b1caf540e0658c5a7b4b55640272fa5",
+      "name": {
+        "ar": "مكفيتز بسكويت جولدن أوت ميني (60جم)",
+        "en": "Mcvities Biscuits Golden Oat Minis (60g)"
+      },
+      "price": 11.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "54440390": {
-    "gone_since": "2026-12-27T10:10:58.181586+00:00",
     "notified": {
       "discount_percent": 94.444,
       "id": 54440390,
@@ -1321,7 +1777,46 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 94.444,
+      "id": 54440390,
+      "image": "https://i.ibb.co/nMtsHZWQ/Whats-App-Image-2026-03-08-at-12-18-50-PM.jpg",
+      "name": {
+        "ar": "ريتش بيك بقسماط كريسبي (150 جم)",
+        "en": "Rich Bake Crispy Bread Crumbs (150gm)"
+      },
+      "price": 18.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "56405920": {
+    "notified": {
+      "discount_percent": 70.0,
+      "id": 56405920,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4daaca6bd557039207ec01fa8adb34fea34714763f55235160435fad737afd6d",
+      "name": {
+        "ar": "ديبسي بيتسي شيري في شيكولاته خاليه من السكر",
+        "en": "Dipsy Bitsy Cherries Dipped in Sugar Free Chocolate"
+      },
+      "price": 186.0,
+      "reason": "new_discount",
+      "sale_price": 55.8,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 70.0,
+      "id": 56405920,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4daaca6bd557039207ec01fa8adb34fea34714763f55235160435fad737afd6d",
+      "name": {
+        "ar": "ديبسي بيتسي شيري في شيكولاته خاليه من السكر",
+        "en": "Dipsy Bitsy Cherries Dipped in Sugar Free Chocolate"
+      },
+      "price": 186.0,
+      "sale_price": 55.8,
+      "stock": 11
+    },
     "pending": false
   },
   "56593081": {
@@ -1394,7 +1889,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 57489106,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/50d30f6428596182189ff5bfcf4f24f73163577f9ca989e84f8926a957f2b510",
+      "name": {
+        "ar": "تودو بومب بكريمة البندق (قطعة)",
+        "en": "Todo Bomb Hazelnut Cream (Piece)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 0
+    },
     "pending": false
   },
   "60673187": {
@@ -2073,6 +2579,62 @@
     "observed": null,
     "pending": false
   },
+  "64116166": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 64116166,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c1fc615e2b800b3fa457aaed75d32820122ceafa0746accb4428349d7b6a9040",
+      "name": {
+        "ar": "هاي برو جريك زبادي فراولة (200 جم)",
+        "en": "HIPRO Greek Strawberry Yogurt (200g)"
+      },
+      "price": 50.0,
+      "reason": "new_discount",
+      "sale_price": 25.0,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 64116166,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c1fc615e2b800b3fa457aaed75d32820122ceafa0746accb4428349d7b6a9040",
+      "name": {
+        "ar": "هاي برو جريك زبادي فراولة (200 جم)",
+        "en": "HIPRO Greek Strawberry Yogurt (200g)"
+      },
+      "price": 50.0,
+      "sale_price": 25.0,
+      "stock": 6
+    },
+    "pending": false
+  },
+  "64455230": {
+    "notified": {
+      "discount_percent": 70.0,
+      "id": 64455230,
+      "image": "https://i.ibb.co/FqgXCGZ9/White.png",
+      "name": {
+        "ar": "داريا ذرة حلوة (425 جم)",
+        "en": "Daria Sweet Corn (425gm)"
+      },
+      "price": 122.5,
+      "reason": "new_discount",
+      "sale_price": 36.75,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 70.0,
+      "id": 64455230,
+      "image": "https://i.ibb.co/FqgXCGZ9/White.png",
+      "name": {
+        "ar": "داريا ذرة حلوة (425 جم)",
+        "en": "Daria Sweet Corn (425gm)"
+      },
+      "price": 122.5,
+      "sale_price": 36.75,
+      "stock": 1
+    },
+    "pending": false
+  },
   "64499108": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -2091,8 +2653,35 @@
     "observed": null,
     "pending": false
   },
+  "66415594": {
+    "notified": {
+      "discount_percent": 93.103,
+      "id": 66415594,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b830ced528bd3b5fb75f558de8957cd5559ca0bbc0248ea3dd590a905c4398dd",
+      "name": {
+        "ar": "(ماجى كفتة ميكس حار (35 جم",
+        "en": "Maggi Kofta Mix Spicy (35gm)"
+      },
+      "price": 14.5,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 93.103,
+      "id": 66415594,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b830ced528bd3b5fb75f558de8957cd5559ca0bbc0248ea3dd590a905c4398dd",
+      "name": {
+        "ar": "(ماجى كفتة ميكس حار (35 جم",
+        "en": "Maggi Kofta Mix Spicy (35gm)"
+      },
+      "price": 14.5,
+      "sale_price": 1.0,
+      "stock": 6
+    },
+    "pending": false
+  },
   "66417229": {
-    "gone_since": "2026-12-27T05:17:01.164034+00:00",
     "notified": {
       "discount_percent": 93.103,
       "id": 66417229,
@@ -2106,7 +2695,19 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.103,
+      "id": 66417229,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1f49d825ae4127736236fe8053ff24d7bba7f6478390f9020498e73de2c05211",
+      "left": 2,
+      "name": {
+        "ar": "(ماجى حواوشى ميكس حار (35 جم",
+        "en": "Maggi Hawawshi Mix Spicy (35gm)"
+      },
+      "price": 14.5,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "66501165": {
@@ -2262,7 +2863,6 @@
     "pending": false
   },
   "78034352": {
-    "gone_since": "2026-12-27T05:10:44.452065+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 78034352,
@@ -2276,7 +2876,18 @@
       "sale_price": 33.5,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 78034352,
+      "image": "https://i.ibb.co/Cpf30H0W/white-backgroumd.jpg",
+      "name": {
+        "ar": "الضحي لسان العصفور (١كيلو)",
+        "en": "Al Doha Ozro (1Kg)"
+      },
+      "price": 67.0,
+      "sale_price": 33.5,
+      "stock": 1
+    },
     "pending": false
   },
   "79503610": {
@@ -2356,6 +2967,64 @@
     },
     "pending": false
   },
+  "816935": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 816935,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ea7908a7a601669ab06c9d1b228aacaac51e7a7e79fa760d3221421b11a1746c",
+      "name": {
+        "ar": "كريستال زيت عباد الشمس (1.6 لتر)",
+        "en": "Crystal Sunflower Oil (1.6L)"
+      },
+      "price": 196.0,
+      "reason": "new_discount",
+      "sale_price": 98.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 816935,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ea7908a7a601669ab06c9d1b228aacaac51e7a7e79fa760d3221421b11a1746c",
+      "name": {
+        "ar": "كريستال زيت عباد الشمس (1.6 لتر)",
+        "en": "Crystal Sunflower Oil (1.6L)"
+      },
+      "price": 196.0,
+      "sale_price": 98.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "836311": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 836311,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/10/Oxi-Gel-LS-Lavender-3Kg-6223006120396.png",
+      "left": 1,
+      "name": {
+        "ar": "اوكسي جيل منظف للملابس للغسالات الاوتوماتيك لافاندر (3 لتر)",
+        "en": "Oxi Gel Automatic Wash Detergent Lavender (3L)"
+      },
+      "price": 282.0,
+      "reason": "new_discount",
+      "sale_price": 141.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 836311,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/10/Oxi-Gel-LS-Lavender-3Kg-6223006120396.png",
+      "left": 1,
+      "name": {
+        "ar": "اوكسي جيل منظف للملابس للغسالات الاوتوماتيك لافاندر (3 لتر)",
+        "en": "Oxi Gel Automatic Wash Detergent Lavender (3L)"
+      },
+      "price": 282.0,
+      "sale_price": 141.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "903216": {
     "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
@@ -2372,6 +3041,64 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "938596": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 938596,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/05/6221143093399-1.png",
+      "name": {
+        "ar": "برسيل جيل للغسالات الاوتوماتيك اوريجينال (3.9 لتر)",
+        "en": "Persil Deep Clean Plus Automatic Liquid Laundry Detergent (3.9L)"
+      },
+      "price": 348.0,
+      "reason": "new_discount",
+      "sale_price": 174.0,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 938596,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/05/6221143093399-1.png",
+      "name": {
+        "ar": "برسيل جيل للغسالات الاوتوماتيك اوريجينال (3.9 لتر)",
+        "en": "Persil Deep Clean Plus Automatic Liquid Laundry Detergent (3.9L)"
+      },
+      "price": 348.0,
+      "sale_price": 174.0,
+      "stock": 6
+    },
+    "pending": false
+  },
+  "988257": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 988257,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/fd58a9b32a9acbd8614eb697a8b3a26f317bbad5b015e7e9ff611f462c4e7dc1",
+      "left": 1,
+      "name": {
+        "ar": "نسكافيه كلاسيك باوتش (200 جرام)",
+        "en": "Nescafe Classic Coffee Pouch (200g)"
+      },
+      "price": 300.0,
+      "reason": "new_discount",
+      "sale_price": 150.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 988257,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/fd58a9b32a9acbd8614eb697a8b3a26f317bbad5b015e7e9ff611f462c4e7dc1",
+      "left": 1,
+      "name": {
+        "ar": "نسكافيه كلاسيك باوتش (200 جرام)",
+        "en": "Nescafe Classic Coffee Pouch (200g)"
+      },
+      "price": 300.0,
+      "sale_price": 150.0,
+      "stock": 1
+    },
     "pending": false
   }
 }
