@@ -887,14 +887,14 @@
       "discount_percent": 50.0,
       "id": 34531076,
       "image": "https://cdn.breadfast.com/wp-content/uploads/d4f0ffa864dd91ff4450fffc5306b7b3779357e70ef1d765c7054c77a54eec26",
-      "left": 3,
+      "left": 1,
       "name": {
         "ar": "بريدفاست ميني كونز - شوكولاتة بلجيكية ميلك (100 جرام)",
         "en": "Breadfast Muddy Bites - Belgian Milk Chocolate (100g)"
       },
       "price": 195.0,
       "sale_price": 97.5,
-      "stock": 3
+      "stock": 1
     },
     "pending": false
   },
@@ -2758,6 +2758,7 @@
     "pending": false
   },
   "79504515": {
+    "gone_since": "2026-12-27T21:20:42.447174+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 79504515,
@@ -2776,14 +2777,13 @@
       "discount_percent": 60.0,
       "id": 79504515,
       "image": "https://cdn.breadfast.com/wp-content/uploads/af9caf12c70010957bc54b7e72266595f71232d10fb5a64d196cf34a02f8c420",
-      "left": 1,
       "name": {
         "ar": "2x بريدفاست ميني كونز - شوكولاتة بلجيكية ميلك (100 جرام)",
         "en": "2x Breadfast Muddy Bites - Belgian Milk Chocolate (100g)"
       },
       "price": 390.0,
       "sale_price": 156.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
