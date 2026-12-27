@@ -1435,6 +1435,7 @@
     "pending": false
   },
   "61263889": {
+    "gone_since": "2026-12-27T12:15:42.490577+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 61263889,
@@ -1452,14 +1453,13 @@
       "discount_percent": 50.0,
       "id": 61263889,
       "image": "https://cdn.breadfast.com/wp-content/uploads/b51b35ce0fdd392aa10f5ceae31384557f90b88c815e9d2c0f8c3ca06de67171",
-      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس هير ماسك (250 مل)",
         "en": "Dr. Argan Advanced Cannabis Hair Mask (250ml)"
       },
       "price": 1000.0,
       "sale_price": 500.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
