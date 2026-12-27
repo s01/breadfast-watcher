@@ -55,7 +55,6 @@
     "pending": false
   },
   "16873084": {
-    "gone_since": "2026-12-27T06:05:48.059923+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 16873084,
@@ -69,7 +68,19 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 16873084,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f198c0c42d36b48d31e91fca894f5cbeded71273a2308cfd76da70a7204ce8e6",
+      "left": 1,
+      "name": {
+        "ar": "تودو كب كيك شوكولاتة محشو بكريمة الكاكاو (قطعة)",
+        "en": "Todo Chocolate Cupcake filled With Chocolate (Piece)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "17471569": {
@@ -234,7 +245,6 @@
     "pending": false
   },
   "22788197": {
-    "gone_since": "2026-12-27T08:00:45.941266+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22788197,
@@ -249,7 +259,19 @@
       "sale_price": 160.0,
       "stock": 2
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 22788197,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/ae5c71ef608b10b6b12274b563478a12ed0822b28fa246da41ae1ee50fd23885",
+      "left": 1,
+      "name": {
+        "ar": "كوين باي لورد مقشر الجسم برائحة سكر الفانيليا (300 مل)",
+        "en": "Queen By Lord Body Sugar Scrub With Vanilla Sugar Scent (300ml)"
+      },
+      "price": 320.0,
+      "sale_price": 160.0,
+      "stock": 1
+    },
     "pending": false
   },
   "22788392": {
@@ -435,7 +457,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 36490386,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/14919992bfe0d017325065204ff332b62c2681f8379cd6cb399ccd26e94fdd8a",
+      "name": {
+        "ar": "توك بسكويت ملح اوريجنال 6+2 (30.5 جم)",
+        "en": "Tuc Original Salt Biscuit 6+2 (30.5g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 0
+    },
     "pending": false
   },
   "38974124": {
@@ -529,7 +562,6 @@
     "pending": false
   },
   "44790480": {
-    "gone_since": "2026-12-27T06:35:40.285718+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 44790480,
@@ -543,7 +575,18 @@
       "sale_price": 85.0,
       "stock": 12
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44790480,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4d89e5e8894e715b1cb213b442bd08a486f28340e3d5cfcc90fd5d529c6c0094",
+      "name": {
+        "ar": "ديبسي بيتسي توت أزرق تشيز كيك مجمّد مغطى بالشوكولاتة اللبنية (85جم)",
+        "en": "Dipsy Bitsy Raspberry Cheesecake Bites Dipped in Milk Chocolate (85g)"
+      },
+      "price": 170.0,
+      "sale_price": 85.0,
+      "stock": 12
+    },
     "pending": false
   },
   "45063583": {
@@ -579,7 +622,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.909,
+      "id": 45450311,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c2ffc09a715e609853479aabf03bb19a5ecf530f53578199708a27bba1966ce8",
+      "name": {
+        "ar": "جولي بسكويت (8 قطع)",
+        "en": "Jolie Biscuits (8Pcs)"
+      },
+      "price": 11.0,
+      "sale_price": 1.0,
+      "stock": 0
+    },
     "pending": false
   },
   "46183031": {
@@ -1396,7 +1450,6 @@
     "pending": false
   },
   "63921174": {
-    "gone_since": "2026-12-27T05:17:01.164034+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 63921174,
@@ -1410,7 +1463,19 @@
       "sale_price": 277.6,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 63921174,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0f4ec80c590502ff6094f7868b051530942e68b68b12f3012210196238be438d",
+      "left": 3,
+      "name": {
+        "ar": "هرمز إماراتي جمبري لحم بالذيل 16 / 20 (450g)",
+        "en": "Hormuz Tail-On Peeled Shrimp 16/20 (450g)"
+      },
+      "price": 694.0,
+      "sale_price": 277.6,
+      "stock": 1
+    },
     "pending": false
   },
   "64032165": {
@@ -1570,7 +1635,6 @@
     "pending": false
   },
   "78034350": {
-    "gone_since": "2026-12-27T05:57:24.585221+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 78034350,
@@ -1584,7 +1648,18 @@
       "sale_price": 19.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 78034350,
+      "image": "https://i.ibb.co/Cpf30H0W/white-backgroumd.jpg",
+      "name": {
+        "ar": "الضحي ملح مدخن (٦٥جرام)",
+        "en": "Al Doha Smoked Salt (65g)"
+      },
+      "price": 38.0,
+      "sale_price": 19.0,
+      "stock": 1
+    },
     "pending": false
   },
   "78034352": {
