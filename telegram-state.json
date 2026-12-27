@@ -877,6 +877,7 @@
     "pending": false
   },
   "34531076": {
+    "gone_since": "2026-12-27T17:15:42.428109+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 34531076,
@@ -890,18 +891,7 @@
       "sale_price": 97.5,
       "stock": 12
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 34531076,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/d4f0ffa864dd91ff4450fffc5306b7b3779357e70ef1d765c7054c77a54eec26",
-      "name": {
-        "ar": "بريدفاست ميني كونز - شوكولاتة بلجيكية ميلك (100 جرام)",
-        "en": "Breadfast Muddy Bites - Belgian Milk Chocolate (100g)"
-      },
-      "price": 195.0,
-      "sale_price": 97.5,
-      "stock": 12
-    },
+    "observed": null,
     "pending": false
   },
   "34531077": {
@@ -1018,6 +1008,7 @@
     "pending": false
   },
   "39305083": {
+    "gone_since": "2026-12-27T17:15:42.428109+00:00",
     "notified": {
       "discount_percent": 90.698,
       "id": 39305083,
@@ -1031,18 +1022,7 @@
       "sale_price": 1.0,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 90.698,
-      "id": 39305083,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e00cc32a8fa2bc2e360c17fe520be28a8bac88598df18328f185a7ac79f494dd",
-      "name": {
-        "ar": "ماكفيتيز جوي كريم تشيز كيك بالتوت 6 قطع (42غ)",
-        "en": "Mcvitie's Joy Berry Cheesecake Cream 6Pcs (42g)"
-      },
-      "price": 10.75,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "41397925": {
@@ -2576,14 +2556,14 @@
       "discount_percent": 50.0,
       "id": 66501172,
       "image": "https://cdn.breadfast.com/wp-content/uploads/79f509064c271a88f14101c04b5c1652bf5b9d911efc062906889519bc317a14",
-      "left": 3,
+      "left": 2,
       "name": {
         "ar": "دولاتو تروبيكال إسكايب (6 سكوب)",
         "en": "Dolato Tropical Escape (6 Scoops)"
       },
       "price": 672.0,
       "sale_price": 336.0,
-      "stock": 3
+      "stock": 2
     },
     "pending": false
   },
@@ -2770,7 +2750,7 @@
       },
       "price": 390.0,
       "sale_price": 156.0,
-      "stock": 6
+      "stock": 5
     },
     "pending": false
   },
