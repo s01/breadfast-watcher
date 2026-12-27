@@ -55,6 +55,7 @@
     "pending": false
   },
   "16873084": {
+    "gone_since": "2026-12-27T06:05:48.059923+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 16873084,
@@ -72,14 +73,13 @@
       "discount_percent": 93.333,
       "id": 16873084,
       "image": "https://cdn.breadfast.com/wp-content/uploads/f198c0c42d36b48d31e91fca894f5cbeded71273a2308cfd76da70a7204ce8e6",
-      "left": 1,
       "name": {
         "ar": "تودو كب كيك شوكولاتة محشو بكريمة الكاكاو (قطعة)",
         "en": "Todo Chocolate Cupcake filled With Chocolate (Piece)"
       },
       "price": 15.0,
       "sale_price": 1.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -564,6 +564,7 @@
     "pending": false
   },
   "43344747": {
+    "gone_since": "2026-12-27T06:05:48.059923+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 43344747,
@@ -577,18 +578,7 @@
       "sale_price": 10.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 43344747,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/af00323f14e93baacc1934b90b7175e5ae6e17bea05cc43394c351a7562e8428",
-      "name": {
-        "ar": "ترايدنت علكة بالبطيخ خالية من السكر (7 قطع)",
-        "en": "Trident Watermelon Sugar Free Chewing Gum (7 Pcs)"
-      },
-      "price": 20.0,
-      "sale_price": 10.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "44790480": {
