@@ -352,6 +352,7 @@
     "pending": false
   },
   "22788197": {
+    "gone_since": "2026-12-27T13:35:48.237448+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22788197,
@@ -370,14 +371,13 @@
       "discount_percent": 50.0,
       "id": 22788197,
       "image": "https://cdn.breadfast.com/wp-content/uploads/ae5c71ef608b10b6b12274b563478a12ed0822b28fa246da41ae1ee50fd23885",
-      "left": 1,
       "name": {
         "ar": "كوين باي لورد مقشر الجسم برائحة سكر الفانيليا (300 مل)",
         "en": "Queen By Lord Body Sugar Scrub With Vanilla Sugar Scent (300ml)"
       },
       "price": 320.0,
       "sale_price": 160.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
