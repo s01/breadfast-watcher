@@ -100,13 +100,14 @@
       "discount_percent": 50.0,
       "id": 1169257,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/6222001555936.png",
+      "left": 3,
       "name": {
         "ar": "لورد كوين كارت 4 ماكينة كوين تريبل بلاس (1 قطعة)",
         "en": "Lord Queen 4 Disposable Razors Triple Blades Plus Lubrastripe & Rubber Handle (1 Pcs)"
       },
       "price": 70.0,
       "sale_price": 35.0,
-      "stock": 7
+      "stock": 3
     },
     "pending": false
   },
@@ -139,6 +140,7 @@
     "pending": false
   },
   "14775706": {
+    "gone_since": "2026-12-27T10:15:48.024329+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 14775706,
@@ -152,18 +154,7 @@
       "sale_price": 66.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 14775706,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Capture-37.png",
-      "name": {
-        "ar": "(ناتورستا مستردة (266 جم",
-        "en": "Naturesta Mustard Yellow (266g)"
-      },
-      "price": 132.0,
-      "sale_price": 66.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "16873084": {
@@ -1108,8 +1099,8 @@
         "ar": "سنسوداين فرشاة أسنان مالتي كير متوسطة (1+1 مجاناً)",
         "en": "Sensodyne Multi Care Toothbrush Medium (1+1 Free)"
       },
-      "price": 288.0,
-      "sale_price": 144.0,
+      "price": 320.0,
+      "sale_price": 160.0,
       "stock": 1
     },
     "pending": false
@@ -1209,8 +1200,8 @@
         "ar": "سنسوداين فرشاة أسنان الحماية الكاملة متوسطة (1+1 مجاناً)",
         "en": "Sensodyne Complete Protection Toothbrush Medium (1+1 Free)"
       },
-      "price": 315.9,
-      "sale_price": 157.95,
+      "price": 351.0,
+      "sale_price": 175.5,
       "stock": 2
     },
     "pending": false
