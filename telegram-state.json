@@ -1159,7 +1159,6 @@
     "pending": false
   },
   "53128519": {
-    "gone_since": "2026-12-27T14:15:43.261690+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 53128519,
@@ -1178,18 +1177,18 @@
       "discount_percent": 50.0,
       "id": 53128519,
       "image": "https://cdn.breadfast.com/wp-content/uploads/c15fa4aca449ba8662de6c62cafdb3bd4f3538a7a79505bbbd2b94d05bed5f75",
+      "left": 1,
       "name": {
         "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة التفاح الأخضر (540 غرام)",
         "en": "Evolve Creatine Monohydrate Gummies Green Apple 30 Serv (540g)"
       },
       "price": 1000.0,
       "sale_price": 500.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
   "53128533": {
-    "gone_since": "2026-12-27T14:26:44.325576+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 53128533,
@@ -1208,13 +1207,14 @@
       "discount_percent": 50.0,
       "id": 53128533,
       "image": "https://cdn.breadfast.com/wp-content/uploads/e4681de520ed05e8cc8fc1c6d84aa8c5db779ee1760dad7d98078deb262bd25b",
+      "left": 1,
       "name": {
         "ar": "إيفولف واي بروتين الفراولة (1 كجم)",
         "en": "Evolve Whey Protein Strawberry Tart 30 Serv (1kg)"
       },
       "price": 2690.0,
       "sale_price": 1345.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -2163,7 +2163,6 @@
     "pending": false
   },
   "71188324": {
-    "gone_since": "2026-12-27T14:15:43.261690+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 71188324,
@@ -2182,13 +2181,14 @@
       "discount_percent": 50.0,
       "id": 71188324,
       "image": "https://cdn.breadfast.com/wp-content/uploads/53584e27693c69fdcf5d78bd34a5105b25beaec4a6b9aa892de25e1df8f90f7e",
+      "left": 1,
       "name": {
         "ar": "إيفولف كرياتين اول يو نيد 40 سكوب (252 غرام)",
         "en": "Evolve Creatine + All You Need 40 serv (252g)"
       },
       "price": 750.0,
       "sale_price": 375.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
