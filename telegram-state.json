@@ -1,5 +1,6 @@
 {
   "1018742": {
+    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 1018742,
@@ -17,14 +18,13 @@
       "discount_percent": 50.0,
       "id": 1018742,
       "image": "https://cdn.breadfast.com/wp-content/uploads/d05ff20d97c529d12c3e546f4e159608d6e91a94d4307c97d9a50e6baffab3d9",
-      "left": 1,
       "name": {
         "ar": "الملكة مكرونة اسباجيتي (1 كيلو)",
         "en": "El Maleka Spaghetti Pasta (1Kg)"
       },
       "price": 42.5,
       "sale_price": 21.25,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -61,18 +61,7 @@
       "sale_price": 10.8,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 60.0,
-      "id": 1018985,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/01/6223001510826-sperintini.png",
-      "name": {
-        "ar": "ايطاليانو مكرونة سربنتيني (400 جرام)",
-        "en": "Italiano Serpentini Pasta (400g)"
-      },
-      "price": 27.0,
-      "sale_price": 10.8,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "1081612": {
@@ -375,6 +364,7 @@
     "pending": false
   },
   "22785064": {
+    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22785064,
@@ -389,19 +379,7 @@
       "sale_price": 90.0,
       "stock": 3
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22785064,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/6222001567212.png",
-      "left": 3,
-      "name": {
-        "ar": "لورد شامبو إيفري مان الاستخدام اليومي (400مل)",
-        "en": "Lord Every Man Daily Use Shampoo (400ml)"
-      },
-      "price": 180.0,
-      "sale_price": 90.0,
-      "stock": 3
-    },
+    "observed": null,
     "pending": false
   },
   "22787868": {
@@ -698,6 +676,7 @@
     "pending": false
   },
   "339257": {
+    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 55.004,
       "id": 339257,
@@ -711,18 +690,7 @@
       "sale_price": 31.61,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 55.004,
-      "id": 339257,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-1-1.png",
-      "name": {
-        "ar": "الضحى برغل ناعم (500 جرام)",
-        "en": "Al Doha Bulgur (Burghol-Grit) (500g)"
-      },
-      "price": 70.25,
-      "sale_price": 31.61,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "35581965": {
@@ -1141,6 +1109,96 @@
       "stock": 6
     },
     "observed": null,
+    "pending": false
+  },
+  "53128518": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 53128518,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6710a36a638a869bc11ea941c2ec8d8a3b52ce3cdec76421b9869a4256cb4b26",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة الكولا (540 غرام)",
+        "en": "Evolve Creatine Monohydrate Gummies Cola 30 Serv (540g)"
+      },
+      "price": 1000.0,
+      "reason": "new_discount",
+      "sale_price": 500.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53128518,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6710a36a638a869bc11ea941c2ec8d8a3b52ce3cdec76421b9869a4256cb4b26",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة الكولا (540 غرام)",
+        "en": "Evolve Creatine Monohydrate Gummies Cola 30 Serv (540g)"
+      },
+      "price": 1000.0,
+      "sale_price": 500.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "53128519": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 53128519,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c15fa4aca449ba8662de6c62cafdb3bd4f3538a7a79505bbbd2b94d05bed5f75",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة التفاح الأخضر (540 غرام)",
+        "en": "Evolve Creatine Monohydrate Gummies Green Apple 30 Serv (540g)"
+      },
+      "price": 1000.0,
+      "reason": "new_discount",
+      "sale_price": 500.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53128519,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c15fa4aca449ba8662de6c62cafdb3bd4f3538a7a79505bbbd2b94d05bed5f75",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة التفاح الأخضر (540 غرام)",
+        "en": "Evolve Creatine Monohydrate Gummies Green Apple 30 Serv (540g)"
+      },
+      "price": 1000.0,
+      "sale_price": 500.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "53128533": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 53128533,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e4681de520ed05e8cc8fc1c6d84aa8c5db779ee1760dad7d98078deb262bd25b",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف واي بروتين الفراولة (1 كجم)",
+        "en": "Evolve Whey Protein Strawberry Tart 30 Serv (1kg)"
+      },
+      "price": 2690.0,
+      "reason": "new_discount",
+      "sale_price": 1345.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53128533,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e4681de520ed05e8cc8fc1c6d84aa8c5db779ee1760dad7d98078deb262bd25b",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف واي بروتين الفراولة (1 كجم)",
+        "en": "Evolve Whey Protein Strawberry Tart 30 Serv (1kg)"
+      },
+      "price": 2690.0,
+      "sale_price": 1345.0,
+      "stock": 1
+    },
     "pending": false
   },
   "53236605": {
@@ -1822,6 +1880,7 @@
     "pending": false
   },
   "61647489": {
+    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 61647489,
@@ -1835,18 +1894,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 61647489,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/5053b3786a7275b8c7e14f88e320db4c9ca758de99156a32906d8d0a4f31816f",
-      "name": {
-        "ar": "تورتا رولز كيك رول بحشوة كريمة الموز والكراميل (1 قطعة)",
-        "en": "Torta Rolls Rolled Cake with Banana Cream & Caramel (1 Pc)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "61647505": {
@@ -1914,6 +1962,7 @@
     "pending": false
   },
   "62439337": {
+    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 80.0,
       "id": 62439337,
@@ -1927,18 +1976,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 80.0,
-      "id": 62439337,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/9eb34e63f6d7afb041fb41ce7218e6c1af959c45cd35a676f5b9e935f77e17f6",
-      "name": {
-        "ar": "اولكر بسكويت شاى36 جم",
-        "en": "Ulker Tea Biscuits (36g)"
-      },
-      "price": 5.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "63921174": {
@@ -2118,6 +2156,36 @@
     "observed": null,
     "pending": false
   },
+  "71188324": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 71188324,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/53584e27693c69fdcf5d78bd34a5105b25beaec4a6b9aa892de25e1df8f90f7e",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف كرياتين اول يو نيد 40 سكوب (252 غرام)",
+        "en": "Evolve Creatine + All You Need 40 serv (252g)"
+      },
+      "price": 750.0,
+      "reason": "new_discount",
+      "sale_price": 375.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 71188324,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/53584e27693c69fdcf5d78bd34a5105b25beaec4a6b9aa892de25e1df8f90f7e",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف كرياتين اول يو نيد 40 سكوب (252 غرام)",
+        "en": "Evolve Creatine + All You Need 40 serv (252g)"
+      },
+      "price": 750.0,
+      "sale_price": 375.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "73276594": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -2248,6 +2316,7 @@
     "pending": false
   },
   "903216": {
+    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 903216,
@@ -2261,18 +2330,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 903216,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1374feca2424fa5fa619a7add68f2290a96f3ef41f8357ff59348a62fd923417",
-      "name": {
-        "ar": "تشكلتس لبان بنكهة الفراولة (10 قطعة)",
-        "en": "Chiclets Gum With Strawberry (10 Pcs)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   }
 }
