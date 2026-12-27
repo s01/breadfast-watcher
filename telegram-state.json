@@ -1,6 +1,5 @@
 {
   "1018742": {
-    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 1018742,
@@ -14,7 +13,19 @@
       "sale_price": 21.25,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 1018742,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d05ff20d97c529d12c3e546f4e159608d6e91a94d4307c97d9a50e6baffab3d9",
+      "left": 1,
+      "name": {
+        "ar": "الملكة مكرونة اسباجيتي (1 كيلو)",
+        "en": "El Maleka Spaghetti Pasta (1Kg)"
+      },
+      "price": 42.5,
+      "sale_price": 21.25,
+      "stock": 1
+    },
     "pending": false
   },
   "1018974": {
@@ -73,7 +84,6 @@
     "pending": false
   },
   "10947855": {
-    "gone_since": "2026-12-27T14:00:53.716012+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 10947855,
@@ -88,7 +98,19 @@
       "sale_price": 13.5,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 10947855,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/05/Untitled-1-Recovered-Recovered-35.png",
+      "left": 3,
+      "name": {
+        "ar": "دريم ايس كريم بالشيكولاتة بودر (80 جم)",
+        "en": "Dreem Ice Cream Chocolate Powder (80g)"
+      },
+      "price": 27.0,
+      "sale_price": 13.5,
+      "stock": 1
+    },
     "pending": false
   },
   "1169257": {
@@ -142,11 +164,21 @@
       "sale_price": 315.0,
       "stock": 8
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 13999518,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0230bba6be230407539bd37a90fa943d9e18907e75e666954d29a686c253de70",
+      "name": {
+        "ar": "6x بريدفاست أم علي (130 جم)",
+        "en": "6x Breadfast Om Ali (130g)"
+      },
+      "price": 630.0,
+      "sale_price": 283.5,
+      "stock": 0
+    },
     "pending": false
   },
   "14002239": {
-    "gone_since": "2026-12-27T10:21:52.910528+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 14002239,
@@ -160,7 +192,18 @@
       "sale_price": 16.5,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 14002239,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/10/Capture-196.png",
+      "name": {
+        "ar": "الضحى ارز شرقى (324 جم)",
+        "en": "Al Doha Sharqi Rice (324g)"
+      },
+      "price": 33.0,
+      "sale_price": 16.5,
+      "stock": 1
+    },
     "pending": false
   },
   "1413189": {
@@ -181,8 +224,35 @@
     "observed": null,
     "pending": false
   },
+  "14775019": {
+    "notified": {
+      "discount_percent": 50.004,
+      "id": 14775019,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Capture-35.png",
+      "name": {
+        "ar": "(ناتورستا باربيكيو كلاسيك (355 جم",
+        "en": "Naturesta BBQ Classic (355g)"
+      },
+      "price": 136.25,
+      "reason": "new_discount",
+      "sale_price": 68.12,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.004,
+      "id": 14775019,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Capture-35.png",
+      "name": {
+        "ar": "(ناتورستا باربيكيو كلاسيك (355 جم",
+        "en": "Naturesta BBQ Classic (355g)"
+      },
+      "price": 136.25,
+      "sale_price": 68.12,
+      "stock": 1
+    },
+    "pending": false
+  },
   "14775706": {
-    "gone_since": "2026-12-27T16:25:49.042867+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 14775706,
@@ -196,7 +266,18 @@
       "sale_price": 66.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 14775706,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Capture-37.png",
+      "name": {
+        "ar": "(ناتورستا مستردة (266 جم",
+        "en": "Naturesta Mustard Yellow (266g)"
+      },
+      "price": 132.0,
+      "sale_price": 66.0,
+      "stock": 1
+    },
     "pending": false
   },
   "15004578": {
@@ -218,7 +299,6 @@
     "pending": false
   },
   "16873084": {
-    "gone_since": "2026-12-27T08:32:10.143384+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 16873084,
@@ -232,7 +312,19 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 16873084,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f198c0c42d36b48d31e91fca894f5cbeded71273a2308cfd76da70a7204ce8e6",
+      "left": 2,
+      "name": {
+        "ar": "تودو كب كيك شوكولاتة محشو بكريمة الكاكاو (قطعة)",
+        "en": "Todo Chocolate Cupcake filled With Chocolate (Piece)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "17471569": {
@@ -286,7 +378,18 @@
       "sale_price": 171.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 17829167,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/Juhayna_6X1_FC-EN-1-1.png",
+      "name": {
+        "ar": "جهينة كرتون  كامل الدسم عرض 6 عبوات وفر 10 جنية (1 لتر)",
+        "en": "Juhayna Full Cream Milk Multipack Pack Of 6 Save 10LE (1L)"
+      },
+      "price": 342.0,
+      "sale_price": 136.8,
+      "stock": 0
+    },
     "pending": false
   },
   "18616046": {
@@ -326,7 +429,6 @@
     "pending": false
   },
   "20768554": {
-    "gone_since": "2026-12-27T10:05:45.766120+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 20768554,
@@ -340,7 +442,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 20768554,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/05/Bab-El-Sham-Ranch-Dressing-1.png",
+      "name": {
+        "ar": "باب الشام خلطة سطلة رانش (15 جم )",
+        "en": "Bab elsham Ranch Dressing Salad (15g)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "21505846": {
@@ -598,6 +711,34 @@
     "observed": null,
     "pending": false
   },
+  "23316977": {
+    "notified": {
+      "discount_percent": 50.013,
+      "id": 23316977,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/Capture-147.png",
+      "name": {
+        "ar": "(كالنورت شوربة مارافيا (66 جم",
+        "en": "Calnort Maravilla Soup (66g)"
+      },
+      "price": 39.75,
+      "reason": "new_discount",
+      "sale_price": 19.87,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.013,
+      "id": 23316977,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/07/Capture-147.png",
+      "name": {
+        "ar": "(كالنورت شوربة مارافيا (66 جم",
+        "en": "Calnort Maravilla Soup (66g)"
+      },
+      "price": 39.75,
+      "sale_price": 19.87,
+      "stock": 1
+    },
+    "pending": false
+  },
   "249929": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -679,7 +820,18 @@
       "sale_price": 304.0,
       "stock": 7
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 26552336,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Oxi-LS-81-Kg-Spring-6223002555826.png",
+      "name": {
+        "ar": "أوكسي مسحوق غسيل للغسالات الأوتوماتيك نسيم الربيع 8+1 كيلو هدية (9كجم)",
+        "en": "Oxi Automatic Powder Detergent Spring Breeze 8kg+1kg Free (9kg)"
+      },
+      "price": 608.0,
+      "sale_price": 273.6,
+      "stock": 0
+    },
     "pending": false
   },
   "27101596": {
@@ -718,6 +870,62 @@
       "stock": 2
     },
     "observed": null,
+    "pending": false
+  },
+  "27585524": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 27585524,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/653b5a8e792c4d692a2d68e254b215393ce33f9a5a8d786b6c1fc807ce797755",
+      "name": {
+        "ar": "عافية زيت عباد الشمس عرض من 2 (2.2 مل)",
+        "en": "Afia Sunflower Oil Pack Of 2 (2.2L)"
+      },
+      "price": 532.0,
+      "reason": "new_discount",
+      "sale_price": 239.4,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 27585524,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/653b5a8e792c4d692a2d68e254b215393ce33f9a5a8d786b6c1fc807ce797755",
+      "name": {
+        "ar": "عافية زيت عباد الشمس عرض من 2 (2.2 مل)",
+        "en": "Afia Sunflower Oil Pack Of 2 (2.2L)"
+      },
+      "price": 532.0,
+      "sale_price": 239.4,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "27775061": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 27775061,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/11_4_2024-9_08_33-PM-1.png",
+      "name": {
+        "ar": "دولفين تونة قطعة واحدة عرض من 6 (200 جم)",
+        "en": "Dolphin Tuna Solid Pack Of 6 (200g)"
+      },
+      "price": 492.0,
+      "reason": "new_discount",
+      "sale_price": 221.4,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 27775061,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/11/11_4_2024-9_08_33-PM-1.png",
+      "name": {
+        "ar": "دولفين تونة قطعة واحدة عرض من 6 (200 جم)",
+        "en": "Dolphin Tuna Solid Pack Of 6 (200g)"
+      },
+      "price": 492.0,
+      "sale_price": 221.4,
+      "stock": 2
+    },
     "pending": false
   },
   "279189": {
@@ -812,7 +1020,6 @@
     "pending": false
   },
   "33897705": {
-    "gone_since": "2026-12-27T11:15:48.463838+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 33897705,
@@ -826,11 +1033,21 @@
       "sale_price": 33.6,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 33897705,
+      "image": "https://i.ibb.co/Nn6YVY37/6223003396220.jpg",
+      "name": {
+        "ar": "دريا محشي كوسة (400 جم)",
+        "en": "Daria Stuffed Zucchini (400 g)"
+      },
+      "price": 84.0,
+      "sale_price": 33.6,
+      "stock": 1
+    },
     "pending": false
   },
   "339257": {
-    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 55.004,
       "id": 339257,
@@ -844,7 +1061,18 @@
       "sale_price": 31.61,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 55.004,
+      "id": 339257,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-1-1.png",
+      "name": {
+        "ar": "الضحى برغل ناعم (500 جرام)",
+        "en": "Al Doha Bulgur (Burghol-Grit) (500g)"
+      },
+      "price": 70.25,
+      "sale_price": 31.61,
+      "stock": 1
+    },
     "pending": false
   },
   "34531076": {
@@ -964,7 +1192,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 36490386,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/14919992bfe0d017325065204ff332b62c2681f8379cd6cb399ccd26e94fdd8a",
+      "name": {
+        "ar": "توك بسكويت ملح اوريجنال 6+2 (30.5 جم)",
+        "en": "Tuc Original Salt Biscuit 6+2 (30.5g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 0
+    },
     "pending": false
   },
   "38974124": {
@@ -986,7 +1225,6 @@
     "pending": false
   },
   "39305083": {
-    "gone_since": "2026-12-27T17:15:42.428109+00:00",
     "notified": {
       "discount_percent": 90.698,
       "id": 39305083,
@@ -1000,7 +1238,18 @@
       "sale_price": 1.0,
       "stock": 11
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.698,
+      "id": 39305083,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e00cc32a8fa2bc2e360c17fe520be28a8bac88598df18328f185a7ac79f494dd",
+      "name": {
+        "ar": "ماكفيتيز جوي كريم تشيز كيك بالتوت 6 قطع (42غ)",
+        "en": "Mcvitie's Joy Berry Cheesecake Cream 6Pcs (42g)"
+      },
+      "price": 10.75,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "40225053": {
@@ -1039,6 +1288,64 @@
     "observed": null,
     "pending": false
   },
+  "41569126": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 41569126,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b213d495bd2de2ca57a84f865482492138fd64bf1f723bea2e03ccb03f5504d4",
+      "name": {
+        "ar": "فام بيف كفتة مجمده شوي بقري (400 جرام) 3 + مجانا 1",
+        "en": "Fam Beef Frozen BBQ Kofta (400g) 3 + 1 Free"
+      },
+      "price": 872.0,
+      "reason": "new_discount",
+      "sale_price": 392.4,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 41569126,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b213d495bd2de2ca57a84f865482492138fd64bf1f723bea2e03ccb03f5504d4",
+      "name": {
+        "ar": "فام بيف كفتة مجمده شوي بقري (400 جرام) 3 + مجانا 1",
+        "en": "Fam Beef Frozen BBQ Kofta (400g) 3 + 1 Free"
+      },
+      "price": 872.0,
+      "sale_price": 392.4,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "41570049": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 41570049,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/7e297fbf00588e24772f546fffeae8bbe565f0d0a964f25df28c522d0524fc9d",
+      "left": 2,
+      "name": {
+        "ar": "فام بيف لحم مفروم متوسط الدهن مجمد (500 جرام) 3+1",
+        "en": "Fam Beef Frozen Minced Meat Medium Fat (500g) 3+1"
+      },
+      "price": 1132.0,
+      "reason": "new_discount",
+      "sale_price": 509.4,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 41570049,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/7e297fbf00588e24772f546fffeae8bbe565f0d0a964f25df28c522d0524fc9d",
+      "left": 2,
+      "name": {
+        "ar": "فام بيف لحم مفروم متوسط الدهن مجمد (500 جرام) 3+1",
+        "en": "Fam Beef Frozen Minced Meat Medium Fat (500g) 3+1"
+      },
+      "price": 1132.0,
+      "sale_price": 509.4,
+      "stock": 2
+    },
+    "pending": false
+  },
   "41619156": {
     "gone_since": "2026-12-23T10:50:45.608442+00:00",
     "notified": {
@@ -1058,9 +1365,22 @@
     "pending": false
   },
   "41684382": {
-    "gone_since": "2026-12-27T16:05:48.164358+00:00",
     "notified": {
-      "discount_percent": 50.0,
+      "discount_percent": 55.0,
+      "id": 41684382,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/8ecb087ea046080ef19821d92cf5d2a10abc461a6c471b6b70f82c0cc8401ed0",
+      "name": {
+        "ar": "المراعي حليب كامل الدسم عرض 4 عبوات وفر 25 (1.5 لتر)",
+        "en": "Almarai Milk FF 4 Bundle Save 25 (1.5L)"
+      },
+      "previous_price": 164.0,
+      "price": 328.0,
+      "reason": "improved_discount",
+      "sale_price": 147.6,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
       "id": 41684382,
       "image": "https://cdn.breadfast.com/wp-content/uploads/8ecb087ea046080ef19821d92cf5d2a10abc461a6c471b6b70f82c0cc8401ed0",
       "name": {
@@ -1068,15 +1388,12 @@
         "en": "Almarai Milk FF 4 Bundle Save 25 (1.5L)"
       },
       "price": 328.0,
-      "reason": "new_discount",
-      "sale_price": 164.0,
-      "stock": 1
+      "sale_price": 147.6,
+      "stock": 2
     },
-    "observed": null,
     "pending": false
   },
   "42353493": {
-    "gone_since": "2026-12-27T11:15:48.463838+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 42353493,
@@ -1090,7 +1407,19 @@
       "sale_price": 76.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 42353493,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/402bbb5ceaf872da3b6150d0f8c604154f52fdc156bfb639d8f81b4974e45a8c",
+      "left": 2,
+      "name": {
+        "ar": "هيرو برو بروبيوتيك – قطرات فموية (7.5 مل)",
+        "en": "Hero Pro Probiotics Oral Drops (7.5Ml)"
+      },
+      "price": 190.0,
+      "sale_price": 76.0,
+      "stock": 1
+    },
     "pending": false
   },
   "43344747": {
@@ -1112,7 +1441,6 @@
     "pending": false
   },
   "43344748": {
-    "gone_since": "2026-12-27T17:06:42.504205+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 43344748,
@@ -1126,11 +1454,22 @@
       "sale_price": 1.0,
       "stock": 11
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 43344748,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a128163a7286c2214ccc225604c23991ce6e846f21a14f2f863680708168591d",
+      "left": 1,
+      "name": {
+        "ar": "كلورتس علكة بنكهة القرفة والنعناع (12 قطعة)",
+        "en": "Clorets Cinnamint Chewing Gum (12 Pcs)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "44656865": {
-    "gone_since": "2026-12-27T14:41:41.032657+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 44656865,
@@ -1144,7 +1483,46 @@
       "sale_price": 74.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 44656865,
+      "image": "https://i.ibb.co/ynTVCJQT/Capture.png",
+      "name": {
+        "ar": "ليتشي جرانولا شيكولاته (٣٠٠جم)",
+        "en": "Lychee Peanut Butter Dark Chocolate (300g)"
+      },
+      "price": 185.0,
+      "sale_price": 74.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "44667186": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 44667186,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1146441ead8a0df2fde49f37d4a4055de891b984f879c5744d02bf68965cb970",
+      "name": {
+        "ar": "3x بريدفاست كاجو محمص مملح (180 جم)",
+        "en": "3x Breadfast Roasted Salted Cashews (180g)"
+      },
+      "price": 780.0,
+      "reason": "new_discount",
+      "sale_price": 351.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 44667186,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1146441ead8a0df2fde49f37d4a4055de891b984f879c5744d02bf68965cb970",
+      "name": {
+        "ar": "3x بريدفاست كاجو محمص مملح (180 جم)",
+        "en": "3x Breadfast Roasted Salted Cashews (180g)"
+      },
+      "price": 780.0,
+      "sale_price": 351.0,
+      "stock": 2
+    },
     "pending": false
   },
   "446931": {
@@ -1184,6 +1562,34 @@
     "observed": null,
     "pending": false
   },
+  "44720608": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 44720608,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/43651186d54ee5a40b3cb827d6bc6466f19f227ca59274b8f6569976655e9164",
+      "name": {
+        "ar": "3x بريدفاست عين جمل نيء (150 جم)",
+        "en": "3x Breadfast Raw Walnuts (150g)"
+      },
+      "price": 510.0,
+      "reason": "new_discount",
+      "sale_price": 229.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 44720608,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/43651186d54ee5a40b3cb827d6bc6466f19f227ca59274b8f6569976655e9164",
+      "name": {
+        "ar": "3x بريدفاست عين جمل نيء (150 جم)",
+        "en": "3x Breadfast Raw Walnuts (150g)"
+      },
+      "price": 510.0,
+      "sale_price": 229.5,
+      "stock": 2
+    },
+    "pending": false
+  },
   "44790480": {
     "gone_since": "2026-12-27T08:32:10.143384+00:00",
     "notified": {
@@ -1221,7 +1627,6 @@
     "pending": false
   },
   "45450311": {
-    "gone_since": "2026-12-27T05:17:01.164034+00:00",
     "notified": {
       "discount_percent": 90.909,
       "id": 45450311,
@@ -1235,7 +1640,19 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.909,
+      "id": 45450311,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c2ffc09a715e609853479aabf03bb19a5ecf530f53578199708a27bba1966ce8",
+      "left": 1,
+      "name": {
+        "ar": "جولي بسكويت (8 قطع)",
+        "en": "Jolie Biscuits (8Pcs)"
+      },
+      "price": 11.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "46183031": {
@@ -1295,7 +1712,6 @@
     "pending": false
   },
   "48519349": {
-    "gone_since": "2026-12-26T23:40:45.469692+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 48519349,
@@ -1309,11 +1725,21 @@
       "sale_price": 87.5,
       "stock": 12
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 48519349,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3d51f391f402d484ba659114ad728e40d3535aa629012cc84e70e639aef01687",
+      "name": {
+        "ar": "ديبسي بيتسي بيكان مكرمل تشيز كيك (85 جم)",
+        "en": "Dipsy Bitsy Caramelised Pecan Cheesecake (85g)"
+      },
+      "price": 175.0,
+      "sale_price": 87.5,
+      "stock": 10
+    },
     "pending": false
   },
   "5041247": {
-    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 5041247,
@@ -1327,7 +1753,18 @@
       "sale_price": 15.75,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 5041247,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3964ab4477af34e6975ad806248c0bb9d8e4e344f59cc0bd59ecffadcdf60475",
+      "name": {
+        "ar": "الرشيدى الميزان عسل اسود بلاستيك (320 جم)",
+        "en": "El Rashidi El Mizan Molasses (320g)"
+      },
+      "price": 31.5,
+      "sale_price": 15.75,
+      "stock": 1
+    },
     "pending": false
   },
   "50902005": {
@@ -1420,8 +1857,63 @@
     "observed": null,
     "pending": false
   },
+  "51266576": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 51266576,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/05e6fef7d93df684e18051b160b5044b21cebf4cc73c2a6cbe392fa1e32c1e9a",
+      "name": {
+        "ar": "جبنه رومي بطارخ (200 جرام) 2 عبوه",
+        "en": "Roumi - Batarekh (200g) Pack of 2"
+      },
+      "price": 214.0,
+      "reason": "new_discount",
+      "sale_price": 96.3,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 51266576,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/05e6fef7d93df684e18051b160b5044b21cebf4cc73c2a6cbe392fa1e32c1e9a",
+      "name": {
+        "ar": "جبنه رومي بطارخ (200 جرام) 2 عبوه",
+        "en": "Roumi - Batarekh (200g) Pack of 2"
+      },
+      "price": 214.0,
+      "sale_price": 96.3,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "51267291": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 51267291,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5086f677c319578c491e2b7acac2815741ec695d3dd8825f4b321e5501b37821",
+      "name": {
+        "ar": "جودة بريميوم (200 جرام) 2 عبوه",
+        "en": "Premium Gouda (200g) Pack of 2"
+      },
+      "price": 290.0,
+      "reason": "new_discount",
+      "sale_price": 130.5,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 51267291,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5086f677c319578c491e2b7acac2815741ec695d3dd8825f4b321e5501b37821",
+      "name": {
+        "ar": "جودة بريميوم (200 جرام) 2 عبوه",
+        "en": "Premium Gouda (200g) Pack of 2"
+      },
+      "price": 290.0,
+      "sale_price": 130.5,
+      "stock": 2
+    },
+    "pending": false
+  },
   "51412297": {
-    "gone_since": "2026-12-27T14:00:53.716012+00:00",
     "notified": {
       "discount_percent": 89.995,
       "id": 51412297,
@@ -1435,7 +1927,46 @@
       "sale_price": 10.03,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 89.995,
+      "id": 51412297,
+      "image": "https://i.ibb.co/tMLtZ9Vz/White.png",
+      "name": {
+        "ar": "هوم جيني مفرش رائحة الشرقي 20قطعة ( 90*110)",
+        "en": "Home Genie Tablecloth with Oriental Scent – 20 pieces (90×110cm)"
+      },
+      "price": 100.25,
+      "sale_price": 10.03,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "52290386": {
+    "notified": {
+      "discount_percent": 55.006,
+      "id": 52290386,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/876b5c8540dd1ef7c060795b5e9ed40e842fe22cfbc718b2d43695646fb425c7",
+      "name": {
+        "ar": "فارم فريتس بوم فريت (1 كيلو) 2 عبوه",
+        "en": "Farm Frites Pomme Frites (1Kg) Pack of 2"
+      },
+      "price": 149.62,
+      "reason": "new_discount",
+      "sale_price": 67.32,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.006,
+      "id": 52290386,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/876b5c8540dd1ef7c060795b5e9ed40e842fe22cfbc718b2d43695646fb425c7",
+      "name": {
+        "ar": "فارم فريتس بوم فريت (1 كيلو) 2 عبوه",
+        "en": "Farm Frites Pomme Frites (1Kg) Pack of 2"
+      },
+      "price": 149.62,
+      "sale_price": 67.32,
+      "stock": 2
+    },
     "pending": false
   },
   "52555728": {
@@ -1550,7 +2081,6 @@
     "pending": false
   },
   "53720302": {
-    "gone_since": "2026-12-27T16:05:48.164358+00:00",
     "notified": {
       "discount_percent": 90.909,
       "id": 53720302,
@@ -1564,11 +2094,21 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.909,
+      "id": 53720302,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d8fe04abdb21962a158d120622ec5c159b1caf540e0658c5a7b4b55640272fa5",
+      "name": {
+        "ar": "مكفيتز بسكويت جولدن أوت ميني (60جم)",
+        "en": "Mcvities Biscuits Golden Oat Minis (60g)"
+      },
+      "price": 11.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "54440390": {
-    "gone_since": "2026-12-27T16:05:48.164358+00:00",
     "notified": {
       "discount_percent": 94.444,
       "id": 54440390,
@@ -1582,7 +2122,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 94.444,
+      "id": 54440390,
+      "image": "https://i.ibb.co/nMtsHZWQ/Whats-App-Image-2026-03-08-at-12-18-50-PM.jpg",
+      "name": {
+        "ar": "ريتش بيك بقسماط كريسبي (150 جم)",
+        "en": "Rich Bake Crispy Bread Crumbs (150gm)"
+      },
+      "price": 18.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "54954828": {
@@ -1691,18 +2242,34 @@
       "stock": 4,
       "usual": 343.0
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 56642170,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b3e869336bc815e7d9d28b48d85b3fb1c5be8dc93e66f083d51fc7432ecf2abd",
+    "observed": null,
+    "pending": false
+  },
+  "5668714": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 5668714,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/04/24-Baladi-Eggs.png",
       "name": {
-        "ar": "شهد إستربس دجاج (750 جم)",
-        "en": "Shahd Original Chicken Strips (750g)"
+        "ar": "24 بيض بلدي",
+        "en": "24 Balady Eggs"
       },
-      "price": 398.5,
-      "sale_price": 199.25,
-      "stock": 0,
-      "usual": 343.0
+      "price": 212.0,
+      "reason": "new_discount",
+      "sale_price": 95.4,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 5668714,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/04/24-Baladi-Eggs.png",
+      "name": {
+        "ar": "24 بيض بلدي",
+        "en": "24 Balady Eggs"
+      },
+      "price": 212.0,
+      "sale_price": 95.4,
+      "stock": 2
     },
     "pending": false
   },
@@ -1721,7 +2288,46 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 57489106,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/50d30f6428596182189ff5bfcf4f24f73163577f9ca989e84f8926a957f2b510",
+      "name": {
+        "ar": "تودو بومب بكريمة البندق (قطعة)",
+        "en": "Todo Bomb Hazelnut Cream (Piece)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "59587339": {
+    "notified": {
+      "discount_percent": 60.0,
+      "id": 59587339,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/987df9cd69806eac2cf092c2fd8008188ff5fdc194d7100d6d74dce327957969",
+      "name": {
+        "ar": "تمري مجمد ستربس (1 كجم) 2 عبوه",
+        "en": "Temry Chicken Strips (1Kg) Pack of 2"
+      },
+      "price": 655.5,
+      "reason": "new_discount",
+      "sale_price": 262.2,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 59587339,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/987df9cd69806eac2cf092c2fd8008188ff5fdc194d7100d6d74dce327957969",
+      "name": {
+        "ar": "تمري مجمد ستربس (1 كجم) 2 عبوه",
+        "en": "Temry Chicken Strips (1Kg) Pack of 2"
+      },
+      "price": 655.5,
+      "sale_price": 262.2,
+      "stock": 2
+    },
     "pending": false
   },
   "60673187": {
@@ -1770,8 +2376,8 @@
         "ar": "سنسوداين فرشاة أسنان مالتي كير متوسطة (1+1 مجاناً)",
         "en": "Sensodyne Multi Care Toothbrush Medium (1+1 Free)"
       },
-      "price": 320.0,
-      "sale_price": 160.0,
+      "price": 288.0,
+      "sale_price": 144.0,
       "stock": 1
     },
     "pending": false
@@ -1804,8 +2410,8 @@
         "ar": "سنسوداين فرشاة أسنان مالتي كير ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Multi Care Toothbrush Soft (1+1 Free)"
       },
-      "price": 320.0,
-      "sale_price": 160.0,
+      "price": 288.0,
+      "sale_price": 144.0,
       "stock": 2
     },
     "pending": false
@@ -1838,8 +2444,8 @@
         "ar": "سنسوداين فرشاة أسنان ديب كلين ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Deep Clean Toothbrush Soft (1+1 Free)"
       },
-      "price": 320.0,
-      "sale_price": 160.0,
+      "price": 288.0,
+      "sale_price": 144.0,
       "stock": 1
     },
     "pending": false
@@ -1871,8 +2477,8 @@
         "ar": "سنسوداين فرشاة أسنان الحماية الكاملة متوسطة (1+1 مجاناً)",
         "en": "Sensodyne Complete Protection Toothbrush Medium (1+1 Free)"
       },
-      "price": 351.0,
-      "sale_price": 175.5,
+      "price": 315.9,
+      "sale_price": 157.95,
       "stock": 2
     },
     "pending": false
@@ -1905,8 +2511,8 @@
         "ar": "سنسوداين فرشاة أسنان رابيد ريليف ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Rapid Relief Toothbrush Soft (1+1 Free)"
       },
-      "price": 351.0,
-      "sale_price": 175.5,
+      "price": 315.9,
+      "sale_price": 157.95,
       "stock": 3
     },
     "pending": false
@@ -1939,8 +2545,8 @@
         "ar": "سنسوداين فرشاة أسنان ترميم وحماية ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Repair & Protect Toothbrush Soft (1+1 Free)"
       },
-      "price": 374.5,
-      "sale_price": 187.25,
+      "price": 338.18,
+      "sale_price": 169.09,
       "stock": 3
     },
     "pending": false
@@ -2237,7 +2843,6 @@
     "pending": false
   },
   "61647489": {
-    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 61647489,
@@ -2251,11 +2856,21 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 61647489,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5053b3786a7275b8c7e14f88e320db4c9ca758de99156a32906d8d0a4f31816f",
+      "name": {
+        "ar": "تورتا رولز كيك رول بحشوة كريمة الموز والكراميل (1 قطعة)",
+        "en": "Torta Rolls Rolled Cake with Banana Cream & Caramel (1 Pc)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "61647505": {
-    "gone_since": "2026-12-27T14:00:53.716012+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 61647505,
@@ -2269,7 +2884,19 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 61647505,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/de3990ea97154f0c4f2550a96dcc2a7a5aba34242b5a7dfc11910f7cd20a3fba",
+      "left": 1,
+      "name": {
+        "ar": "لامبادا كرواسان بحشوة الشوكولاتة والبندق  قطعة(50g)",
+        "en": "Lambada Croissant Mix Chocolate & Hazelnut 1 Pc (50g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "61717740": {
@@ -2319,7 +2946,6 @@
     "pending": false
   },
   "62439337": {
-    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 80.0,
       "id": 62439337,
@@ -2333,7 +2959,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 80.0,
+      "id": 62439337,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9eb34e63f6d7afb041fb41ce7218e6c1af959c45cd35a676f5b9e935f77e17f6",
+      "name": {
+        "ar": "اولكر بسكويت شاى36 جم",
+        "en": "Ulker Tea Biscuits (36g)"
+      },
+      "price": 5.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "63921174": {
@@ -2383,7 +3020,6 @@
     "pending": false
   },
   "64032181": {
-    "gone_since": "2026-12-27T18:55:48.894250+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 64032181,
@@ -2397,7 +3033,18 @@
       "sale_price": 213.5,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 64032181,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/138e34ad92344caa93c5f97a5c18e394124f71f425ed76b60ac4a4f948b392f3",
+      "name": {
+        "ar": "بايسري معجون الكاري الأصفر (400جم)",
+        "en": "Bysri Yellow Curry Paste (400gm)"
+      },
+      "price": 427.0,
+      "sale_price": 213.5,
+      "stock": 1
+    },
     "pending": false
   },
   "64116166": {
@@ -2558,6 +3205,94 @@
     },
     "pending": false
   },
+  "66912573": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 66912573,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0dfdfe4a51a34dd9c10aafc9c492338b1bf38f82a1d24b2e1036133ceae70e6d",
+      "name": {
+        "ar": "أكس سبراي مزيل للعرق بلاك للرجال 3 عبوات (150مل)",
+        "en": "Axe Deodorant Spray Black Temptation For Men Pack Of 3 (150ml)"
+      },
+      "price": 645.0,
+      "reason": "new_discount",
+      "sale_price": 290.25,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 66912573,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0dfdfe4a51a34dd9c10aafc9c492338b1bf38f82a1d24b2e1036133ceae70e6d",
+      "name": {
+        "ar": "أكس سبراي مزيل للعرق بلاك للرجال 3 عبوات (150مل)",
+        "en": "Axe Deodorant Spray Black Temptation For Men Pack Of 3 (150ml)"
+      },
+      "price": 645.0,
+      "sale_price": 290.25,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "67118095": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 67118095,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e400109da3ae701159108ca392784f9e56da4c3913030f770e93b73164d286bc",
+      "name": {
+        "ar": "ايرمان مشروب عالى البروتين بالشيكولاتة (330مل) 4 عبوات",
+        "en": "Ehrmann High Protein Choco Drink (330ml) Pack of 4"
+      },
+      "price": 500.0,
+      "reason": "new_discount",
+      "sale_price": 225.0,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 67118095,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e400109da3ae701159108ca392784f9e56da4c3913030f770e93b73164d286bc",
+      "name": {
+        "ar": "ايرمان مشروب عالى البروتين بالشيكولاتة (330مل) 4 عبوات",
+        "en": "Ehrmann High Protein Choco Drink (330ml) Pack of 4"
+      },
+      "price": 500.0,
+      "sale_price": 225.0,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "68340271": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 68340271,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5c3b61a71af4710c0f4600eee77fcabcf053fd64b51ba084518f696d331fcbaf",
+      "left": 1,
+      "name": {
+        "ar": "برايفت فوط صحيه رفيعه لليل (3x14 فوطه)",
+        "en": "Private Thin Night Pads (3x14 Pads)"
+      },
+      "price": 465.0,
+      "reason": "new_discount",
+      "sale_price": 209.25,
+      "stock": 1,
+      "usual": 267.0
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 68340271,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5c3b61a71af4710c0f4600eee77fcabcf053fd64b51ba084518f696d331fcbaf",
+      "left": 1,
+      "name": {
+        "ar": "برايفت فوط صحيه رفيعه لليل (3x14 فوطه)",
+        "en": "Private Thin Night Pads (3x14 Pads)"
+      },
+      "price": 465.0,
+      "sale_price": 209.25,
+      "stock": 1,
+      "usual": 267.0
+    },
+    "pending": false
+  },
   "7115033": {
     "gone_since": "2026-12-24T00:30:43.016191+00:00",
     "notified": {
@@ -2593,6 +3328,34 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "7175948": {
+    "notified": {
+      "discount_percent": 60.0,
+      "id": 7175948,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/60b014aa5fdb9c726451e54a91a6dc16eff7b7732d7e2b5a88ee43558b2333da",
+      "name": {
+        "ar": "اوكسي مسحوق غسيل للغسالات اوتوماتيك لافندر 2 في1 +1 كيلو زيادة (9 كيلو)",
+        "en": "Oxi Automatic Wash Detergent Powder Lavender 2-in-1 +1Kilo Extra (9Kg)"
+      },
+      "price": 604.5,
+      "reason": "new_discount",
+      "sale_price": 241.8,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 7175948,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/60b014aa5fdb9c726451e54a91a6dc16eff7b7732d7e2b5a88ee43558b2333da",
+      "name": {
+        "ar": "اوكسي مسحوق غسيل للغسالات اوتوماتيك لافندر 2 في1 +1 كيلو زيادة (9 كيلو)",
+        "en": "Oxi Automatic Wash Detergent Powder Lavender 2-in-1 +1Kilo Extra (9Kg)"
+      },
+      "price": 604.5,
+      "sale_price": 241.8,
+      "stock": 2
+    },
     "pending": false
   },
   "730136": {
@@ -2632,6 +3395,62 @@
     "observed": null,
     "pending": false
   },
+  "76793799": {
+    "notified": {
+      "discount_percent": 60.0,
+      "id": 76793799,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/93357733ff0aae695a06acf357b6d9b8b42965a698cc173907a5573b5449bbde",
+      "name": {
+        "ar": "3x فام بيف كباب حلة بقري مجمد (500 جرام)",
+        "en": "3x Fam Beef Frozen Beef Kabab (500g)"
+      },
+      "price": 927.0,
+      "reason": "new_discount",
+      "sale_price": 370.8,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 76793799,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/93357733ff0aae695a06acf357b6d9b8b42965a698cc173907a5573b5449bbde",
+      "name": {
+        "ar": "3x فام بيف كباب حلة بقري مجمد (500 جرام)",
+        "en": "3x Fam Beef Frozen Beef Kabab (500g)"
+      },
+      "price": 927.0,
+      "sale_price": 370.8,
+      "stock": 2
+    },
+    "pending": false
+  },
+  "76795336": {
+    "notified": {
+      "discount_percent": 55.0,
+      "id": 76795336,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/834be86259349d3e10990e9f4f84301d9999132b003fa507b2e34d7f637b4ed8",
+      "name": {
+        "ar": "3x فام بيف لحم مفروم متبل (500 جرام)",
+        "en": "3x Fam Beef Frozen Marinated Minced Meat (500g)"
+      },
+      "price": 849.0,
+      "reason": "new_discount",
+      "sale_price": 382.05,
+      "stock": 2
+    },
+    "observed": {
+      "discount_percent": 55.0,
+      "id": 76795336,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/834be86259349d3e10990e9f4f84301d9999132b003fa507b2e34d7f637b4ed8",
+      "name": {
+        "ar": "3x فام بيف لحم مفروم متبل (500 جرام)",
+        "en": "3x Fam Beef Frozen Marinated Minced Meat (500g)"
+      },
+      "price": 849.0,
+      "sale_price": 382.05,
+      "stock": 2
+    },
+    "pending": false
+  },
   "77464094": {
     "gone_since": "2026-12-27T02:20:50.081503+00:00",
     "notified": {
@@ -2649,6 +3468,34 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "7802865": {
+    "notified": {
+      "discount_percent": 90.909,
+      "id": 7802865,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-4-3.png",
+      "name": {
+        "ar": "فلامنكو سودانى بافس (63-57 جم)",
+        "en": "Flaminco Peanut Puffs (57-63g)"
+      },
+      "price": 11.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.909,
+      "id": 7802865,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-4-3.png",
+      "name": {
+        "ar": "فلامنكو سودانى بافس (63-57 جم)",
+        "en": "Flaminco Peanut Puffs (57-63g)"
+      },
+      "price": 11.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "78034350": {
@@ -2803,7 +3650,6 @@
     "pending": false
   },
   "903216": {
-    "gone_since": "2026-12-27T14:06:46.526192+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 903216,
@@ -2817,7 +3663,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 903216,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1374feca2424fa5fa619a7add68f2290a96f3ef41f8357ff59348a62fd923417",
+      "name": {
+        "ar": "تشكلتس لبان بنكهة الفراولة (10 قطعة)",
+        "en": "Chiclets Gum With Strawberry (10 Pcs)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "938596": {
