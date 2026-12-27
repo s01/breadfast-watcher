@@ -401,6 +401,7 @@
     "pending": false
   },
   "22788073": {
+    "gone_since": "2026-12-27T14:15:43.261690+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 22788073,
@@ -414,18 +415,7 @@
       "sale_price": 110.0,
       "stock": 5
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22788073,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/9f1eff9160130176714d624a5ed23ce452dd2b419d0b1ee16bd927de7a4b862f",
-      "name": {
-        "ar": "كوين باي لورد لوشن مرطب للجسم برائحة الفانيليا وجوز الهند (200 مل)",
-        "en": "Queen By Lord Hydrating Body Lotion With Vanilla Coconut Scent (200ml)"
-      },
-      "price": 220.0,
-      "sale_price": 110.0,
-      "stock": 5
-    },
+    "observed": null,
     "pending": false
   },
   "22788197": {
@@ -1142,6 +1132,7 @@
     "pending": false
   },
   "53128519": {
+    "gone_since": "2026-12-27T14:15:43.261690+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 53128519,
@@ -1160,14 +1151,13 @@
       "discount_percent": 50.0,
       "id": 53128519,
       "image": "https://cdn.breadfast.com/wp-content/uploads/c15fa4aca449ba8662de6c62cafdb3bd4f3538a7a79505bbbd2b94d05bed5f75",
-      "left": 1,
       "name": {
         "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة التفاح الأخضر (540 غرام)",
         "en": "Evolve Creatine Monohydrate Gummies Green Apple 30 Serv (540g)"
       },
       "price": 1000.0,
       "sale_price": 500.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -1353,18 +1343,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 93.333,
-      "id": 57489106,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/50d30f6428596182189ff5bfcf4f24f73163577f9ca989e84f8926a957f2b510",
-      "name": {
-        "ar": "تودو بومب بكريمة البندق (قطعة)",
-        "en": "Todo Bomb Hazelnut Cream (Piece)"
-      },
-      "price": 15.0,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "60673187": {
@@ -2157,6 +2136,7 @@
     "pending": false
   },
   "71188324": {
+    "gone_since": "2026-12-27T14:15:43.261690+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 71188324,
@@ -2175,14 +2155,13 @@
       "discount_percent": 50.0,
       "id": 71188324,
       "image": "https://cdn.breadfast.com/wp-content/uploads/53584e27693c69fdcf5d78bd34a5105b25beaec4a6b9aa892de25e1df8f90f7e",
-      "left": 1,
       "name": {
         "ar": "إيفولف كرياتين اول يو نيد 40 سكوب (252 غرام)",
         "en": "Evolve Creatine + All You Need 40 serv (252g)"
       },
       "price": 750.0,
       "sale_price": 375.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
