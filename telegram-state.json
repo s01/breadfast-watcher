@@ -204,6 +204,7 @@
     "pending": false
   },
   "14775706": {
+    "gone_since": "2026-12-27T16:25:49.042867+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 14775706,
@@ -217,18 +218,7 @@
       "sale_price": 66.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 14775706,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Capture-37.png",
-      "name": {
-        "ar": "(ناتورستا مستردة (266 جم",
-        "en": "Naturesta Mustard Yellow (266g)"
-      },
-      "price": 132.0,
-      "sale_price": 66.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "15004578": {
@@ -1664,7 +1654,7 @@
       },
       "price": 315.0,
       "sale_price": 157.5,
-      "stock": 6
+      "stock": 5
     },
     "pending": false
   },
@@ -2464,6 +2454,7 @@
     "pending": false
   },
   "64455230": {
+    "gone_since": "2026-12-27T16:25:49.042867+00:00",
     "notified": {
       "discount_percent": 70.0,
       "id": 64455230,
@@ -2481,14 +2472,13 @@
       "discount_percent": 70.0,
       "id": 64455230,
       "image": "https://i.ibb.co/FqgXCGZ9/White.png",
-      "left": 2,
       "name": {
         "ar": "داريا ذرة حلوة (425 جم)",
         "en": "Daria Sweet Corn (425gm)"
       },
       "price": 122.5,
       "sale_price": 36.75,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -2614,14 +2604,14 @@
       "discount_percent": 70.0,
       "id": 66501176,
       "image": "https://cdn.breadfast.com/wp-content/uploads/55a2bf6094e8a30108e297affd391df18bde88bb527e7aeafadfe83abe7a0b31",
-      "left": 3,
+      "left": 1,
       "name": {
         "ar": "دولاتو سامر فافز (50 ميني)",
         "en": "Dolato Summer Faves (50 Minis)"
       },
       "price": 1260.0,
       "sale_price": 378.0,
-      "stock": 3
+      "stock": 1
     },
     "pending": false
   },
@@ -2732,18 +2722,7 @@
       "sale_price": 33.5,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 78034352,
-      "image": "https://i.ibb.co/Cpf30H0W/white-backgroumd.jpg",
-      "name": {
-        "ar": "الضحي لسان العصفور (١كيلو)",
-        "en": "Al Doha Ozro (1Kg)"
-      },
-      "price": 67.0,
-      "sale_price": 33.5,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "79503610": {
