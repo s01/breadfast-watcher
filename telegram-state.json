@@ -55,6 +55,7 @@
     "pending": false
   },
   "16873084": {
+    "gone_since": "2026-12-27T05:50:41.937685+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 16873084,
@@ -78,7 +79,7 @@
       },
       "price": 15.0,
       "sale_price": 1.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
