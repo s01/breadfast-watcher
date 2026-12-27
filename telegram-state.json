@@ -513,6 +513,7 @@
     "pending": false
   },
   "27106625": {
+    "gone_since": "2026-12-27T15:41:46.717087+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 27106625,
@@ -527,19 +528,7 @@
       "sale_price": 142.5,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 27106625,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Queen-By-Lord-Foam-1000X10006222001567021.png",
-      "left": 2,
-      "name": {
-        "ar": "كوين باي لورد كريم الحلاقة للسيدات (200مل)",
-        "en": "Queen By Lord New Shaving Foam For Women (200ml)"
-      },
-      "price": 285.0,
-      "sale_price": 142.5,
-      "stock": 2
-    },
+    "observed": null,
     "pending": false
   },
   "279189": {
@@ -579,6 +568,7 @@
     "pending": false
   },
   "31706103": {
+    "gone_since": "2026-12-27T15:41:46.717087+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 31706103,
@@ -593,19 +583,7 @@
       "sale_price": 696.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 31706103,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e6996b7903033ccb0a6b8edb56c56798efce18391439ddde3eb7200d61e9ed95",
-      "left": 1,
-      "name": {
-        "ar": "كوين من لورد – مجموعة الجمال المطلقة",
-        "en": "Queen By Lord - Ultimate Beauty Kit"
-      },
-      "price": 1392.0,
-      "sale_price": 696.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "3367277": {
@@ -721,6 +699,7 @@
     "pending": false
   },
   "35581965": {
+    "gone_since": "2026-12-27T15:41:46.717087+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 35581965,
@@ -734,18 +713,7 @@
       "sale_price": 150.0,
       "stock": 4
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 35581965,
-      "image": "https://i.ibb.co/7NWM4cFT/4.jpg",
-      "name": {
-        "ar": "كوين باي لورد كريم واقي شمس للوجه والجسم (SPF 50)",
-        "en": "Queen by Lord Face & Body Sunscreen Cream (SPF 50)"
-      },
-      "price": 300.0,
-      "sale_price": 150.0,
-      "stock": 4
-    },
+    "observed": null,
     "pending": false
   },
   "36490386": {
@@ -2032,6 +2000,7 @@
     "pending": false
   },
   "64032181": {
+    "gone_since": "2026-12-27T15:41:46.717087+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 64032181,
@@ -2045,18 +2014,7 @@
       "sale_price": 213.5,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 64032181,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/138e34ad92344caa93c5f97a5c18e394124f71f425ed76b60ac4a4f948b392f3",
-      "name": {
-        "ar": "بايسري معجون الكاري الأصفر (400جم)",
-        "en": "Bysri Yellow Curry Paste (400gm)"
-      },
-      "price": 427.0,
-      "sale_price": 213.5,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "64499108": {
