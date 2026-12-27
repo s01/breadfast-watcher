@@ -1,4 +1,32 @@
 {
+  "1018742": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 1018742,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d05ff20d97c529d12c3e546f4e159608d6e91a94d4307c97d9a50e6baffab3d9",
+      "name": {
+        "ar": "الملكة مكرونة اسباجيتي (1 كيلو)",
+        "en": "El Maleka Spaghetti Pasta (1Kg)"
+      },
+      "price": 42.5,
+      "reason": "new_discount",
+      "sale_price": 21.25,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 1018742,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d05ff20d97c529d12c3e546f4e159608d6e91a94d4307c97d9a50e6baffab3d9",
+      "name": {
+        "ar": "الملكة مكرونة اسباجيتي (1 كيلو)",
+        "en": "El Maleka Spaghetti Pasta (1Kg)"
+      },
+      "price": 42.5,
+      "sale_price": 21.25,
+      "stock": 1
+    },
+    "pending": false
+  },
   "1018974": {
     "gone_since": "2026-12-27T00:02:19.299461+00:00",
     "notified": {
@@ -18,7 +46,6 @@
     "pending": false
   },
   "1018985": {
-    "gone_since": "2026-12-27T05:25:45.612590+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 1018985,
@@ -32,7 +59,18 @@
       "sale_price": 10.8,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 1018985,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/01/6223001510826-sperintini.png",
+      "name": {
+        "ar": "ايطاليانو مكرونة سربنتيني (400 جرام)",
+        "en": "Italiano Serpentini Pasta (400g)"
+      },
+      "price": 27.0,
+      "sale_price": 10.8,
+      "stock": 1
+    },
     "pending": false
   },
   "1081612": {
@@ -52,6 +90,90 @@
       "stock": 2
     },
     "observed": null,
+    "pending": false
+  },
+  "1169257": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 1169257,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/6222001555936.png",
+      "name": {
+        "ar": "لورد كوين كارت 4 ماكينة كوين تريبل بلاس (1 قطعة)",
+        "en": "Lord Queen 4 Disposable Razors Triple Blades Plus Lubrastripe & Rubber Handle (1 Pcs)"
+      },
+      "price": 70.0,
+      "reason": "new_discount",
+      "sale_price": 35.0,
+      "stock": 9
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 1169257,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/6222001555936.png",
+      "name": {
+        "ar": "لورد كوين كارت 4 ماكينة كوين تريبل بلاس (1 قطعة)",
+        "en": "Lord Queen 4 Disposable Razors Triple Blades Plus Lubrastripe & Rubber Handle (1 Pcs)"
+      },
+      "price": 70.0,
+      "sale_price": 35.0,
+      "stock": 9
+    },
+    "pending": false
+  },
+  "14002239": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 14002239,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/10/Capture-196.png",
+      "name": {
+        "ar": "الضحى ارز شرقى (324 جم)",
+        "en": "Al Doha Sharqi Rice (324g)"
+      },
+      "price": 33.0,
+      "reason": "new_discount",
+      "sale_price": 16.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 14002239,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/10/Capture-196.png",
+      "name": {
+        "ar": "الضحى ارز شرقى (324 جم)",
+        "en": "Al Doha Sharqi Rice (324g)"
+      },
+      "price": 33.0,
+      "sale_price": 16.5,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "14775706": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 14775706,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Capture-37.png",
+      "name": {
+        "ar": "(ناتورستا مستردة (266 جم",
+        "en": "Naturesta Mustard Yellow (266g)"
+      },
+      "price": 132.0,
+      "reason": "new_discount",
+      "sale_price": 66.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 14775706,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Capture-37.png",
+      "name": {
+        "ar": "(ناتورستا مستردة (266 جم",
+        "en": "Naturesta Mustard Yellow (266g)"
+      },
+      "price": 132.0,
+      "sale_price": 66.0,
+      "stock": 1
+    },
     "pending": false
   },
   "16873084": {
@@ -88,6 +210,34 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "20768554": {
+    "notified": {
+      "discount_percent": 93.333,
+      "id": 20768554,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/05/Bab-El-Sham-Ranch-Dressing-1.png",
+      "name": {
+        "ar": "باب الشام خلطة سطلة رانش (15 جم )",
+        "en": "Bab elsham Ranch Dressing Salad (15g)"
+      },
+      "price": 15.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 20768554,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/05/Bab-El-Sham-Ranch-Dressing-1.png",
+      "name": {
+        "ar": "باب الشام خلطة سطلة رانش (15 جم )",
+        "en": "Bab elsham Ranch Dressing Salad (15g)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "22685622": {
@@ -414,7 +564,6 @@
     "pending": false
   },
   "33897705": {
-    "gone_since": "2026-12-27T08:00:45.941266+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 33897705,
@@ -428,7 +577,18 @@
       "sale_price": 33.6,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 33897705,
+      "image": "https://i.ibb.co/Nn6YVY37/6223003396220.jpg",
+      "name": {
+        "ar": "دريا محشي كوسة (400 جم)",
+        "en": "Daria Stuffed Zucchini (400 g)"
+      },
+      "price": 84.0,
+      "sale_price": 33.6,
+      "stock": 1
+    },
     "pending": false
   },
   "36490386": {
@@ -504,7 +664,6 @@
     "pending": false
   },
   "42353493": {
-    "gone_since": "2026-12-27T07:40:42.243130+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 42353493,
@@ -518,7 +677,18 @@
       "sale_price": 76.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 42353493,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/402bbb5ceaf872da3b6150d0f8c604154f52fdc156bfb639d8f81b4974e45a8c",
+      "name": {
+        "ar": "هيرو برو بروبيوتيك – قطرات فموية (7.5 مل)",
+        "en": "Hero Pro Probiotics Oral Drops (7.5Ml)"
+      },
+      "price": 190.0,
+      "sale_price": 76.0,
+      "stock": 1
+    },
     "pending": false
   },
   "43344747": {
@@ -537,6 +707,34 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "44656865": {
+    "notified": {
+      "discount_percent": 60.0,
+      "id": 44656865,
+      "image": "https://i.ibb.co/ynTVCJQT/Capture.png",
+      "name": {
+        "ar": "ليتشي جرانولا شيكولاته (٣٠٠جم)",
+        "en": "Lychee Peanut Butter Dark Chocolate (300g)"
+      },
+      "price": 185.0,
+      "reason": "new_discount",
+      "sale_price": 74.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 44656865,
+      "image": "https://i.ibb.co/ynTVCJQT/Capture.png",
+      "name": {
+        "ar": "ليتشي جرانولا شيكولاته (٣٠٠جم)",
+        "en": "Lychee Peanut Butter Dark Chocolate (300g)"
+      },
+      "price": 185.0,
+      "sale_price": 74.0,
+      "stock": 1
+    },
     "pending": false
   },
   "44790480": {
@@ -773,6 +971,34 @@
       "stock": 6
     },
     "observed": null,
+    "pending": false
+  },
+  "53720302": {
+    "notified": {
+      "discount_percent": 90.909,
+      "id": 53720302,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d8fe04abdb21962a158d120622ec5c159b1caf540e0658c5a7b4b55640272fa5",
+      "name": {
+        "ar": "مكفيتز بسكويت جولدن أوت ميني (60جم)",
+        "en": "Mcvities Biscuits Golden Oat Minis (60g)"
+      },
+      "price": 11.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.909,
+      "id": 53720302,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d8fe04abdb21962a158d120622ec5c159b1caf540e0658c5a7b4b55640272fa5",
+      "name": {
+        "ar": "مكفيتز بسكويت جولدن أوت ميني (60جم)",
+        "en": "Mcvities Biscuits Golden Oat Minis (60g)"
+      },
+      "price": 11.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "56593081": {
@@ -1357,6 +1583,34 @@
       "price": 1200.0,
       "sale_price": 600.0,
       "stock": 0
+    },
+    "pending": false
+  },
+  "61647489": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 61647489,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5053b3786a7275b8c7e14f88e320db4c9ca758de99156a32906d8d0a4f31816f",
+      "name": {
+        "ar": "تورتا رولز كيك رول بحشوة كريمة الموز والكراميل (1 قطعة)",
+        "en": "Torta Rolls Rolled Cake with Banana Cream & Caramel (1 Pc)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 61647489,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5053b3786a7275b8c7e14f88e320db4c9ca758de99156a32906d8d0a4f31816f",
+      "name": {
+        "ar": "تورتا رولز كيك رول بحشوة كريمة الموز والكراميل (1 قطعة)",
+        "en": "Torta Rolls Rolled Cake with Banana Cream & Caramel (1 Pc)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
     },
     "pending": false
   },
