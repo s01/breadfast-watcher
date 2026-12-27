@@ -1,5 +1,6 @@
 {
   "1018974": {
+    "gone_since": "2026-12-27T00:02:19.299461+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 1018974,
@@ -23,7 +24,7 @@
       },
       "price": 27.0,
       "sale_price": 13.5,
-      "stock": 4
+      "stock": 0
     },
     "pending": false
   },
