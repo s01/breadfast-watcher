@@ -1,10 +1,5 @@
 {
-  "fresh": [
-    [
-      "grocery",
-      "December Madness"
-    ]
-  ],
+  "fresh": [],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
