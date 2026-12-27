@@ -622,18 +622,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.909,
-      "id": 45450311,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/c2ffc09a715e609853479aabf03bb19a5ecf530f53578199708a27bba1966ce8",
-      "name": {
-        "ar": "جولي بسكويت (8 قطع)",
-        "en": "Jolie Biscuits (8Pcs)"
-      },
-      "price": 11.0,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "46183031": {
