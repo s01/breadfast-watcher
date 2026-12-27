@@ -175,6 +175,7 @@
     "pending": false
   },
   "1413189": {
+    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 50.004,
       "id": 1413189,
@@ -198,7 +199,7 @@
       },
       "price": 113.25,
       "sale_price": 56.62,
-      "stock": 6
+      "stock": 0
     },
     "pending": false
   },
@@ -878,6 +879,7 @@
     "pending": false
   },
   "339257": {
+    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 55.004,
       "id": 339257,
@@ -891,18 +893,7 @@
       "sale_price": 31.61,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 55.004,
-      "id": 339257,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-1-1.png",
-      "name": {
-        "ar": "الضحى برغل ناعم (500 جرام)",
-        "en": "Al Doha Bulgur (Burghol-Grit) (500g)"
-      },
-      "price": 70.25,
-      "sale_price": 31.61,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "34531076": {
@@ -964,6 +955,7 @@
     "pending": false
   },
   "35476810": {
+    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 35476810,
@@ -987,11 +979,12 @@
       },
       "price": 185.0,
       "sale_price": 74.0,
-      "stock": 9
+      "stock": 0
     },
     "pending": false
   },
   "35581965": {
+    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 35581965,
@@ -1005,19 +998,7 @@
       "sale_price": 150.0,
       "stock": 4
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 35581965,
-      "image": "https://i.ibb.co/7NWM4cFT/4.jpg",
-      "left": 3,
-      "name": {
-        "ar": "كوين باي لورد كريم واقي شمس للوجه والجسم (SPF 50)",
-        "en": "Queen by Lord Face & Body Sunscreen Cream (SPF 50)"
-      },
-      "price": 300.0,
-      "sale_price": 150.0,
-      "stock": 3
-    },
+    "observed": null,
     "pending": false
   },
   "36490386": {
@@ -1212,6 +1193,7 @@
     "pending": false
   },
   "446931": {
+    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 446931,
@@ -1226,19 +1208,7 @@
       "stock": 11,
       "usual": 43.25
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 446931,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/1584620646_498_45423_21-removebg-preview.png",
-      "name": {
-        "ar": "جهينه زبادي يوناني 2% نصف دسم (180 جرام)",
-        "en": "Juhayna Greek Yogurt 2% Fat Half (180g)"
-      },
-      "price": 45.0,
-      "sale_price": 22.5,
-      "stock": 11,
-      "usual": 43.25
-    },
+    "observed": null,
     "pending": false
   },
   "446933": {
@@ -1256,18 +1226,7 @@
       "sale_price": 22.5,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 446933,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/8d55b6422e25eaca1fce9614ae29910058aca488bca4d3d3ff812e07ee84484a",
-      "name": {
-        "ar": "جهينه زبادي يوناني 0.2% خالي الدسم (180 جرام)",
-        "en": "Juhayna Greek Yogurt 0.2% Fat Free (180g)"
-      },
-      "price": 45.0,
-      "sale_price": 22.5,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "44790480": {
@@ -1399,6 +1358,7 @@
     "pending": false
   },
   "5041247": {
+    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 5041247,
@@ -1412,18 +1372,7 @@
       "sale_price": 15.75,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 5041247,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/3964ab4477af34e6975ad806248c0bb9d8e4e344f59cc0bd59ecffadcdf60475",
-      "name": {
-        "ar": "الرشيدى الميزان عسل اسود بلاستيك (320 جم)",
-        "en": "El Rashidi El Mizan Molasses (320g)"
-      },
-      "price": 31.5,
-      "sale_price": 15.75,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "50902005": {
@@ -1720,6 +1669,7 @@
     "pending": false
   },
   "56405920": {
+    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 70.0,
       "id": 56405920,
@@ -1733,18 +1683,7 @@
       "sale_price": 55.8,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 70.0,
-      "id": 56405920,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/4daaca6bd557039207ec01fa8adb34fea34714763f55235160435fad737afd6d",
-      "name": {
-        "ar": "ديبسي بيتسي شيري في شيكولاته خاليه من السكر",
-        "en": "Dipsy Bitsy Cherries Dipped in Sugar Free Chocolate"
-      },
-      "price": 186.0,
-      "sale_price": 55.8,
-      "stock": 7
-    },
+    "observed": null,
     "pending": false
   },
   "56593081": {
@@ -2507,6 +2446,7 @@
     "pending": false
   },
   "64116166": {
+    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 64116166,
@@ -2520,19 +2460,7 @@
       "sale_price": 25.0,
       "stock": 6
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 64116166,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/c1fc615e2b800b3fa457aaed75d32820122ceafa0746accb4428349d7b6a9040",
-      "left": 1,
-      "name": {
-        "ar": "هاي برو جريك زبادي فراولة (200 جم)",
-        "en": "HIPRO Greek Strawberry Yogurt (200g)"
-      },
-      "price": 50.0,
-      "sale_price": 25.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "64455230": {
@@ -2553,6 +2481,7 @@
       "discount_percent": 70.0,
       "id": 64455230,
       "image": "https://i.ibb.co/FqgXCGZ9/White.png",
+      "left": 2,
       "name": {
         "ar": "داريا ذرة حلوة (425 جم)",
         "en": "Daria Sweet Corn (425gm)"
@@ -2614,18 +2543,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 93.103,
-      "id": 66417229,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1f49d825ae4127736236fe8053ff24d7bba7f6478390f9020498e73de2c05211",
-      "name": {
-        "ar": "(ماجى حواوشى ميكس حار (35 جم",
-        "en": "Maggi Hawawshi Mix Spicy (35gm)"
-      },
-      "price": 14.5,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "66501165": {
@@ -2673,6 +2591,36 @@
       },
       "price": 672.0,
       "sale_price": 336.0,
+      "stock": 3
+    },
+    "pending": false
+  },
+  "66501176": {
+    "notified": {
+      "discount_percent": 70.0,
+      "id": 66501176,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/55a2bf6094e8a30108e297affd391df18bde88bb527e7aeafadfe83abe7a0b31",
+      "left": 3,
+      "name": {
+        "ar": "دولاتو سامر فافز (50 ميني)",
+        "en": "Dolato Summer Faves (50 Minis)"
+      },
+      "price": 1260.0,
+      "reason": "new_discount",
+      "sale_price": 378.0,
+      "stock": 3
+    },
+    "observed": {
+      "discount_percent": 70.0,
+      "id": 66501176,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/55a2bf6094e8a30108e297affd391df18bde88bb527e7aeafadfe83abe7a0b31",
+      "left": 3,
+      "name": {
+        "ar": "دولاتو سامر فافز (50 ميني)",
+        "en": "Dolato Summer Faves (50 Minis)"
+      },
+      "price": 1260.0,
+      "sale_price": 378.0,
       "stock": 3
     },
     "pending": false
@@ -2964,18 +2912,7 @@
       "sale_price": 150.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 988257,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/fd58a9b32a9acbd8614eb697a8b3a26f317bbad5b015e7e9ff611f462c4e7dc1",
-      "name": {
-        "ar": "نسكافيه كلاسيك باوتش (200 جرام)",
-        "en": "Nescafe Classic Coffee Pouch (200g)"
-      },
-      "price": 300.0,
-      "sale_price": 150.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   }
 }
