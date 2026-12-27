@@ -50,18 +50,7 @@
       "sale_price": 10.8,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 60.0,
-      "id": 1018985,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/01/6223001510826-sperintini.png",
-      "name": {
-        "ar": "ايطاليانو مكرونة سربنتيني (400 جرام)",
-        "en": "Italiano Serpentini Pasta (400g)"
-      },
-      "price": 27.0,
-      "sale_price": 10.8,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "1081612": {
@@ -365,6 +354,7 @@
       "discount_percent": 50.0,
       "id": 21505846,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2024/06/TK-125g.png",
+      "left": 1,
       "name": {
         "ar": "هاينز كاتشب (125 جم)",
         "en": "Heinz Ketchup (125g)"
@@ -763,7 +753,18 @@
       "sale_price": 11.2,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 65.0,
+      "id": 279189,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/bee6bb487479520d3f14088e3a9962dc73e5dd222e690b41d119234ace811a05",
+      "name": {
+        "ar": "ريچينا مكرونة فيوزيللي (400 جرام)",
+        "en": "Regina Fusilli Pasta (400g)"
+      },
+      "price": 32.0,
+      "sale_price": 11.2,
+      "stock": 0
+    },
     "pending": false
   },
   "2992763": {
@@ -1028,7 +1029,6 @@
     "pending": false
   },
   "39305083": {
-    "gone_since": "2026-12-27T16:10:47.005686+00:00",
     "notified": {
       "discount_percent": 90.698,
       "id": 39305083,
@@ -1042,7 +1042,18 @@
       "sale_price": 1.0,
       "stock": 11
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.698,
+      "id": 39305083,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e00cc32a8fa2bc2e360c17fe520be28a8bac88598df18328f185a7ac79f494dd",
+      "name": {
+        "ar": "ماكفيتيز جوي كريم تشيز كيك بالتوت 6 قطع (42غ)",
+        "en": "Mcvitie's Joy Berry Cheesecake Cream 6Pcs (42g)"
+      },
+      "price": 10.75,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "41397925": {
@@ -1147,7 +1158,6 @@
     "pending": false
   },
   "43344748": {
-    "gone_since": "2026-12-27T16:05:48.164358+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 43344748,
@@ -1161,7 +1171,18 @@
       "sale_price": 1.0,
       "stock": 11
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 43344748,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a128163a7286c2214ccc225604c23991ce6e846f21a14f2f863680708168591d",
+      "name": {
+        "ar": "كلورتس علكة بنكهة القرفة والنعناع (12 قطعة)",
+        "en": "Clorets Cinnamint Chewing Gum (12 Pcs)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "44656865": {
@@ -1648,13 +1669,14 @@
       "discount_percent": 50.0,
       "id": 54954828,
       "image": "https://cdn.breadfast.com/wp-content/uploads/66e832c880420c1a4801904e8b641761c7edc958387eea4c57b615c79cdb3c50",
+      "left": 2,
       "name": {
         "ar": "3x بريدفاست أم علي (130 جم)",
         "en": "3x Breadfast Om Ali (130g)"
       },
       "price": 315.0,
       "sale_price": 157.5,
-      "stock": 4
+      "stock": 2
     },
     "pending": false
   },
@@ -1732,7 +1754,6 @@
     "pending": false
   },
   "57489106": {
-    "gone_since": "2026-12-27T14:00:53.716012+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 57489106,
@@ -1746,7 +1767,19 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 57489106,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/50d30f6428596182189ff5bfcf4f24f73163577f9ca989e84f8926a957f2b510",
+      "left": 1,
+      "name": {
+        "ar": "تودو بومب بكريمة البندق (قطعة)",
+        "en": "Todo Bomb Hazelnut Cream (Piece)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "60673187": {
@@ -2515,7 +2548,18 @@
       "sale_price": 1.0,
       "stock": 6
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.103,
+      "id": 66415594,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b830ced528bd3b5fb75f558de8957cd5559ca0bbc0248ea3dd590a905c4398dd",
+      "name": {
+        "ar": "(ماجى كفتة ميكس حار (35 جم",
+        "en": "Maggi Kofta Mix Spicy (35gm)"
+      },
+      "price": 14.5,
+      "sale_price": 1.0,
+      "stock": 0
+    },
     "pending": false
   },
   "66417229": {
@@ -2533,7 +2577,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.103,
+      "id": 66417229,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1f49d825ae4127736236fe8053ff24d7bba7f6478390f9020498e73de2c05211",
+      "name": {
+        "ar": "(ماجى حواوشى ميكس حار (35 جم",
+        "en": "Maggi Hawawshi Mix Spicy (35gm)"
+      },
+      "price": 14.5,
+      "sale_price": 1.0,
+      "stock": 0
+    },
     "pending": false
   },
   "66501165": {
