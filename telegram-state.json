@@ -198,7 +198,7 @@
       },
       "price": 113.25,
       "sale_price": 56.62,
-      "stock": 11
+      "stock": 6
     },
     "pending": false
   },
@@ -299,18 +299,7 @@
       "sale_price": 171.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 17829167,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/02/Juhayna_6X1_FC-EN-1-1.png",
-      "name": {
-        "ar": "جهينة كرتون  كامل الدسم عرض 6 عبوات وفر 10 جنية (1 لتر)",
-        "en": "Juhayna Full Cream Milk Multipack Pack Of 6 Save 10LE (1L)"
-      },
-      "price": 342.0,
-      "sale_price": 171.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "18616046": {
@@ -332,6 +321,7 @@
     "pending": false
   },
   "1907861": {
+    "gone_since": "2026-12-27T16:10:47.005686+00:00",
     "notified": {
       "discount_percent": 50.007,
       "id": 1907861,
@@ -345,18 +335,7 @@
       "sale_price": 37.4,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 50.007,
-      "id": 1907861,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/pommes-frites-1.png",
-      "name": {
-        "ar": "فارم فريتس بوم فريت (1 كيلو)",
-        "en": "Farm Frites Pomme Frites (1Kg)"
-      },
-      "price": 74.81,
-      "sale_price": 37.4,
-      "stock": 11
-    },
+    "observed": null,
     "pending": false
   },
   "20768554": {
@@ -793,18 +772,7 @@
       "sale_price": 11.2,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 65.0,
-      "id": 279189,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/bee6bb487479520d3f14088e3a9962dc73e5dd222e690b41d119234ace811a05",
-      "name": {
-        "ar": "ريچينا مكرونة فيوزيللي (400 جرام)",
-        "en": "Regina Fusilli Pasta (400g)"
-      },
-      "price": 32.0,
-      "sale_price": 11.2,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "2992763": {
@@ -822,18 +790,7 @@
       "sale_price": 41.0,
       "stock": 6
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 2992763,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-32.png",
-      "name": {
-        "ar": "صن شاين تونة قطعة واحدة سهلة الفتح (200 جرام)",
-        "en": "Sunshine Solid Tuna-Easy Open (200g)"
-      },
-      "price": 82.0,
-      "sale_price": 41.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "30816853": {
@@ -1030,7 +987,7 @@
       },
       "price": 185.0,
       "sale_price": 74.0,
-      "stock": 12
+      "stock": 9
     },
     "pending": false
   },
@@ -1100,6 +1057,7 @@
     "pending": false
   },
   "39305083": {
+    "gone_since": "2026-12-27T16:10:47.005686+00:00",
     "notified": {
       "discount_percent": 90.698,
       "id": 39305083,
@@ -1113,18 +1071,7 @@
       "sale_price": 1.0,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 90.698,
-      "id": 39305083,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e00cc32a8fa2bc2e360c17fe520be28a8bac88598df18328f185a7ac79f494dd",
-      "name": {
-        "ar": "ماكفيتيز جوي كريم تشيز كيك بالتوت 6 قطع (42غ)",
-        "en": "Mcvitie's Joy Berry Cheesecake Cream 6Pcs (42g)"
-      },
-      "price": 10.75,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "41397925": {
@@ -1295,6 +1242,7 @@
     "pending": false
   },
   "446933": {
+    "gone_since": "2026-12-27T16:10:47.005686+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 446933,
@@ -1318,7 +1266,7 @@
       },
       "price": 45.0,
       "sale_price": 22.5,
-      "stock": 9
+      "stock": 0
     },
     "pending": false
   },
@@ -1767,7 +1715,7 @@
       },
       "price": 315.0,
       "sale_price": 157.5,
-      "stock": 8
+      "stock": 6
     },
     "pending": false
   },
@@ -1795,7 +1743,7 @@
       },
       "price": 186.0,
       "sale_price": 55.8,
-      "stock": 10
+      "stock": 7
     },
     "pending": false
   },
@@ -2417,18 +2365,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 61647505,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/de3990ea97154f0c4f2550a96dcc2a7a5aba34242b5a7dfc11910f7cd20a3fba",
-      "name": {
-        "ar": "لامبادا كرواسان بحشوة الشوكولاتة والبندق  قطعة(50g)",
-        "en": "Lambada Croissant Mix Chocolate & Hazelnut 1 Pc (50g)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "61717740": {
@@ -2587,13 +2524,14 @@
       "discount_percent": 50.0,
       "id": 64116166,
       "image": "https://cdn.breadfast.com/wp-content/uploads/c1fc615e2b800b3fa457aaed75d32820122ceafa0746accb4428349d7b6a9040",
+      "left": 1,
       "name": {
         "ar": "هاي برو جريك زبادي فراولة (200 جم)",
         "en": "HIPRO Greek Strawberry Yogurt (200g)"
       },
       "price": 50.0,
       "sale_price": 25.0,
-      "stock": 5
+      "stock": 1
     },
     "pending": false
   },
@@ -2658,18 +2596,7 @@
       "sale_price": 1.0,
       "stock": 6
     },
-    "observed": {
-      "discount_percent": 93.103,
-      "id": 66415594,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/b830ced528bd3b5fb75f558de8957cd5559ca0bbc0248ea3dd590a905c4398dd",
-      "name": {
-        "ar": "(ماجى كفتة ميكس حار (35 جم",
-        "en": "Maggi Kofta Mix Spicy (35gm)"
-      },
-      "price": 14.5,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "66417229": {
@@ -2843,6 +2770,7 @@
     "pending": false
   },
   "78034352": {
+    "gone_since": "2026-12-27T16:10:47.005686+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 78034352,
@@ -2860,14 +2788,13 @@
       "discount_percent": 50.0,
       "id": 78034352,
       "image": "https://i.ibb.co/Cpf30H0W/white-backgroumd.jpg",
-      "left": 1,
       "name": {
         "ar": "الضحي لسان العصفور (١كيلو)",
         "en": "Al Doha Ozro (1Kg)"
       },
       "price": 67.0,
       "sale_price": 33.5,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
@@ -2982,18 +2909,7 @@
       "sale_price": 141.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 836311,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/10/Oxi-Gel-LS-Lavender-3Kg-6223006120396.png",
-      "name": {
-        "ar": "اوكسي جيل منظف للملابس للغسالات الاوتوماتيك لافاندر (3 لتر)",
-        "en": "Oxi Gel Automatic Wash Detergent Lavender (3L)"
-      },
-      "price": 282.0,
-      "sale_price": 141.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "903216": {
@@ -3015,6 +2931,7 @@
     "pending": false
   },
   "938596": {
+    "gone_since": "2026-12-27T16:10:47.005686+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 938596,
@@ -3028,19 +2945,7 @@
       "sale_price": 174.0,
       "stock": 6
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 938596,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/05/6221143093399-1.png",
-      "left": 2,
-      "name": {
-        "ar": "برسيل جيل للغسالات الاوتوماتيك اوريجينال (3.9 لتر)",
-        "en": "Persil Deep Clean Plus Automatic Liquid Laundry Detergent (3.9L)"
-      },
-      "price": 348.0,
-      "sale_price": 174.0,
-      "stock": 2
-    },
+    "observed": null,
     "pending": false
   },
   "988257": {
