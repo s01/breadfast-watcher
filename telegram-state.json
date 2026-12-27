@@ -707,14 +707,14 @@
       "discount_percent": 50.0,
       "id": 27101596,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Lord-New-Shaving-Foam-1000X10006222001567038.png",
-      "left": 2,
+      "left": 1,
       "name": {
         "ar": "لورد فوم الحلاقة الجديد للرجال (200 مل)",
         "en": "Lord New Shaving Foam For Men (200ml)"
       },
       "price": 160.0,
       "sale_price": 80.0,
-      "stock": 2
+      "stock": 1
     },
     "pending": false
   },
@@ -1654,7 +1654,7 @@
       },
       "price": 315.0,
       "sale_price": 157.5,
-      "stock": 5
+      "stock": 4
     },
     "pending": false
   },
