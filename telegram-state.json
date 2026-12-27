@@ -1,5 +1,6 @@
 {
   "1018742": {
+    "gone_since": "2026-12-27T10:21:52.910528+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 1018742,
@@ -13,18 +14,7 @@
       "sale_price": 21.25,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 1018742,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/d05ff20d97c529d12c3e546f4e159608d6e91a94d4307c97d9a50e6baffab3d9",
-      "name": {
-        "ar": "الملكة مكرونة اسباجيتي (1 كيلو)",
-        "en": "El Maleka Spaghetti Pasta (1Kg)"
-      },
-      "price": 42.5,
-      "sale_price": 21.25,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "1018974": {
@@ -83,6 +73,7 @@
     "pending": false
   },
   "1169257": {
+    "gone_since": "2026-12-27T10:21:52.910528+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 1169257,
@@ -96,22 +87,11 @@
       "sale_price": 35.0,
       "stock": 9
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 1169257,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/6222001555936.png",
-      "left": 3,
-      "name": {
-        "ar": "لورد كوين كارت 4 ماكينة كوين تريبل بلاس (1 قطعة)",
-        "en": "Lord Queen 4 Disposable Razors Triple Blades Plus Lubrastripe & Rubber Handle (1 Pcs)"
-      },
-      "price": 70.0,
-      "sale_price": 35.0,
-      "stock": 3
-    },
+    "observed": null,
     "pending": false
   },
   "14002239": {
+    "gone_since": "2026-12-27T10:21:52.910528+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 14002239,
@@ -125,18 +105,7 @@
       "sale_price": 16.5,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 14002239,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/10/Capture-196.png",
-      "name": {
-        "ar": "الضحى ارز شرقى (324 جم)",
-        "en": "Al Doha Sharqi Rice (324g)"
-      },
-      "price": 33.0,
-      "sale_price": 16.5,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "14775706": {
@@ -681,6 +650,7 @@
     "pending": false
   },
   "44656865": {
+    "gone_since": "2026-12-27T10:21:52.910528+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 44656865,
@@ -694,18 +664,7 @@
       "sale_price": 74.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 60.0,
-      "id": 44656865,
-      "image": "https://i.ibb.co/ynTVCJQT/Capture.png",
-      "name": {
-        "ar": "ليتشي جرانولا شيكولاته (٣٠٠جم)",
-        "en": "Lychee Peanut Butter Dark Chocolate (300g)"
-      },
-      "price": 185.0,
-      "sale_price": 74.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "44790480": {
