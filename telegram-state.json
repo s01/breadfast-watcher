@@ -178,18 +178,7 @@
       "sale_price": 56.62,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 50.004,
-      "id": 1413189,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/smoked-turkey.png",
-      "name": {
-        "ar": "ريتش صدور رومي مدخن (250 جرام)",
-        "en": "Rich Smoked Turkey Breast (250g)"
-      },
-      "price": 113.25,
-      "sale_price": 56.62,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "14775706": {
@@ -351,18 +340,7 @@
       "sale_price": 12.5,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21505846,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/06/TK-125g.png",
-      "name": {
-        "ar": "هاينز كاتشب (125 جم)",
-        "en": "Heinz Ketchup (125g)"
-      },
-      "price": 25.0,
-      "sale_price": 12.5,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "22685622": {
@@ -668,6 +646,7 @@
     "pending": false
   },
   "27101596": {
+    "gone_since": "2026-12-27T18:15:54.465309+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 27101596,
@@ -682,19 +661,7 @@
       "sale_price": 80.0,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 27101596,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Lord-New-Shaving-Foam-1000X10006222001567038.png",
-      "left": 1,
-      "name": {
-        "ar": "لورد فوم الحلاقة الجديد للرجال (200 مل)",
-        "en": "Lord New Shaving Foam For Men (200ml)"
-      },
-      "price": 160.0,
-      "sale_price": 80.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "27106625": {
@@ -1101,18 +1068,7 @@
       "sale_price": 10.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 43344747,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/af00323f14e93baacc1934b90b7175e5ae6e17bea05cc43394c351a7562e8428",
-      "name": {
-        "ar": "ترايدنت علكة بالبطيخ خالية من السكر (7 قطع)",
-        "en": "Trident Watermelon Sugar Free Chewing Gum (7 Pcs)"
-      },
-      "price": 20.0,
-      "sale_price": 10.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "43344748": {
@@ -2417,18 +2373,7 @@
       "sale_price": 36.75,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 70.0,
-      "id": 64455230,
-      "image": "https://i.ibb.co/FqgXCGZ9/White.png",
-      "name": {
-        "ar": "داريا ذرة حلوة (425 جم)",
-        "en": "Daria Sweet Corn (425gm)"
-      },
-      "price": 122.5,
-      "sale_price": 36.75,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "64499108": {
