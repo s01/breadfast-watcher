@@ -493,6 +493,7 @@
     "pending": false
   },
   "47630251": {
+    "gone_since": "2026-12-27T03:10:49.355206+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 47630251,
@@ -507,19 +508,7 @@
       "sale_price": 23.0,
       "stock": 3
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 47630251,
-      "image": "https://i.ibb.co/gMYWsYmq/02-Wrap-Roll-Front-Bran.png",
-      "left": 3,
-      "name": {
-        "ar": "لفائف راب & رول بالنخالة (240جم)",
-        "en": "Wrap & Roll Bran (240g)"
-      },
-      "price": 46.0,
-      "sale_price": 23.0,
-      "stock": 3
-    },
+    "observed": null,
     "pending": false
   },
   "48519349": {
