@@ -971,18 +971,7 @@
       "sale_price": 74.0,
       "stock": 12
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 35476810,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/0e1cba545285733356d2824b43112a59bdf136379755f3e5f953ec3d328ad594",
-      "name": {
-        "ar": "فريش فارم بسطرمه بقري فاكيوم (200 جم)",
-        "en": "Fresh Farm Beef Pastrami Vacuum (200 gm)"
-      },
-      "price": 185.0,
-      "sale_price": 92.5,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "35581965": {
