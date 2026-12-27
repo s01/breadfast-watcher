@@ -369,18 +369,7 @@
       "sale_price": 160.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22788392,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/43cb09b39583cee9b5db9cbbf3749157a1274d719567d44bed8bcfb6d2de6e10",
-      "name": {
-        "ar": "كوين باي لورد مقشر للجسم برائحة الرمان (300 مل)",
-        "en": "Queen By Lord Body Sugar Scrub With Pomegranate Scent (300ml)"
-      },
-      "price": 320.0,
-      "sale_price": 160.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "249929": {
