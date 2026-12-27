@@ -372,6 +372,7 @@
     "pending": false
   },
   "2168900": {
+    "gone_since": "2026-12-27T18:50:39.107126+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 2168900,
@@ -386,19 +387,7 @@
       "stock": 8,
       "usual": 89.0
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 2168900,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/22d16ec3c3ab526fe8c45cfcaa4a7598c8e07e7d24114ab7dd2847ff718bcdbe",
-      "name": {
-        "ar": "برايفت فوط صحيه رفيعه لليل بالاجنحة (14 فوطه)",
-        "en": "Private Thin Night Pads With wings  (14 Pads)"
-      },
-      "price": 155.0,
-      "sale_price": 77.5,
-      "stock": 8,
-      "usual": 89.0
-    },
+    "observed": null,
     "pending": false
   },
   "22685622": {
@@ -2661,6 +2650,7 @@
     "pending": false
   },
   "730136": {
+    "gone_since": "2026-12-27T18:50:39.107126+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 730136,
@@ -2675,19 +2665,7 @@
       "sale_price": 112.5,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 730136,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/266b2fd9e00d0c0e56ee6dc9ae649994ef90a2d4544039c878e469678c5ff096",
-      "left": 2,
-      "name": {
-        "ar": "كادبوري ديري ميلك شوكولاتة بابلي ميني (156 جرام)",
-        "en": "Cadbury Dairy Milk Bubbly Minis (156g)"
-      },
-      "price": 225.0,
-      "sale_price": 112.5,
-      "stock": 2
-    },
+    "observed": null,
     "pending": false
   },
   "73276594": {
