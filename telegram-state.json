@@ -142,18 +142,7 @@
       "sale_price": 315.0,
       "stock": 8
     },
-    "observed": {
-      "discount_percent": 55.0,
-      "id": 13999518,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/0230bba6be230407539bd37a90fa943d9e18907e75e666954d29a686c253de70",
-      "name": {
-        "ar": "6x بريدفاست أم علي (130 جم)",
-        "en": "6x Breadfast Om Ali (130g)"
-      },
-      "price": 630.0,
-      "sale_price": 283.5,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "14002239": {
@@ -1130,6 +1119,7 @@
     "pending": false
   },
   "41570049": {
+    "gone_since": "2026-12-27T22:15:55.174315+00:00",
     "notified": {
       "discount_percent": 55.0,
       "id": 41570049,
@@ -1144,19 +1134,7 @@
       "sale_price": 509.4,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 55.0,
-      "id": 41570049,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/7e297fbf00588e24772f546fffeae8bbe565f0d0a964f25df28c522d0524fc9d",
-      "left": 2,
-      "name": {
-        "ar": "فام بيف لحم مفروم متوسط الدهن مجمد (500 جرام) 3+1",
-        "en": "Fam Beef Frozen Minced Meat Medium Fat (500g) 3+1"
-      },
-      "price": 1132.0,
-      "sale_price": 509.4,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "41619156": {
@@ -1602,21 +1580,11 @@
       "sale_price": 96.3,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 55.0,
-      "id": 51266576,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/05e6fef7d93df684e18051b160b5044b21cebf4cc73c2a6cbe392fa1e32c1e9a",
-      "name": {
-        "ar": "جبنه رومي بطارخ (200 جرام) 2 عبوه",
-        "en": "Roumi - Batarekh (200g) Pack of 2"
-      },
-      "price": 214.0,
-      "sale_price": 96.3,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "51267291": {
+    "gone_since": "2026-12-27T22:15:55.174315+00:00",
     "notified": {
       "discount_percent": 55.0,
       "id": 51267291,
@@ -1630,19 +1598,7 @@
       "sale_price": 130.5,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 55.0,
-      "id": 51267291,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/5086f677c319578c491e2b7acac2815741ec695d3dd8825f4b321e5501b37821",
-      "left": 3,
-      "name": {
-        "ar": "جودة بريميوم (200 جرام) 2 عبوه",
-        "en": "Premium Gouda (200g) Pack of 2"
-      },
-      "price": 290.0,
-      "sale_price": 130.5,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "51412297": {
@@ -2650,6 +2606,7 @@
     "pending": false
   },
   "64032181": {
+    "gone_since": "2026-12-27T22:15:55.174315+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 64032181,
@@ -2663,18 +2620,7 @@
       "sale_price": 213.5,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 64032181,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/138e34ad92344caa93c5f97a5c18e394124f71f425ed76b60ac4a4f948b392f3",
-      "name": {
-        "ar": "بايسري معجون الكاري الأصفر (400جم)",
-        "en": "Bysri Yellow Curry Paste (400gm)"
-      },
-      "price": 427.0,
-      "sale_price": 213.5,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "64116166": {
@@ -2854,6 +2800,7 @@
     "pending": false
   },
   "67118095": {
+    "gone_since": "2026-12-27T22:15:55.174315+00:00",
     "notified": {
       "discount_percent": 55.0,
       "id": 67118095,
@@ -2867,21 +2814,11 @@
       "sale_price": 225.0,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 55.0,
-      "id": 67118095,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e400109da3ae701159108ca392784f9e56da4c3913030f770e93b73164d286bc",
-      "name": {
-        "ar": "ايرمان مشروب عالى البروتين بالشيكولاتة (330مل) 4 عبوات",
-        "en": "Ehrmann High Protein Choco Drink (330ml) Pack of 4"
-      },
-      "price": 500.0,
-      "sale_price": 225.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "68340271": {
+    "gone_since": "2026-12-27T22:15:55.174315+00:00",
     "notified": {
       "discount_percent": 55.0,
       "id": 68340271,
@@ -2897,20 +2834,7 @@
       "stock": 1,
       "usual": 267.0
     },
-    "observed": {
-      "discount_percent": 55.0,
-      "id": 68340271,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/5c3b61a71af4710c0f4600eee77fcabcf053fd64b51ba084518f696d331fcbaf",
-      "left": 1,
-      "name": {
-        "ar": "برايفت فوط صحيه رفيعه لليل (3x14 فوطه)",
-        "en": "Private Thin Night Pads (3x14 Pads)"
-      },
-      "price": 465.0,
-      "sale_price": 209.25,
-      "stock": 1,
-      "usual": 267.0
-    },
+    "observed": null,
     "pending": false
   },
   "7115033": {
