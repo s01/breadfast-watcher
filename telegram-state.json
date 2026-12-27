@@ -1129,6 +1129,7 @@
     "pending": false
   },
   "53128518": {
+    "gone_since": "2026-12-27T14:55:50.433033+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 53128518,
@@ -1147,14 +1148,13 @@
       "discount_percent": 50.0,
       "id": 53128518,
       "image": "https://cdn.breadfast.com/wp-content/uploads/6710a36a638a869bc11ea941c2ec8d8a3b52ce3cdec76421b9869a4256cb4b26",
-      "left": 1,
       "name": {
         "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة الكولا (540 غرام)",
         "en": "Evolve Creatine Monohydrate Gummies Cola 30 Serv (540g)"
       },
       "price": 1000.0,
       "sale_price": 500.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
