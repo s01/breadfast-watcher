@@ -1639,6 +1639,7 @@
     "pending": false
   },
   "56055995": {
+    "gone_since": "2026-12-27T18:55:48.894250+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 56055995,
@@ -1652,18 +1653,7 @@
       "sale_price": 77.5,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 56055995,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/831699527107d40eaa8a1a02f641ec741fc584e984d7d4095d7efd9da365d493",
-      "name": {
-        "ar": "سكرنش شوكولاتة بالحليب البلجيكية خالية من السكر (سادة) (70 جم)",
-        "en": "Scrunch Sugar Free Belgian Milk Chocolate Plain (70g)"
-      },
-      "price": 155.0,
-      "sale_price": 77.5,
-      "stock": 2
-    },
+    "observed": null,
     "pending": false
   },
   "56405920": {
@@ -2416,6 +2406,7 @@
     "pending": false
   },
   "64032181": {
+    "gone_since": "2026-12-27T18:55:48.894250+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 64032181,
@@ -2429,18 +2420,7 @@
       "sale_price": 213.5,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 64032181,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/138e34ad92344caa93c5f97a5c18e394124f71f425ed76b60ac4a4f948b392f3",
-      "name": {
-        "ar": "بايسري معجون الكاري الأصفر (400جم)",
-        "en": "Bysri Yellow Curry Paste (400gm)"
-      },
-      "price": 427.0,
-      "sale_price": 213.5,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "64116166": {
