@@ -717,18 +717,7 @@
       "sale_price": 142.5,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 27106625,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Queen-By-Lord-Foam-1000X10006222001567021.png",
-      "name": {
-        "ar": "كوين باي لورد كريم الحلاقة للسيدات (200مل)",
-        "en": "Queen By Lord New Shaving Foam For Women (200ml)"
-      },
-      "price": 285.0,
-      "sale_price": 142.5,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "279189": {
@@ -786,6 +775,7 @@
     "pending": false
   },
   "31706103": {
+    "gone_since": "2026-12-27T21:47:09.165350+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 31706103,
@@ -800,19 +790,7 @@
       "sale_price": 696.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 31706103,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e6996b7903033ccb0a6b8edb56c56798efce18391439ddde3eb7200d61e9ed95",
-      "left": 1,
-      "name": {
-        "ar": "كوين من لورد – مجموعة الجمال المطلقة",
-        "en": "Queen By Lord - Ultimate Beauty Kit"
-      },
-      "price": 1392.0,
-      "sale_price": 696.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "3367277": {
@@ -884,18 +862,7 @@
       "sale_price": 97.5,
       "stock": 12
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 34531076,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/d4f0ffa864dd91ff4450fffc5306b7b3779357e70ef1d765c7054c77a54eec26",
-      "name": {
-        "ar": "بريدفاست ميني كونز - شوكولاتة بلجيكية ميلك (100 جرام)",
-        "en": "Breadfast Muddy Bites - Belgian Milk Chocolate (100g)"
-      },
-      "price": 195.0,
-      "sale_price": 97.5,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "34531077": {
@@ -929,6 +896,7 @@
     "pending": false
   },
   "34531079": {
+    "gone_since": "2026-12-27T21:47:09.165350+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 34531079,
@@ -942,18 +910,7 @@
       "sale_price": 106.05,
       "stock": 12
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 34531079,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/7c7208bf3241005bec460f4949bbcc55737f6f51d0a1137b4ef58b0a444f9f3d",
-      "name": {
-        "ar": "بريدفاست ميني كونز - ميكس شوكولاتة (100 جرام)",
-        "en": "Breadfast Muddy Bites - Mixed Chocolates (100g)"
-      },
-      "price": 212.1,
-      "sale_price": 106.05,
-      "stock": 12
-    },
+    "observed": null,
     "pending": false
   },
   "35476810": {
@@ -1047,6 +1004,7 @@
     "pending": false
   },
   "40225053": {
+    "gone_since": "2026-12-27T21:47:09.165350+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 40225053,
@@ -1060,18 +1018,7 @@
       "sale_price": 215.0,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 40225053,
-      "image": "https://i.ibb.co/4w1fj2j8/6224003017047.jpg",
-      "name": {
-        "ar": "آدامز للرجال غسول الوجه واللحية (230مل)",
-        "en": "Adams For Men Versatile Face and Beard Wash (230ml)"
-      },
-      "price": 430.0,
-      "sale_price": 215.0,
-      "stock": 11
-    },
+    "observed": null,
     "pending": false
   },
   "41397925": {
@@ -1744,7 +1691,19 @@
       "stock": 4,
       "usual": 343.0
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 56642170,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b3e869336bc815e7d9d28b48d85b3fb1c5be8dc93e66f083d51fc7432ecf2abd",
+      "name": {
+        "ar": "شهد إستربس دجاج (750 جم)",
+        "en": "Shahd Original Chicken Strips (750g)"
+      },
+      "price": 398.5,
+      "sale_price": 199.25,
+      "stock": 0,
+      "usual": 343.0
+    },
     "pending": false
   },
   "57489106": {
@@ -1845,8 +1804,8 @@
         "ar": "سنسوداين فرشاة أسنان مالتي كير ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Multi Care Toothbrush Soft (1+1 Free)"
       },
-      "price": 288.0,
-      "sale_price": 144.0,
+      "price": 320.0,
+      "sale_price": 160.0,
       "stock": 2
     },
     "pending": false
@@ -1980,8 +1939,8 @@
         "ar": "سنسوداين فرشاة أسنان ترميم وحماية ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Repair & Protect Toothbrush Soft (1+1 Free)"
       },
-      "price": 338.18,
-      "sale_price": 169.09,
+      "price": 374.5,
+      "sale_price": 187.25,
       "stock": 3
     },
     "pending": false
