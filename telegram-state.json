@@ -1147,6 +1147,7 @@
     "pending": false
   },
   "43344748": {
+    "gone_since": "2026-12-27T17:06:42.504205+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 43344748,
@@ -1160,19 +1161,7 @@
       "sale_price": 1.0,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 93.333,
-      "id": 43344748,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/a128163a7286c2214ccc225604c23991ce6e846f21a14f2f863680708168591d",
-      "left": 1,
-      "name": {
-        "ar": "كلورتس علكة بنكهة القرفة والنعناع (12 قطعة)",
-        "en": "Clorets Cinnamint Chewing Gum (12 Pcs)"
-      },
-      "price": 15.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "44656865": {
@@ -1737,18 +1726,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 93.333,
-      "id": 57489106,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/50d30f6428596182189ff5bfcf4f24f73163577f9ca989e84f8926a957f2b510",
-      "name": {
-        "ar": "تودو بومب بكريمة البندق (قطعة)",
-        "en": "Todo Bomb Hazelnut Cream (Piece)"
-      },
-      "price": 15.0,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "60673187": {
