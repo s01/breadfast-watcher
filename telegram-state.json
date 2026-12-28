@@ -1705,6 +1705,7 @@
     "pending": false
   },
   "53128519": {
+    "gone_since": "2026-12-28T13:15:52.541898+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 53128519,
@@ -1723,14 +1724,13 @@
       "discount_percent": 50.0,
       "id": 53128519,
       "image": "https://cdn.breadfast.com/wp-content/uploads/c15fa4aca449ba8662de6c62cafdb3bd4f3538a7a79505bbbd2b94d05bed5f75",
-      "left": 1,
       "name": {
         "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة التفاح الأخضر (540 غرام)",
         "en": "Evolve Creatine Monohydrate Gummies Green Apple 30 Serv (540g)"
       },
       "price": 1000.0,
       "sale_price": 500.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
