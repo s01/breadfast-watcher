@@ -1690,11 +1690,21 @@
       "sale_price": 500.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53128518,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6710a36a638a869bc11ea941c2ec8d8a3b52ce3cdec76421b9869a4256cb4b26",
+      "name": {
+        "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة الكولا (540 غرام)",
+        "en": "Evolve Creatine Monohydrate Gummies Cola 30 Serv (540g)"
+      },
+      "price": 1000.0,
+      "sale_price": 500.0,
+      "stock": 0
+    },
     "pending": false
   },
   "53128519": {
-    "gone_since": "2026-12-27T16:05:48.164358+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 53128519,
@@ -1709,7 +1719,49 @@
       "sale_price": 500.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53128519,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c15fa4aca449ba8662de6c62cafdb3bd4f3538a7a79505bbbd2b94d05bed5f75",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف جميز كرياتين مونوهيدرات بنكهة التفاح الأخضر (540 غرام)",
+        "en": "Evolve Creatine Monohydrate Gummies Green Apple 30 Serv (540g)"
+      },
+      "price": 1000.0,
+      "sale_price": 500.0,
+      "stock": 1
+    },
+    "pending": false
+  },
+  "53128531": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 53128531,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/069704c9a0bf378b17dcbbb38989d0966eda250f3e46d71008f5acaaa5f4ceb3",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف واي بروتين آيس كريم كوكي (1 كجم)",
+        "en": "Evolve Whey Protein Ice-Cream Cookie 30 Serv (1kg)"
+      },
+      "price": 2690.0,
+      "reason": "new_discount",
+      "sale_price": 1345.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53128531,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/069704c9a0bf378b17dcbbb38989d0966eda250f3e46d71008f5acaaa5f4ceb3",
+      "left": 1,
+      "name": {
+        "ar": "إيفولف واي بروتين آيس كريم كوكي (1 كجم)",
+        "en": "Evolve Whey Protein Ice-Cream Cookie 30 Serv (1kg)"
+      },
+      "price": 2690.0,
+      "sale_price": 1345.0,
+      "stock": 1
+    },
     "pending": false
   },
   "53128533": {
@@ -1728,7 +1780,18 @@
       "sale_price": 1345.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 53128533,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e4681de520ed05e8cc8fc1c6d84aa8c5db779ee1760dad7d98078deb262bd25b",
+      "name": {
+        "ar": "إيفولف واي بروتين الفراولة (1 كجم)",
+        "en": "Evolve Whey Protein Strawberry Tart 30 Serv (1kg)"
+      },
+      "price": 2690.0,
+      "sale_price": 1345.0,
+      "stock": 0
+    },
     "pending": false
   },
   "53236605": {
@@ -2891,7 +2954,18 @@
       "sale_price": 375.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 71188324,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/53584e27693c69fdcf5d78bd34a5105b25beaec4a6b9aa892de25e1df8f90f7e",
+      "name": {
+        "ar": "إيفولف كرياتين اول يو نيد 40 سكوب (252 غرام)",
+        "en": "Evolve Creatine + All You Need 40 serv (252g)"
+      },
+      "price": 750.0,
+      "sale_price": 375.0,
+      "stock": 0
+    },
     "pending": false
   },
   "7175948": {
