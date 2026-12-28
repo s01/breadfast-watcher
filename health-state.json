@@ -1,20 +1,9 @@
 {
-  "failing": {
-    "grocery": {
-      "checks": 1,
-      "error": "Breadfast refused this check (403)",
-      "since": "2026-12-28T06:11:04.060548+00:00"
-    },
-    "mall": {
-      "checks": 1,
-      "error": "Breadfast refused this check (403)",
-      "since": "2026-12-28T06:11:04.060548+00:00"
-    }
-  },
+  "failing": {},
   "last_counts": {
     "grocery": 6825,
     "mall": 3543,
-    "restaurants": 8267
+    "restaurants": 8266
   },
   "last_digest_date": "2026-12-27",
   "last_errors": [
@@ -29,7 +18,7 @@
       "error": "Breadfast refused this check (403)"
     }
   ],
-  "last_success_at": "2026-12-28T06:08:03.860243+00:00",
+  "last_success_at": "2026-12-28T06:16:27.393405+00:00",
   "offers_count": 23,
   "offers_date": "2026-12-28",
   "offers_since_digest": 87
