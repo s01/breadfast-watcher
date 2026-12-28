@@ -185,7 +185,7 @@
       "discount_percent": 50.0,
       "id": 1293185,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Hipro-Vanilla-1.png",
-      "left": 2,
+      "left": 1,
       "name": {
         "ar": "دانون هاي برو فانيليا (260 جرام)",
         "en": "Danone Hipro Vanilla (260g)"
@@ -716,6 +716,7 @@
     "pending": false
   },
   "24392342": {
+    "gone_since": "2026-12-28T16:11:53.018271+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 24392342,
@@ -729,18 +730,7 @@
       "sale_price": 13.25,
       "stock": 7
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 24392342,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/c4ca49b0cd5bea892a41c038516fb9eeac0700bf76bbca2eef0c0ddcf035212b",
-      "name": {
-        "ar": "(يامي نودلز كانج شي فو لحم حار (105جم",
-        "en": "Yummy Noodles Kang Shi Fu Meat Spicy (105g)"
-      },
-      "price": 26.5,
-      "sale_price": 13.25,
-      "stock": 7
-    },
+    "observed": null,
     "pending": false
   },
   "249929": {
@@ -1440,6 +1430,7 @@
     "pending": false
   },
   "44790480": {
+    "gone_since": "2026-12-28T16:11:53.018271+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 44790480,
@@ -1454,18 +1445,7 @@
       "sale_price": 85.0,
       "stock": 12
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 44790480,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/4d89e5e8894e715b1cb213b442bd08a486f28340e3d5cfcc90fd5d529c6c0094",
-      "name": {
-        "ar": "ديبسي بيتسي توت أزرق تشيز كيك مجمّد مغطى بالشوكولاتة اللبنية (85جم)",
-        "en": "Dipsy Bitsy Raspberry Cheesecake Bites Dipped in Milk Chocolate (85g)"
-      },
-      "price": 170.0,
-      "sale_price": 85.0,
-      "stock": 11
-    },
+    "observed": null,
     "pending": false
   },
   "45063583": {
@@ -2143,6 +2123,7 @@
     "pending": false
   },
   "5856490": {
+    "gone_since": "2026-12-28T16:11:53.018271+00:00",
     "notified": {
       "discount_percent": 50.003,
       "id": 5856490,
@@ -2156,18 +2137,7 @@
       "sale_price": 76.37,
       "stock": 9
     },
-    "observed": {
-      "discount_percent": 50.003,
-      "id": 5856490,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-n.png",
-      "name": {
-        "ar": "حلواني ناجتس دجاج (400 جم)",
-        "en": "Halwani Chicken Nuggets (400g)"
-      },
-      "price": 152.75,
-      "sale_price": 76.37,
-      "stock": 9
-    },
+    "observed": null,
     "pending": false
   },
   "59587339": {
@@ -3097,14 +3067,14 @@
       "discount_percent": 50.0,
       "id": 67118095,
       "image": "https://cdn.breadfast.com/wp-content/uploads/e400109da3ae701159108ca392784f9e56da4c3913030f770e93b73164d286bc",
-      "left": 2,
+      "left": 1,
       "name": {
         "ar": "ايرمان مشروب عالى البروتين بالشيكولاتة (330مل) 4 عبوات",
         "en": "Ehrmann High Protein Choco Drink (330ml) Pack of 4"
       },
       "price": 500.0,
       "sale_price": 250.0,
-      "stock": 2
+      "stock": 1
     },
     "pending": false,
     "raised_since": "2026-12-28T16:00:57.203724+00:00"
