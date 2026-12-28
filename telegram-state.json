@@ -1447,13 +1447,14 @@
       "discount_percent": 50.0,
       "id": 47630252,
       "image": "https://i.ibb.co/gMYWsYmq/02-Wrap-Roll-Front-Bran.png",
+      "left": 3,
       "name": {
         "ar": "لفائف راب & رول بالنخالة (450جم)",
         "en": "Wrap & Roll Bran (450g)"
       },
       "price": 56.0,
       "sale_price": 28.0,
-      "stock": 4
+      "stock": 3
     },
     "pending": false
   },
