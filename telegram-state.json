@@ -797,7 +797,6 @@
     "pending": false
   },
   "25060879": {
-    "gone_since": "2026-12-28T20:10:49.187631+00:00",
     "notified": {
       "discount_percent": 51.448,
       "id": 25060879,
@@ -812,7 +811,19 @@
       "sale_price": 70.4,
       "stock": 11
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 51.448,
+      "id": 25060879,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/PROM-2.png",
+      "name": {
+        "ar": "بريدفاست دبس رمان سكويز(480 مل)",
+        "en": "Breadfast Easy Squeeze Pomegranate Molasses (480ml)"
+      },
+      "price": 145.0,
+      "quiet": true,
+      "sale_price": 70.4,
+      "stock": 11
+    },
     "pending": false
   },
   "26552336": {
@@ -1174,7 +1185,6 @@
     "pending": false
   },
   "36491625": {
-    "gone_since": "2026-12-28T20:40:43.498648+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 36491625,
@@ -1192,13 +1202,14 @@
       "discount_percent": 90.0,
       "id": 36491625,
       "image": "https://cdn.breadfast.com/wp-content/uploads/87664e4c1bd91bf9fd8cbdfeb2a49be0596ec730f2c95830c6ea880d267fb430",
+      "left": 2,
       "name": {
         "ar": "توك بسكويت بالجبنة 6+2 (32 جرام)",
         "en": "Tuc Cheese Biscuit 6+2 (32g)"
       },
       "price": 10.0,
       "sale_price": 1.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -3189,7 +3200,18 @@
       "sale_price": 225.0,
       "stock": 2
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 67118095,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e400109da3ae701159108ca392784f9e56da4c3913030f770e93b73164d286bc",
+      "name": {
+        "ar": "ايرمان مشروب عالى البروتين بالشيكولاتة (330مل) 4 عبوات",
+        "en": "Ehrmann High Protein Choco Drink (330ml) Pack of 4"
+      },
+      "price": 500.0,
+      "sale_price": 250.0,
+      "stock": 0
+    },
     "pending": false
   },
   "68340271": {
