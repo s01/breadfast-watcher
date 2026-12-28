@@ -1191,6 +1191,7 @@
       "discount_percent": 90.0,
       "id": 36491625,
       "image": "https://cdn.breadfast.com/wp-content/uploads/87664e4c1bd91bf9fd8cbdfeb2a49be0596ec730f2c95830c6ea880d267fb430",
+      "left": 2,
       "name": {
         "ar": "توك بسكويت بالجبنة 6+2 (32 جرام)",
         "en": "Tuc Cheese Biscuit 6+2 (32g)"
@@ -1642,6 +1643,7 @@
     "pending": false
   },
   "47500494": {
+    "gone_since": "2026-12-28T20:20:50.949595+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 47500494,
@@ -1656,18 +1658,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 47500494,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/db7325befab77125dd4a54ef50718d4f773c01461c4bee94a3d54b6b267beee8",
-      "name": {
-        "ar": "كادبوري ديري ميلك ويفر شوكو رولز 2 فينجرز (22جم)",
-        "en": "Cadbury Dairy Milk Wafer Choco Rolls 2 Fingers (22g)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "47630251": {
