@@ -2637,18 +2637,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 61647505,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/de3990ea97154f0c4f2550a96dcc2a7a5aba34242b5a7dfc11910f7cd20a3fba",
-      "name": {
-        "ar": "لامبادا كرواسان بحشوة الشوكولاتة والبندق  قطعة(50g)",
-        "en": "Lambada Croissant Mix Chocolate & Hazelnut 1 Pc (50g)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "61717740": {
@@ -3332,6 +3321,7 @@
     "pending": false
   },
   "903216": {
+    "gone_since": "2026-12-28T15:02:29.190092+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 903216,
@@ -3345,18 +3335,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 903216,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/1374feca2424fa5fa619a7add68f2290a96f3ef41f8357ff59348a62fd923417",
-      "name": {
-        "ar": "تشكلتس لبان بنكهة الفراولة (10 قطعة)",
-        "en": "Chiclets Gum With Strawberry (10 Pcs)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "938596": {
