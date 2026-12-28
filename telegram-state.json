@@ -1864,6 +1864,7 @@
     "pending": false
   },
   "53720302": {
+    "gone_since": "2026-12-28T15:06:02.217830+00:00",
     "notified": {
       "discount_percent": 90.909,
       "id": 53720302,
@@ -1877,18 +1878,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.909,
-      "id": 53720302,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/d8fe04abdb21962a158d120622ec5c159b1caf540e0658c5a7b4b55640272fa5",
-      "name": {
-        "ar": "مكفيتز بسكويت جولدن أوت ميني (60جم)",
-        "en": "Mcvities Biscuits Golden Oat Minis (60g)"
-      },
-      "price": 11.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "54440390": {
