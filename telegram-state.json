@@ -92,6 +92,7 @@
     "pending": false
   },
   "11368529": {
+    "gone_since": "2026-12-28T18:10:52.305715+00:00",
     "notified": {
       "discount_percent": 84.615,
       "id": 11368529,
@@ -105,18 +106,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 84.615,
-      "id": 11368529,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/06/Capture-36.png",
-      "name": {
-        "ar": "نسكافيه 3 فى 1 كراميل (18 جم)",
-        "en": "Nescafe 3in1 Caramel (18g)"
-      },
-      "price": 6.5,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "1169257": {
