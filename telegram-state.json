@@ -266,6 +266,7 @@
     "pending": false
   },
   "14856097": {
+    "gone_since": "2026-12-28T19:50:58.611394+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 14856097,
@@ -279,18 +280,7 @@
       "sale_price": 64.64,
       "stock": 12
     },
-    "observed": {
-      "discount_percent": 60.0,
-      "id": 14856097,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Breadfast-Signature-Orange.jpg",
-      "name": {
-        "ar": "بريدفاست شوكولاتة دارك بلجيكية 70% بالبرتقال (75 جرام)",
-        "en": "Breadfast Belgian Orange Dark 70% Chocolate (75g)"
-      },
-      "price": 161.6,
-      "sale_price": 64.64,
-      "stock": 12
-    },
+    "observed": null,
     "pending": false
   },
   "15004578": {
@@ -1037,6 +1027,7 @@
     "pending": false
   },
   "34531075": {
+    "gone_since": "2026-12-28T19:50:58.611394+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 34531075,
@@ -1050,18 +1041,7 @@
       "sale_price": 77.5,
       "stock": 12
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 34531075,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/991081d269b504e073a2f42d74d1b15fb7e55f1f5b552b61ab699e06ba087752",
-      "name": {
-        "ar": "بريدفاست ترايل ميكس نئ (100 جرام)",
-        "en": "Breadfast Trail Mixed Raw Nuts (100g)"
-      },
-      "price": 155.0,
-      "sale_price": 77.5,
-      "stock": 12
-    },
+    "observed": null,
     "pending": false
   },
   "34531076": {
@@ -3228,6 +3208,7 @@
     "pending": false
   },
   "72694451": {
+    "gone_since": "2026-12-28T19:50:58.611394+00:00",
     "notified": {
       "discount_percent": 94.0,
       "id": 72694451,
@@ -3241,18 +3222,7 @@
       "sale_price": 0.96,
       "stock": 6
     },
-    "observed": {
-      "discount_percent": 94.0,
-      "id": 72694451,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/140d0f1b3bdb403a3cbf3b9b1c567820c2b7bcbb19ea0407fb71a7600cd6fd87",
-      "name": {
-        "ar": "بصل اخضر (125جم)",
-        "en": "Spring Onion (125g)"
-      },
-      "price": 16.0,
-      "sale_price": 0.96,
-      "stock": 6
-    },
+    "observed": null,
     "pending": false
   },
   "730136": {
