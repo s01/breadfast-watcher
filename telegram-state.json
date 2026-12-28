@@ -1735,7 +1735,6 @@
     "pending": false
   },
   "53128531": {
-    "gone_since": "2026-12-28T13:06:04.246780+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 53128531,
@@ -1754,13 +1753,14 @@
       "discount_percent": 50.0,
       "id": 53128531,
       "image": "https://cdn.breadfast.com/wp-content/uploads/069704c9a0bf378b17dcbbb38989d0966eda250f3e46d71008f5acaaa5f4ceb3",
+      "left": 1,
       "name": {
         "ar": "إيفولف واي بروتين آيس كريم كوكي (1 كجم)",
         "en": "Evolve Whey Protein Ice-Cream Cookie 30 Serv (1kg)"
       },
       "price": 2690.0,
       "sale_price": 1345.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
