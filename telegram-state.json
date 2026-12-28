@@ -1185,6 +1185,7 @@
     "pending": false
   },
   "36491625": {
+    "gone_since": "2026-12-28T21:05:54.507934+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 36491625,
@@ -1202,14 +1203,13 @@
       "discount_percent": 90.0,
       "id": 36491625,
       "image": "https://cdn.breadfast.com/wp-content/uploads/87664e4c1bd91bf9fd8cbdfeb2a49be0596ec730f2c95830c6ea880d267fb430",
-      "left": 1,
       "name": {
         "ar": "توك بسكويت بالجبنة 6+2 (32 جرام)",
         "en": "Tuc Cheese Biscuit 6+2 (32g)"
       },
       "price": 10.0,
       "sale_price": 1.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
