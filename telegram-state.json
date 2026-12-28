@@ -1173,6 +1173,34 @@
     "observed": null,
     "pending": false
   },
+  "36491625": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 36491625,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/87664e4c1bd91bf9fd8cbdfeb2a49be0596ec730f2c95830c6ea880d267fb430",
+      "name": {
+        "ar": "توك بسكويت بالجبنة 6+2 (32 جرام)",
+        "en": "Tuc Cheese Biscuit 6+2 (32g)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 36491625,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/87664e4c1bd91bf9fd8cbdfeb2a49be0596ec730f2c95830c6ea880d267fb430",
+      "name": {
+        "ar": "توك بسكويت بالجبنة 6+2 (32 جرام)",
+        "en": "Tuc Cheese Biscuit 6+2 (32g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "38974124": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -1418,6 +1446,34 @@
       "stock": 11
     },
     "observed": null,
+    "pending": false
+  },
+  "43344750": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 43344750,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0af5f0c2f630032b46d0cb0934d53775a505ceba5cc26a6cb337876db168934a",
+      "name": {
+        "ar": "كلورتس علكة بالنعناع الأصلي (12 قطعة)",
+        "en": "Clorets Original Mint Chewing Gum (12 Pcs)"
+      },
+      "price": 15.0,
+      "reason": "new_discount",
+      "sale_price": 7.5,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 43344750,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0af5f0c2f630032b46d0cb0934d53775a505ceba5cc26a6cb337876db168934a",
+      "name": {
+        "ar": "كلورتس علكة بالنعناع الأصلي (12 قطعة)",
+        "en": "Clorets Original Mint Chewing Gum (12 Pcs)"
+      },
+      "price": 15.0,
+      "sale_price": 7.5,
+      "stock": 11
+    },
     "pending": false
   },
   "44656865": {
@@ -2057,6 +2113,34 @@
       "stock": 1
     },
     "observed": null,
+    "pending": false
+  },
+  "54746138": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 54746138,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a2b7cc2e70c2237e83013aaf8cc5eb197309b7d3cc58d59b03f88abf820cfb5c",
+      "name": {
+        "ar": "أوريو بسكويت بكريمة الشوكولاتة (5+1) قطع – 48 جم",
+        "en": "Oreo Chocolate Crème Filled Biscuit - (5+1) Cookies ( 48g)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 54746138,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a2b7cc2e70c2237e83013aaf8cc5eb197309b7d3cc58d59b03f88abf820cfb5c",
+      "name": {
+        "ar": "أوريو بسكويت بكريمة الشوكولاتة (5+1) قطع – 48 جم",
+        "en": "Oreo Chocolate Crème Filled Biscuit - (5+1) Cookies ( 48g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "54746139": {
