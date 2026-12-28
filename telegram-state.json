@@ -1001,7 +1001,18 @@
       "sale_price": 74.0,
       "stock": 12
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 35476810,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/0e1cba545285733356d2824b43112a59bdf136379755f3e5f953ec3d328ad594",
+      "name": {
+        "ar": "فريش فارم بسطرمه بقري فاكيوم (200 جم)",
+        "en": "Fresh Farm Beef Pastrami Vacuum (200 gm)"
+      },
+      "price": 185.0,
+      "sale_price": 74.0,
+      "stock": 0
+    },
     "pending": false
   },
   "35581965": {
@@ -1332,7 +1343,6 @@
     "pending": false
   },
   "44790480": {
-    "gone_since": "2026-12-27T08:32:10.143384+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 44790480,
@@ -1341,12 +1351,24 @@
         "ar": "ديبسي بيتسي توت أزرق تشيز كيك مجمّد مغطى بالشوكولاتة اللبنية (85جم)",
         "en": "Dipsy Bitsy Raspberry Cheesecake Bites Dipped in Milk Chocolate (85g)"
       },
+      "previous_price": 85.0,
       "price": 170.0,
-      "reason": "new_discount",
+      "reason": "back_on_sale",
       "sale_price": 85.0,
       "stock": 12
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 44790480,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4d89e5e8894e715b1cb213b442bd08a486f28340e3d5cfcc90fd5d529c6c0094",
+      "name": {
+        "ar": "ديبسي بيتسي توت أزرق تشيز كيك مجمّد مغطى بالشوكولاتة اللبنية (85جم)",
+        "en": "Dipsy Bitsy Raspberry Cheesecake Bites Dipped in Milk Chocolate (85g)"
+      },
+      "price": 170.0,
+      "sale_price": 85.0,
+      "stock": 12
+    },
     "pending": false
   },
   "45063583": {
@@ -1489,7 +1511,6 @@
     "pending": false
   },
   "5041247": {
-    "gone_since": "2026-12-27T22:07:27.484732+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 5041247,
@@ -1503,7 +1524,18 @@
       "sale_price": 15.75,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 5041247,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/3964ab4477af34e6975ad806248c0bb9d8e4e344f59cc0bd59ecffadcdf60475",
+      "name": {
+        "ar": "الرشيدى الميزان عسل اسود بلاستيك (320 جم)",
+        "en": "El Rashidi El Mizan Molasses (320g)"
+      },
+      "price": 31.5,
+      "sale_price": 15.75,
+      "stock": 1
+    },
     "pending": false
   },
   "50902005": {
@@ -1843,7 +1875,6 @@
     "pending": false
   },
   "53720302": {
-    "gone_since": "2026-12-27T22:07:27.484732+00:00",
     "notified": {
       "discount_percent": 90.909,
       "id": 53720302,
@@ -1857,7 +1888,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.909,
+      "id": 53720302,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/d8fe04abdb21962a158d120622ec5c159b1caf540e0658c5a7b4b55640272fa5",
+      "name": {
+        "ar": "مكفيتز بسكويت جولدن أوت ميني (60جم)",
+        "en": "Mcvities Biscuits Golden Oat Minis (60g)"
+      },
+      "price": 11.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "54440390": {
@@ -1915,7 +1957,6 @@
     "pending": false
   },
   "56405920": {
-    "gone_since": "2026-12-27T16:22:12.204169+00:00",
     "notified": {
       "discount_percent": 70.0,
       "id": 56405920,
@@ -1929,7 +1970,18 @@
       "sale_price": 55.8,
       "stock": 11
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 70.0,
+      "id": 56405920,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/4daaca6bd557039207ec01fa8adb34fea34714763f55235160435fad737afd6d",
+      "name": {
+        "ar": "ديبسي بيتسي شيري في شيكولاته خاليه من السكر",
+        "en": "Dipsy Bitsy Cherries Dipped in Sugar Free Chocolate"
+      },
+      "price": 186.0,
+      "sale_price": 55.8,
+      "stock": 2
+    },
     "pending": false
   },
   "56593081": {
@@ -2554,7 +2606,6 @@
     "pending": false
   },
   "61647489": {
-    "gone_since": "2026-12-27T22:07:27.484732+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 61647489,
@@ -2568,7 +2619,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 61647489,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/5053b3786a7275b8c7e14f88e320db4c9ca758de99156a32906d8d0a4f31816f",
+      "name": {
+        "ar": "تورتا رولز كيك رول بحشوة كريمة الموز والكراميل (1 قطعة)",
+        "en": "Torta Rolls Rolled Cake with Banana Cream & Caramel (1 Pc)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "61647505": {
@@ -2586,7 +2648,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 61647505,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/de3990ea97154f0c4f2550a96dcc2a7a5aba34242b5a7dfc11910f7cd20a3fba",
+      "name": {
+        "ar": "لامبادا كرواسان بحشوة الشوكولاتة والبندق  قطعة(50g)",
+        "en": "Lambada Croissant Mix Chocolate & Hazelnut 1 Pc (50g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 0
+    },
     "pending": false
   },
   "61717740": {
@@ -2701,7 +2774,6 @@
     "pending": false
   },
   "64032181": {
-    "gone_since": "2026-12-27T22:15:55.174315+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 64032181,
@@ -2715,7 +2787,18 @@
       "sale_price": 213.5,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 64032181,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/138e34ad92344caa93c5f97a5c18e394124f71f425ed76b60ac4a4f948b392f3",
+      "name": {
+        "ar": "بايسري معجون الكاري الأصفر (400جم)",
+        "en": "Bysri Yellow Curry Paste (400gm)"
+      },
+      "price": 427.0,
+      "sale_price": 213.5,
+      "stock": 1
+    },
     "pending": false
   },
   "64116166": {
@@ -3260,7 +3343,6 @@
     "pending": false
   },
   "903216": {
-    "gone_since": "2026-12-27T22:07:27.484732+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 903216,
@@ -3274,7 +3356,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 903216,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/1374feca2424fa5fa619a7add68f2290a96f3ef41f8357ff59348a62fd923417",
+      "name": {
+        "ar": "تشكلتس لبان بنكهة الفراولة (10 قطعة)",
+        "en": "Chiclets Gum With Strawberry (10 Pcs)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "938596": {
