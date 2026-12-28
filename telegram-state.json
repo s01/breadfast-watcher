@@ -1926,6 +1926,7 @@
     "pending": false
   },
   "56405920": {
+    "gone_since": "2026-12-28T15:50:47.708785+00:00",
     "notified": {
       "discount_percent": 70.0,
       "id": 56405920,
@@ -1939,18 +1940,7 @@
       "sale_price": 55.8,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 70.0,
-      "id": 56405920,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/4daaca6bd557039207ec01fa8adb34fea34714763f55235160435fad737afd6d",
-      "name": {
-        "ar": "ديبسي بيتسي شيري في شيكولاته خاليه من السكر",
-        "en": "Dipsy Bitsy Cherries Dipped in Sugar Free Chocolate"
-      },
-      "price": 186.0,
-      "sale_price": 55.8,
-      "stock": 2
-    },
+    "observed": null,
     "pending": false
   },
   "56593081": {
