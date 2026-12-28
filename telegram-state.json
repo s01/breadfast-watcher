@@ -2189,6 +2189,7 @@
     "pending": false
   },
   "60756012": {
+    "gone_since": "2026-12-28T17:05:50.489140+00:00",
     "notified": {
       "discount_percent": 50.0,
       "gift": "claimed",
@@ -2211,14 +2212,13 @@
       "gift_count": 1,
       "id": 60756012,
       "image": "https://i.ibb.co/677fp8nV/6223013532168-SENSODYNE-MULTICARE-Soft-Toothbrush.jpg",
-      "left": 1,
       "name": {
         "ar": "سنسوداين فرشاة أسنان مالتي كير ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Multi Care Toothbrush Soft (1+1 Free)"
       },
       "price": 288.0,
       "sale_price": 144.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
