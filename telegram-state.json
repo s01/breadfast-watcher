@@ -2093,6 +2093,7 @@
     "pending": false
   },
   "54746139": {
+    "gone_since": "2026-12-28T21:00:47.355750+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 54746139,
@@ -2111,14 +2112,13 @@
       "discount_percent": 90.0,
       "id": 54746139,
       "image": "https://cdn.breadfast.com/wp-content/uploads/a271dc45394863c288e40b05e45bb97a7bacf38777fb44d7d184bcef22ea1a5b",
-      "left": 1,
       "name": {
         "ar": "أوريو بسكويت بكريمة البندق (5+1) قطع – 48 جم",
         "en": "Oreo Hazelnut Crème Filled Biscuit - (5+1) cookies (48g)"
       },
       "price": 10.0,
       "sale_price": 1.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
