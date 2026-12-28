@@ -1202,7 +1202,7 @@
       "discount_percent": 90.0,
       "id": 36491625,
       "image": "https://cdn.breadfast.com/wp-content/uploads/87664e4c1bd91bf9fd8cbdfeb2a49be0596ec730f2c95830c6ea880d267fb430",
-      "left": 2,
+      "left": 1,
       "name": {
         "ar": "توك بسكويت بالجبنة 6+2 (32 جرام)",
         "en": "Tuc Cheese Biscuit 6+2 (32g)"
@@ -1319,7 +1319,7 @@
       "stock": 5
     },
     "observed": {
-      "discount_percent": 57.097,
+      "discount_percent": 60.0,
       "id": 4147716,
       "image": "https://cdn.breadfast.com/wp-content/uploads/62520fc2006b8b753f76850532a965c819c7d8ba3e79f13524107fede3b6044c",
       "name": {
@@ -1327,7 +1327,7 @@
         "en": "Ariel Power Gel Automatic Clean And Fresh (3Kg)"
       },
       "price": 341.0,
-      "sale_price": 146.3,
+      "sale_price": 136.4,
       "stock": 0
     },
     "pending": false
@@ -1462,20 +1462,21 @@
   },
   "43344750": {
     "notified": {
-      "discount_percent": 50.0,
+      "discount_percent": 60.0,
       "id": 43344750,
       "image": "https://cdn.breadfast.com/wp-content/uploads/0af5f0c2f630032b46d0cb0934d53775a505ceba5cc26a6cb337876db168934a",
       "name": {
         "ar": "كلورتس علكة بالنعناع الأصلي (12 قطعة)",
         "en": "Clorets Original Mint Chewing Gum (12 Pcs)"
       },
+      "previous_price": 7.5,
       "price": 15.0,
-      "reason": "new_discount",
-      "sale_price": 7.5,
+      "reason": "improved_discount",
+      "sale_price": 6.0,
       "stock": 11
     },
     "observed": {
-      "discount_percent": 50.0,
+      "discount_percent": 60.0,
       "id": 43344750,
       "image": "https://cdn.breadfast.com/wp-content/uploads/0af5f0c2f630032b46d0cb0934d53775a505ceba5cc26a6cb337876db168934a",
       "name": {
@@ -1483,7 +1484,7 @@
         "en": "Clorets Original Mint Chewing Gum (12 Pcs)"
       },
       "price": 15.0,
-      "sale_price": 7.5,
+      "sale_price": 6.0,
       "stock": 11
     },
     "pending": false
@@ -2092,7 +2093,6 @@
     "pending": false
   },
   "54746139": {
-    "gone_since": "2026-12-28T19:40:52.138891+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 54746139,
@@ -2111,13 +2111,14 @@
       "discount_percent": 90.0,
       "id": 54746139,
       "image": "https://cdn.breadfast.com/wp-content/uploads/a271dc45394863c288e40b05e45bb97a7bacf38777fb44d7d184bcef22ea1a5b",
+      "left": 1,
       "name": {
         "ar": "أوريو بسكويت بكريمة البندق (5+1) قطع – 48 جم",
         "en": "Oreo Hazelnut Crème Filled Biscuit - (5+1) cookies (48g)"
       },
       "price": 10.0,
       "sale_price": 1.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
