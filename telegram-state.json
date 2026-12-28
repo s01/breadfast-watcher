@@ -1571,6 +1571,7 @@
     "pending": false
   },
   "44726678": {
+    "gone_since": "2026-12-28T21:40:44.035237+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 44726678,
@@ -1589,14 +1590,13 @@
       "discount_percent": 90.0,
       "id": 44726678,
       "image": "https://cdn.breadfast.com/wp-content/uploads/6b0e0d6b37458fcd200b454fdbd0749b8ff08761c934775dcce68eb981a09272",
-      "left": 1,
       "name": {
         "ar": "بوريو بسكويت بحشوة الكريمة 8+2كوكيز (50جم)",
         "en": "Borio Vanilla Creme Filled Biscuit 8+2 Cookies (50g)"
       },
       "price": 10.0,
       "sale_price": 1.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
