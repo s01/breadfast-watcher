@@ -2029,6 +2029,36 @@
     "observed": null,
     "pending": false
   },
+  "54746139": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 54746139,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a271dc45394863c288e40b05e45bb97a7bacf38777fb44d7d184bcef22ea1a5b",
+      "left": 3,
+      "name": {
+        "ar": "أوريو بسكويت بكريمة البندق (5+1) قطع – 48 جم",
+        "en": "Oreo Hazelnut Crème Filled Biscuit - (5+1) cookies (48g)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 54746139,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a271dc45394863c288e40b05e45bb97a7bacf38777fb44d7d184bcef22ea1a5b",
+      "left": 3,
+      "name": {
+        "ar": "أوريو بسكويت بكريمة البندق (5+1) قطع – 48 جم",
+        "en": "Oreo Hazelnut Crème Filled Biscuit - (5+1) cookies (48g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "54954828": {
     "gone_since": "2026-12-27T17:00:51.443010+00:00",
     "notified": {
@@ -3197,6 +3227,34 @@
     "observed": null,
     "pending": false
   },
+  "72694451": {
+    "notified": {
+      "discount_percent": 94.0,
+      "id": 72694451,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/140d0f1b3bdb403a3cbf3b9b1c567820c2b7bcbb19ea0407fb71a7600cd6fd87",
+      "name": {
+        "ar": "بصل اخضر (125جم)",
+        "en": "Spring Onion (125g)"
+      },
+      "price": 16.0,
+      "reason": "new_discount",
+      "sale_price": 0.96,
+      "stock": 6
+    },
+    "observed": {
+      "discount_percent": 94.0,
+      "id": 72694451,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/140d0f1b3bdb403a3cbf3b9b1c567820c2b7bcbb19ea0407fb71a7600cd6fd87",
+      "name": {
+        "ar": "بصل اخضر (125جم)",
+        "en": "Spring Onion (125g)"
+      },
+      "price": 16.0,
+      "sale_price": 0.96,
+      "stock": 6
+    },
+    "pending": false
+  },
   "730136": {
     "gone_since": "2026-12-27T18:50:39.107126+00:00",
     "notified": {
@@ -3289,6 +3347,7 @@
     "pending": false
   },
   "77464094": {
+    "gone_since": "2026-12-28T19:36:43.697627+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 77464094,
@@ -3303,18 +3362,7 @@
       "sale_price": 12.5,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 77464094,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/aa1e337e27145970fd0819f51fecfea410c82caf43f8acecf8617c2a9be445d5",
-      "name": {
-        "ar": "الملكة مكرونه قلم من القمح الكامل (400 جم)",
-        "en": "ELMaleka Penne Whole Wheat Pasta (400g)"
-      },
-      "price": 25.0,
-      "sale_price": 12.5,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "7802865": {
@@ -3533,6 +3581,7 @@
     "pending": false
   },
   "9634387": {
+    "gone_since": "2026-12-28T19:36:43.697627+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 9634387,
@@ -3546,18 +3595,7 @@
       "sale_price": 67.5,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 9634387,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/a00c9e0ca92714191b10a55a89b8a4295a277fa6531e6b6d7e27e37f7f749d1b",
-      "name": {
-        "ar": "ايطاليانو اسباجتى (400 جم) 4+1 مجانا",
-        "en": "Italiano Spaghetti Pasta (400g) 4+1 Free"
-      },
-      "price": 135.0,
-      "sale_price": 67.5,
-      "stock": 7
-    },
+    "observed": null,
     "pending": false
   },
   "988257": {
