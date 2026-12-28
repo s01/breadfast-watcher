@@ -302,7 +302,6 @@
     "pending": false
   },
   "16873084": {
-    "gone_since": "2026-12-27T22:07:27.484732+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 16873084,
@@ -316,7 +315,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 16873084,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/f198c0c42d36b48d31e91fca894f5cbeded71273a2308cfd76da70a7204ce8e6",
+      "name": {
+        "ar": "تودو كب كيك شوكولاتة محشو بكريمة الكاكاو (قطعة)",
+        "en": "Todo Chocolate Cupcake filled With Chocolate (Piece)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "17471569": {
@@ -410,6 +420,7 @@
     "pending": false
   },
   "20768554": {
+    "gone_since": "2026-12-28T20:05:49.085431+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 20768554,
@@ -423,18 +434,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 93.333,
-      "id": 20768554,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/05/Bab-El-Sham-Ranch-Dressing-1.png",
-      "name": {
-        "ar": "باب الشام خلطة سطلة رانش (15 جم )",
-        "en": "Bab elsham Ranch Dressing Salad (15g)"
-      },
-      "price": 15.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "21505846": {
@@ -806,6 +806,36 @@
     "observed": null,
     "pending": false
   },
+  "25060879": {
+    "notified": {
+      "discount_percent": 51.448,
+      "id": 25060879,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/PROM-2.png",
+      "name": {
+        "ar": "بريدفاست دبس رمان سكويز(480 مل)",
+        "en": "Breadfast Easy Squeeze Pomegranate Molasses (480ml)"
+      },
+      "price": 145.0,
+      "quiet": true,
+      "reason": "new_discount",
+      "sale_price": 70.4,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 51.448,
+      "id": 25060879,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/PROM-2.png",
+      "name": {
+        "ar": "بريدفاست دبس رمان سكويز(480 مل)",
+        "en": "Breadfast Easy Squeeze Pomegranate Molasses (480ml)"
+      },
+      "price": 145.0,
+      "quiet": true,
+      "sale_price": 70.4,
+      "stock": 11
+    },
+    "pending": false
+  },
   "26552336": {
     "gone_since": "2026-12-27T16:05:48.164358+00:00",
     "notified": {
@@ -1146,7 +1176,6 @@
     "pending": false
   },
   "36490386": {
-    "gone_since": "2026-12-27T05:20:57.956972+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 36490386,
@@ -1155,12 +1184,24 @@
         "ar": "توك بسكويت ملح اوريجنال 6+2 (30.5 جم)",
         "en": "Tuc Original Salt Biscuit 6+2 (30.5g)"
       },
+      "previous_price": 1.0,
       "price": 10.0,
-      "reason": "new_discount",
+      "reason": "back_on_sale",
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 36490386,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/14919992bfe0d017325065204ff332b62c2681f8379cd6cb399ccd26e94fdd8a",
+      "name": {
+        "ar": "توك بسكويت ملح اوريجنال 6+2 (30.5 جم)",
+        "en": "Tuc Original Salt Biscuit 6+2 (30.5g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "38974124": {
@@ -1271,13 +1312,14 @@
       "discount_percent": 57.097,
       "id": 4147716,
       "image": "https://cdn.breadfast.com/wp-content/uploads/62520fc2006b8b753f76850532a965c819c7d8ba3e79f13524107fede3b6044c",
+      "left": 2,
       "name": {
         "ar": "اريال باور جيل اوتوماتيك كلين اند فريش (3 كيلو)",
         "en": "Ariel Power Gel Automatic Clean And Fresh (3Kg)"
       },
       "price": 341.0,
       "sale_price": 146.3,
-      "stock": 5
+      "stock": 2
     },
     "pending": false
   },
@@ -1552,7 +1594,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.909,
+      "id": 45450311,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c2ffc09a715e609853479aabf03bb19a5ecf530f53578199708a27bba1966ce8",
+      "name": {
+        "ar": "جولي بسكويت (8 قطع)",
+        "en": "Jolie Biscuits (8Pcs)"
+      },
+      "price": 11.0,
+      "sale_price": 1.0,
+      "stock": 0
+    },
     "pending": false
   },
   "46183031": {
@@ -1575,7 +1628,6 @@
     "pending": false
   },
   "47500494": {
-    "gone_since": "2026-12-26T23:45:48.259111+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 47500494,
@@ -1584,12 +1636,24 @@
         "ar": "كادبوري ديري ميلك ويفر شوكو رولز 2 فينجرز (22جم)",
         "en": "Cadbury Dairy Milk Wafer Choco Rolls 2 Fingers (22g)"
       },
+      "previous_price": 1.0,
       "price": 10.0,
-      "reason": "new_discount",
+      "reason": "back_on_sale",
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 47500494,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/db7325befab77125dd4a54ef50718d4f773c01461c4bee94a3d54b6b267beee8",
+      "name": {
+        "ar": "كادبوري ديري ميلك ويفر شوكو رولز 2 فينجرز (22جم)",
+        "en": "Cadbury Dairy Milk Wafer Choco Rolls 2 Fingers (22g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "47630251": {
@@ -2844,7 +2908,6 @@
     "pending": false
   },
   "62439337": {
-    "gone_since": "2026-12-27T22:07:27.484732+00:00",
     "notified": {
       "discount_percent": 80.0,
       "id": 62439337,
@@ -2858,7 +2921,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 80.0,
+      "id": 62439337,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/9eb34e63f6d7afb041fb41ce7218e6c1af959c45cd35a676f5b9e935f77e17f6",
+      "name": {
+        "ar": "اولكر بسكويت شاى36 جم",
+        "en": "Ulker Tea Biscuits (36g)"
+      },
+      "price": 5.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "63921174": {
@@ -3381,6 +3455,7 @@
       "discount_percent": 90.909,
       "id": 7802865,
       "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-4-3.png",
+      "left": 1,
       "name": {
         "ar": "فلامنكو سودانى بافس (63-57 جم)",
         "en": "Flaminco Peanut Puffs (57-63g)"
