@@ -265,6 +265,34 @@
     "observed": null,
     "pending": false
   },
+  "14856097": {
+    "notified": {
+      "discount_percent": 60.0,
+      "id": 14856097,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Breadfast-Signature-Orange.jpg",
+      "name": {
+        "ar": "بريدفاست شوكولاتة دارك بلجيكية 70% بالبرتقال (75 جرام)",
+        "en": "Breadfast Belgian Orange Dark 70% Chocolate (75g)"
+      },
+      "price": 161.6,
+      "reason": "new_discount",
+      "sale_price": 64.64,
+      "stock": 12
+    },
+    "observed": {
+      "discount_percent": 60.0,
+      "id": 14856097,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/11/Breadfast-Signature-Orange.jpg",
+      "name": {
+        "ar": "بريدفاست شوكولاتة دارك بلجيكية 70% بالبرتقال (75 جرام)",
+        "en": "Breadfast Belgian Orange Dark 70% Chocolate (75g)"
+      },
+      "price": 161.6,
+      "sale_price": 64.64,
+      "stock": 12
+    },
+    "pending": false
+  },
   "15004578": {
     "gone_since": "2026-12-27T16:05:48.164358+00:00",
     "notified": {
@@ -662,7 +690,18 @@
       "sale_price": 160.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 22788392,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/43cb09b39583cee9b5db9cbbf3749157a1274d719567d44bed8bcfb6d2de6e10",
+      "name": {
+        "ar": "كوين باي لورد مقشر للجسم برائحة الرمان (300 مل)",
+        "en": "Queen By Lord Body Sugar Scrub With Pomegranate Scent (300ml)"
+      },
+      "price": 320.0,
+      "sale_price": 160.0,
+      "stock": 0
+    },
     "pending": false
   },
   "23316977": {
@@ -997,6 +1036,34 @@
     "observed": null,
     "pending": false
   },
+  "34531075": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 34531075,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/991081d269b504e073a2f42d74d1b15fb7e55f1f5b552b61ab699e06ba087752",
+      "name": {
+        "ar": "بريدفاست ترايل ميكس نئ (100 جرام)",
+        "en": "Breadfast Trail Mixed Raw Nuts (100g)"
+      },
+      "price": 155.0,
+      "reason": "new_discount",
+      "sale_price": 77.5,
+      "stock": 12
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 34531075,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/991081d269b504e073a2f42d74d1b15fb7e55f1f5b552b61ab699e06ba087752",
+      "name": {
+        "ar": "بريدفاست ترايل ميكس نئ (100 جرام)",
+        "en": "Breadfast Trail Mixed Raw Nuts (100g)"
+      },
+      "price": 155.0,
+      "sale_price": 77.5,
+      "stock": 12
+    },
+    "pending": false
+  },
   "34531076": {
     "gone_since": "2026-12-27T21:26:51.821456+00:00",
     "notified": {
@@ -1140,6 +1207,34 @@
       "stock": 11
     },
     "observed": null,
+    "pending": false
+  },
+  "39797": {
+    "notified": {
+      "discount_percent": 92.0,
+      "id": 39797,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/8ba092c45cd42166510525fc8ec6e566a328587e3b0169753c899debdb4b6603",
+      "name": {
+        "ar": "لمار حليب كامل الدسم (200 مل)",
+        "en": "Lamar Full Cream Milk (200ml)"
+      },
+      "price": 12.5,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 92.0,
+      "id": 39797,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/8ba092c45cd42166510525fc8ec6e566a328587e3b0169753c899debdb4b6603",
+      "name": {
+        "ar": "لمار حليب كامل الدسم (200 مل)",
+        "en": "Lamar Full Cream Milk (200ml)"
+      },
+      "price": 12.5,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "40225053": {
@@ -1509,6 +1604,7 @@
     "pending": false
   },
   "47630252": {
+    "gone_since": "2026-12-28T19:16:45.053802+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 47630252,
@@ -1522,19 +1618,7 @@
       "sale_price": 28.0,
       "stock": 9
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 47630252,
-      "image": "https://i.ibb.co/gMYWsYmq/02-Wrap-Roll-Front-Bran.png",
-      "left": 1,
-      "name": {
-        "ar": "لفائف راب & رول بالنخالة (450جم)",
-        "en": "Wrap & Roll Bran (450g)"
-      },
-      "price": 56.0,
-      "sale_price": 28.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "48519349": {
@@ -3203,26 +3287,35 @@
     "pending": false
   },
   "77464094": {
-    "gone_since": "2026-12-27T02:20:50.081503+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 77464094,
       "image": "https://cdn.breadfast.com/wp-content/uploads/aa1e337e27145970fd0819f51fecfea410c82caf43f8acecf8617c2a9be445d5",
-      "left": 2,
+      "name": {
+        "ar": "الملكة مكرونه قلم من القمح الكامل (400 جم)",
+        "en": "ELMaleka Penne Whole Wheat Pasta (400g)"
+      },
+      "previous_price": 12.5,
+      "price": 25.0,
+      "reason": "back_on_sale",
+      "sale_price": 12.5,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 77464094,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/aa1e337e27145970fd0819f51fecfea410c82caf43f8acecf8617c2a9be445d5",
       "name": {
         "ar": "الملكة مكرونه قلم من القمح الكامل (400 جم)",
         "en": "ELMaleka Penne Whole Wheat Pasta (400g)"
       },
       "price": 25.0,
-      "reason": "new_discount",
       "sale_price": 12.5,
       "stock": 1
     },
-    "observed": null,
     "pending": false
   },
   "7802865": {
-    "gone_since": "2026-12-27T22:07:27.484732+00:00",
     "notified": {
       "discount_percent": 90.909,
       "id": 7802865,
@@ -3236,7 +3329,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 90.909,
+      "id": 7802865,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-Recovered-4-3.png",
+      "name": {
+        "ar": "فلامنكو سودانى بافس (63-57 جم)",
+        "en": "Flaminco Peanut Puffs (57-63g)"
+      },
+      "price": 11.0,
+      "sale_price": 1.0,
+      "stock": 6
+    },
     "pending": false
   },
   "78034350": {
@@ -3424,6 +3528,34 @@
       "stock": 6
     },
     "observed": null,
+    "pending": false
+  },
+  "9634387": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 9634387,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a00c9e0ca92714191b10a55a89b8a4295a277fa6531e6b6d7e27e37f7f749d1b",
+      "name": {
+        "ar": "ايطاليانو اسباجتى (400 جم) 4+1 مجانا",
+        "en": "Italiano Spaghetti Pasta (400g) 4+1 Free"
+      },
+      "price": 135.0,
+      "reason": "new_discount",
+      "sale_price": 67.5,
+      "stock": 11
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 9634387,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/a00c9e0ca92714191b10a55a89b8a4295a277fa6531e6b6d7e27e37f7f749d1b",
+      "name": {
+        "ar": "ايطاليانو اسباجتى (400 جم) 4+1 مجانا",
+        "en": "Italiano Spaghetti Pasta (400g) 4+1 Free"
+      },
+      "price": 135.0,
+      "sale_price": 67.5,
+      "stock": 11
+    },
     "pending": false
   },
   "988257": {
