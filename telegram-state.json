@@ -91,6 +91,34 @@
     "observed": null,
     "pending": false
   },
+  "11368529": {
+    "notified": {
+      "discount_percent": 84.615,
+      "id": 11368529,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/06/Capture-36.png",
+      "name": {
+        "ar": "نسكافيه 3 فى 1 كراميل (18 جم)",
+        "en": "Nescafe 3in1 Caramel (18g)"
+      },
+      "price": 6.5,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 84.615,
+      "id": 11368529,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/06/Capture-36.png",
+      "name": {
+        "ar": "نسكافيه 3 فى 1 كراميل (18 جم)",
+        "en": "Nescafe 3in1 Caramel (18g)"
+      },
+      "price": 6.5,
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "1169257": {
     "gone_since": "2026-12-27T10:21:52.910528+00:00",
     "notified": {
@@ -106,7 +134,18 @@
       "sale_price": 35.0,
       "stock": 9
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 1169257,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/6222001555936.png",
+      "name": {
+        "ar": "لورد كوين كارت 4 ماكينة كوين تريبل بلاس (1 قطعة)",
+        "en": "Lord Queen 4 Disposable Razors Triple Blades Plus Lubrastripe & Rubber Handle (1 Pcs)"
+      },
+      "price": 70.0,
+      "sale_price": 35.0,
+      "stock": 0
+    },
     "pending": false
   },
   "12407870": {
@@ -125,6 +164,36 @@
       "stock": 4
     },
     "observed": null,
+    "pending": false
+  },
+  "1293185": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 1293185,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Hipro-Vanilla-1.png",
+      "left": 2,
+      "name": {
+        "ar": "دانون هاي برو فانيليا (260 جرام)",
+        "en": "Danone Hipro Vanilla (260g)"
+      },
+      "price": 63.5,
+      "reason": "new_discount",
+      "sale_price": 31.75,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 1293185,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Hipro-Vanilla-1.png",
+      "left": 2,
+      "name": {
+        "ar": "دانون هاي برو فانيليا (260 جرام)",
+        "en": "Danone Hipro Vanilla (260g)"
+      },
+      "price": 63.5,
+      "sale_price": 31.75,
+      "stock": 1
+    },
     "pending": false
   },
   "13999518": {
@@ -646,6 +715,34 @@
     "observed": null,
     "pending": false
   },
+  "24392342": {
+    "notified": {
+      "discount_percent": 50.0,
+      "id": 24392342,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c4ca49b0cd5bea892a41c038516fb9eeac0700bf76bbca2eef0c0ddcf035212b",
+      "name": {
+        "ar": "(يامي نودلز كانج شي فو لحم حار (105جم",
+        "en": "Yummy Noodles Kang Shi Fu Meat Spicy (105g)"
+      },
+      "price": 26.5,
+      "reason": "new_discount",
+      "sale_price": 13.25,
+      "stock": 7
+    },
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 24392342,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/c4ca49b0cd5bea892a41c038516fb9eeac0700bf76bbca2eef0c0ddcf035212b",
+      "name": {
+        "ar": "(يامي نودلز كانج شي فو لحم حار (105جم",
+        "en": "Yummy Noodles Kang Shi Fu Meat Spicy (105g)"
+      },
+      "price": 26.5,
+      "sale_price": 13.25,
+      "stock": 7
+    },
+    "pending": false
+  },
   "249929": {
     "gone_since": "2026-12-22T14:31:58.069428+00:00",
     "notified": {
@@ -765,7 +862,18 @@
       "sale_price": 142.5,
       "stock": 2
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 27106625,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Queen-By-Lord-Foam-1000X10006222001567021.png",
+      "name": {
+        "ar": "كوين باي لورد كريم الحلاقة للسيدات (200مل)",
+        "en": "Queen By Lord New Shaving Foam For Women (200ml)"
+      },
+      "price": 285.0,
+      "sale_price": 142.5,
+      "stock": 0
+    },
     "pending": false
   },
   "27585524": {
@@ -2034,6 +2142,34 @@
     "observed": null,
     "pending": false
   },
+  "5856490": {
+    "notified": {
+      "discount_percent": 50.003,
+      "id": 5856490,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-n.png",
+      "name": {
+        "ar": "حلواني ناجتس دجاج (400 جم)",
+        "en": "Halwani Chicken Nuggets (400g)"
+      },
+      "price": 152.75,
+      "reason": "new_discount",
+      "sale_price": 76.37,
+      "stock": 9
+    },
+    "observed": {
+      "discount_percent": 50.003,
+      "id": 5856490,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/01/Untitled-1-n.png",
+      "name": {
+        "ar": "حلواني ناجتس دجاج (400 جم)",
+        "en": "Halwani Chicken Nuggets (400g)"
+      },
+      "price": 152.75,
+      "sale_price": 76.37,
+      "stock": 9
+    },
+    "pending": false
+  },
   "59587339": {
     "gone_since": "2026-12-27T22:07:27.484732+00:00",
     "notified": {
@@ -2829,6 +2965,34 @@
     "observed": null,
     "pending": false
   },
+  "66417350": {
+    "notified": {
+      "discount_percent": 93.651,
+      "id": 66417350,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/20c656a84d142aa3a15e873fa7bd1d7cb23d9048c38a80ffe76db80a7725b937",
+      "name": {
+        "ar": "(ماجى بشاميل ميكس حار (70 جم",
+        "en": "Maggi Bechamel Mix Spicy (70gm)"
+      },
+      "price": 15.75,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 93.651,
+      "id": 66417350,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/20c656a84d142aa3a15e873fa7bd1d7cb23d9048c38a80ffe76db80a7725b937",
+      "name": {
+        "ar": "(ماجى بشاميل ميكس حار (70 جم",
+        "en": "Maggi Bechamel Mix Spicy (70gm)"
+      },
+      "price": 15.75,
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "pending": false
+  },
   "66501165": {
     "gone_since": "2026-12-25T18:55:37.912082+00:00",
     "notified": {
@@ -2916,7 +3080,6 @@
     "pending": false
   },
   "67118095": {
-    "gone_since": "2026-12-27T22:15:55.174315+00:00",
     "notified": {
       "discount_percent": 55.0,
       "id": 67118095,
@@ -2930,8 +3093,21 @@
       "sale_price": 225.0,
       "stock": 2
     },
-    "observed": null,
-    "pending": false
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 67118095,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/e400109da3ae701159108ca392784f9e56da4c3913030f770e93b73164d286bc",
+      "left": 2,
+      "name": {
+        "ar": "ايرمان مشروب عالى البروتين بالشيكولاتة (330مل) 4 عبوات",
+        "en": "Ehrmann High Protein Choco Drink (330ml) Pack of 4"
+      },
+      "price": 500.0,
+      "sale_price": 250.0,
+      "stock": 2
+    },
+    "pending": false,
+    "raised_since": "2026-12-28T16:00:57.203724+00:00"
   },
   "68340271": {
     "gone_since": "2026-12-27T22:15:55.174315+00:00",
@@ -3054,6 +3230,34 @@
       "stock": 8
     },
     "observed": null,
+    "pending": false
+  },
+  "7379413": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 7379413,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/05/704823-hls-20x22-4g-menthol-12ca-stick-front-center.png",
+      "name": {
+        "ar": "هولز مينتول كبير 8 قطع (22.4 جم)",
+        "en": "Halls Menthol Flavor Candy - 8 Pcs (22.4g)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 7379413,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2023/05/704823-hls-20x22-4g-menthol-12ca-stick-front-center.png",
+      "name": {
+        "ar": "هولز مينتول كبير 8 قطع (22.4 جم)",
+        "en": "Halls Menthol Flavor Candy - 8 Pcs (22.4g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "76793799": {
