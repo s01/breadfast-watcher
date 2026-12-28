@@ -5,7 +5,7 @@
     "mall": 3543,
     "restaurants": 8267
   },
-  "last_digest_date": "2026-12-27",
+  "last_digest_date": "2026-12-28",
   "last_errors": [
     {
       "at": "2026-12-28T06:51:04.874127+00:00",
@@ -18,8 +18,8 @@
       "error": "Breadfast refused this check (403)"
     }
   ],
-  "last_success_at": "2026-12-28T06:56:45.685257+00:00",
+  "last_success_at": "2026-12-28T07:01:29.763959+00:00",
   "offers_count": 23,
   "offers_date": "2026-12-28",
-  "offers_since_digest": 87
+  "offers_since_digest": 0
 }
