@@ -124,18 +124,7 @@
       "sale_price": 35.0,
       "stock": 9
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 1169257,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/08/6222001555936.png",
-      "name": {
-        "ar": "لورد كوين كارت 4 ماكينة كوين تريبل بلاس (1 قطعة)",
-        "en": "Lord Queen 4 Disposable Razors Triple Blades Plus Lubrastripe & Rubber Handle (1 Pcs)"
-      },
-      "price": 70.0,
-      "sale_price": 35.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "12407870": {
@@ -680,18 +669,7 @@
       "sale_price": 160.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 22788392,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/43cb09b39583cee9b5db9cbbf3749157a1274d719567d44bed8bcfb6d2de6e10",
-      "name": {
-        "ar": "كوين باي لورد مقشر للجسم برائحة الرمان (300 مل)",
-        "en": "Queen By Lord Body Sugar Scrub With Pomegranate Scent (300ml)"
-      },
-      "price": 320.0,
-      "sale_price": 160.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "23316977": {
@@ -797,6 +775,7 @@
     "pending": false
   },
   "25060879": {
+    "gone_since": "2026-12-28T22:18:28.867568+00:00",
     "notified": {
       "discount_percent": 51.448,
       "id": 25060879,
@@ -811,19 +790,7 @@
       "sale_price": 70.4,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 51.448,
-      "id": 25060879,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/09/PROM-2.png",
-      "name": {
-        "ar": "بريدفاست دبس رمان سكويز(480 مل)",
-        "en": "Breadfast Easy Squeeze Pomegranate Molasses (480ml)"
-      },
-      "price": 145.0,
-      "quiet": true,
-      "sale_price": 70.4,
-      "stock": 11
-    },
+    "observed": null,
     "pending": false
   },
   "26552336": {
@@ -879,18 +846,7 @@
       "sale_price": 142.5,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 27106625,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/10/Queen-By-Lord-Foam-1000X10006222001567021.png",
-      "name": {
-        "ar": "كوين باي لورد كريم الحلاقة للسيدات (200مل)",
-        "en": "Queen By Lord New Shaving Foam For Women (200ml)"
-      },
-      "price": 285.0,
-      "sale_price": 142.5,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "27585524": {
@@ -1307,18 +1263,7 @@
       "sale_price": 146.3,
       "stock": 5
     },
-    "observed": {
-      "discount_percent": 57.097,
-      "id": 4147716,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/62520fc2006b8b753f76850532a965c819c7d8ba3e79f13524107fede3b6044c",
-      "name": {
-        "ar": "اريال باور جيل اوتوماتيك كلين اند فريش (3 كيلو)",
-        "en": "Ariel Power Gel Automatic Clean And Fresh (3Kg)"
-      },
-      "price": 341.0,
-      "sale_price": 146.3,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "41569126": {
@@ -1450,6 +1395,7 @@
     "pending": false
   },
   "43344750": {
+    "gone_since": "2026-12-28T22:18:28.867568+00:00",
     "notified": {
       "discount_percent": 60.0,
       "id": 43344750,
@@ -1464,20 +1410,8 @@
       "sale_price": 6.0,
       "stock": 11
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 43344750,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/0af5f0c2f630032b46d0cb0934d53775a505ceba5cc26a6cb337876db168934a",
-      "name": {
-        "ar": "كلورتس علكة بالنعناع الأصلي (12 قطعة)",
-        "en": "Clorets Original Mint Chewing Gum (12 Pcs)"
-      },
-      "price": 15.0,
-      "sale_price": 7.5,
-      "stock": 11
-    },
-    "pending": false,
-    "raised_since": "2026-12-28T21:37:06.429068+00:00"
+    "observed": null,
+    "pending": false
   },
   "44656865": {
     "gone_since": "2026-12-27T22:07:27.484732+00:00",
@@ -1586,18 +1520,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 44726678,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/6b0e0d6b37458fcd200b454fdbd0749b8ff08761c934775dcce68eb981a09272",
-      "name": {
-        "ar": "بوريو بسكويت بحشوة الكريمة 8+2كوكيز (50جم)",
-        "en": "Borio Vanilla Creme Filled Biscuit 8+2 Cookies (50g)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "44790480": {
@@ -2128,18 +2051,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 54746139,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/a271dc45394863c288e40b05e45bb97a7bacf38777fb44d7d184bcef22ea1a5b",
-      "name": {
-        "ar": "أوريو بسكويت بكريمة البندق (5+1) قطع – 48 جم",
-        "en": "Oreo Hazelnut Crème Filled Biscuit - (5+1) cookies (48g)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "54954828": {
@@ -2248,7 +2160,19 @@
       "stock": 4,
       "usual": 343.0
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 50.0,
+      "id": 56642170,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/b3e869336bc815e7d9d28b48d85b3fb1c5be8dc93e66f083d51fc7432ecf2abd",
+      "name": {
+        "ar": "شهد إستربس دجاج (750 جم)",
+        "en": "Shahd Original Chicken Strips (750g)"
+      },
+      "price": 398.5,
+      "sale_price": 199.25,
+      "stock": 0,
+      "usual": 343.0
+    },
     "pending": false
   },
   "5668714": {
@@ -2538,8 +2462,8 @@
         "ar": "سنسوداين فرشاة أسنان ترميم وحماية ناعمة (1+1 مجاناً)",
         "en": "Sensodyne Repair & Protect Toothbrush Soft (1+1 Free)"
       },
-      "price": 338.18,
-      "sale_price": 169.09,
+      "price": 374.5,
+      "sale_price": 187.25,
       "stock": 3
     },
     "pending": false
@@ -2720,17 +2644,18 @@
     "pending": false
   },
   "61263889": {
-    "gone_since": "2026-12-27T12:41:58.005384+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 61263889,
       "image": "https://cdn.breadfast.com/wp-content/uploads/b51b35ce0fdd392aa10f5ceae31384557f90b88c815e9d2c0f8c3ca06de67171",
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس هير ماسك (250 مل)",
         "en": "Dr. Argan Advanced Cannabis Hair Mask (250ml)"
       },
+      "previous_price": 500.0,
       "price": 1000.0,
-      "reason": "new_discount",
+      "reason": "back_on_sale",
       "sale_price": 500.0,
       "stock": 1
     },
@@ -2738,13 +2663,14 @@
       "discount_percent": 50.0,
       "id": 61263889,
       "image": "https://cdn.breadfast.com/wp-content/uploads/b51b35ce0fdd392aa10f5ceae31384557f90b88c815e9d2c0f8c3ca06de67171",
+      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد كانابيس هير ماسك (250 مل)",
         "en": "Dr. Argan Advanced Cannabis Hair Mask (250ml)"
       },
       "price": 1000.0,
       "sale_price": 500.0,
-      "stock": 0
+      "stock": 1
     },
     "pending": false
   },
@@ -2985,6 +2911,7 @@
     "pending": false
   },
   "64032181": {
+    "gone_since": "2026-12-28T22:18:28.867568+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 64032181,
@@ -2998,18 +2925,7 @@
       "sale_price": 213.5,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 64032181,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/138e34ad92344caa93c5f97a5c18e394124f71f425ed76b60ac4a4f948b392f3",
-      "name": {
-        "ar": "بايسري معجون الكاري الأصفر (400جم)",
-        "en": "Bysri Yellow Curry Paste (400gm)"
-      },
-      "price": 427.0,
-      "sale_price": 213.5,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "64116166": {
@@ -3515,18 +3431,7 @@
       "sale_price": 156.0,
       "stock": 7
     },
-    "observed": {
-      "discount_percent": 60.0,
-      "id": 79504515,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/af9caf12c70010957bc54b7e72266595f71232d10fb5a64d196cf34a02f8c420",
-      "name": {
-        "ar": "2x بريدفاست ميني كونز - شوكولاتة بلجيكية ميلك (100 جرام)",
-        "en": "2x Breadfast Muddy Bites - Belgian Milk Chocolate (100g)"
-      },
-      "price": 390.0,
-      "sale_price": 156.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "79504606": {
@@ -3545,18 +3450,7 @@
       "sale_price": 207.04,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 60.0,
-      "id": 79504606,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/2ecc18c321c916b4cd0c927d06931002cc2847397ab87ed01be76cd84ef2cc23",
-      "name": {
-        "ar": "2x بريدفاست ميني كونز - شوكولاتة دارك بلجيكية  (100 جرام)",
-        "en": "2x Breadfast Muddy Bites - Belgian Dark Chocolate (100g)"
-      },
-      "price": 414.1,
-      "sale_price": 165.64,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "816935": {
