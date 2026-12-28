@@ -1199,18 +1199,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 36491625,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/87664e4c1bd91bf9fd8cbdfeb2a49be0596ec730f2c95830c6ea880d267fb430",
-      "name": {
-        "ar": "توك بسكويت بالجبنة 6+2 (32 جرام)",
-        "en": "Tuc Cheese Biscuit 6+2 (32g)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "38974124": {
@@ -1319,7 +1308,7 @@
       "stock": 5
     },
     "observed": {
-      "discount_percent": 60.0,
+      "discount_percent": 57.097,
       "id": 4147716,
       "image": "https://cdn.breadfast.com/wp-content/uploads/62520fc2006b8b753f76850532a965c819c7d8ba3e79f13524107fede3b6044c",
       "name": {
@@ -1327,7 +1316,7 @@
         "en": "Ariel Power Gel Automatic Clean And Fresh (3Kg)"
       },
       "price": 341.0,
-      "sale_price": 136.4,
+      "sale_price": 146.3,
       "stock": 0
     },
     "pending": false
@@ -1476,7 +1465,7 @@
       "stock": 11
     },
     "observed": {
-      "discount_percent": 60.0,
+      "discount_percent": 50.0,
       "id": 43344750,
       "image": "https://cdn.breadfast.com/wp-content/uploads/0af5f0c2f630032b46d0cb0934d53775a505ceba5cc26a6cb337876db168934a",
       "name": {
@@ -1484,10 +1473,11 @@
         "en": "Clorets Original Mint Chewing Gum (12 Pcs)"
       },
       "price": 15.0,
-      "sale_price": 6.0,
+      "sale_price": 7.5,
       "stock": 11
     },
-    "pending": false
+    "pending": false,
+    "raised_since": "2026-12-28T21:37:06.429068+00:00"
   },
   "44656865": {
     "gone_since": "2026-12-27T22:07:27.484732+00:00",
@@ -1578,6 +1568,36 @@
       "stock": 2
     },
     "observed": null,
+    "pending": false
+  },
+  "44726678": {
+    "notified": {
+      "discount_percent": 90.0,
+      "id": 44726678,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6b0e0d6b37458fcd200b454fdbd0749b8ff08761c934775dcce68eb981a09272",
+      "left": 1,
+      "name": {
+        "ar": "بوريو بسكويت بحشوة الكريمة 8+2كوكيز (50جم)",
+        "en": "Borio Vanilla Creme Filled Biscuit 8+2 Cookies (50g)"
+      },
+      "price": 10.0,
+      "reason": "new_discount",
+      "sale_price": 1.0,
+      "stock": 1
+    },
+    "observed": {
+      "discount_percent": 90.0,
+      "id": 44726678,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/6b0e0d6b37458fcd200b454fdbd0749b8ff08761c934775dcce68eb981a09272",
+      "left": 1,
+      "name": {
+        "ar": "بوريو بسكويت بحشوة الكريمة 8+2كوكيز (50جم)",
+        "en": "Borio Vanilla Creme Filled Biscuit 8+2 Cookies (50g)"
+      },
+      "price": 10.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "44790480": {
@@ -3201,18 +3221,7 @@
       "sale_price": 225.0,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 67118095,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/e400109da3ae701159108ca392784f9e56da4c3913030f770e93b73164d286bc",
-      "name": {
-        "ar": "ايرمان مشروب عالى البروتين بالشيكولاتة (330مل) 4 عبوات",
-        "en": "Ehrmann High Protein Choco Drink (330ml) Pack of 4"
-      },
-      "price": 500.0,
-      "sale_price": 250.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "68340271": {
