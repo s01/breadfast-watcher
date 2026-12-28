@@ -1651,22 +1651,7 @@
       "sale_price": 199.0,
       "stock": 1000
     },
-    "observed": {
-      "_catalogue": "restaurants",
-      "base_price_only": false,
-      "delivery_fee": 35,
-      "discount_percent": 50.985,
-      "id": "2515:67907",
-      "image": "https://food-cdn.breadfast.com/1794460092430-7db95fec-ec01-4f99-bcee-f34616dcf2f2.png",
-      "merchant_name": "Hamza",
-      "name": {
-        "ar": "اشتري ساندوتش واحصل على 2 ساندوتش مجانًا",
-        "en": "Buy One Sandwich and Get Two Free"
-      },
-      "price": 406.0,
-      "sale_price": 199.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "2515:83454": {
