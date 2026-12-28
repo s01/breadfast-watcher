@@ -1500,6 +1500,7 @@
     "pending": false
   },
   "5041247": {
+    "gone_since": "2026-12-28T15:27:00.053418+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 5041247,
@@ -1513,18 +1514,7 @@
       "sale_price": 15.75,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 5041247,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/3964ab4477af34e6975ad806248c0bb9d8e4e344f59cc0bd59ecffadcdf60475",
-      "name": {
-        "ar": "الرشيدى الميزان عسل اسود بلاستيك (320 جم)",
-        "en": "El Rashidi El Mizan Molasses (320g)"
-      },
-      "price": 31.5,
-      "sale_price": 15.75,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "50902005": {
@@ -2118,8 +2108,8 @@
         "ar": "سنسوداين فرشاة أسنان مالتي كير متوسطة (1+1 مجاناً)",
         "en": "Sensodyne Multi Care Toothbrush Medium (1+1 Free)"
       },
-      "price": 288.0,
-      "sale_price": 144.0,
+      "price": 320.0,
+      "sale_price": 160.0,
       "stock": 1
     },
     "pending": false
@@ -2585,6 +2575,7 @@
     "pending": false
   },
   "61647489": {
+    "gone_since": "2026-12-28T15:27:00.053418+00:00",
     "notified": {
       "discount_percent": 90.0,
       "id": 61647489,
@@ -2598,18 +2589,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 90.0,
-      "id": 61647489,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/5053b3786a7275b8c7e14f88e320db4c9ca758de99156a32906d8d0a4f31816f",
-      "name": {
-        "ar": "تورتا رولز كيك رول بحشوة كريمة الموز والكراميل (1 قطعة)",
-        "en": "Torta Rolls Rolled Cake with Banana Cream & Caramel (1 Pc)"
-      },
-      "price": 10.0,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "61647505": {
