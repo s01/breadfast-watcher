@@ -410,7 +410,6 @@
     "pending": false
   },
   "20768554": {
-    "gone_since": "2026-12-27T22:07:27.484732+00:00",
     "notified": {
       "discount_percent": 93.333,
       "id": 20768554,
@@ -424,7 +423,18 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": null,
+    "observed": {
+      "discount_percent": 93.333,
+      "id": 20768554,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/2024/05/Bab-El-Sham-Ranch-Dressing-1.png",
+      "name": {
+        "ar": "باب الشام خلطة سطلة رانش (15 جم )",
+        "en": "Bab elsham Ranch Dressing Salad (15g)"
+      },
+      "price": 15.0,
+      "sale_price": 1.0,
+      "stock": 1
+    },
     "pending": false
   },
   "21505846": {
@@ -1190,6 +1200,7 @@
     "pending": false
   },
   "39797": {
+    "gone_since": "2026-12-28T20:00:51.119961+00:00",
     "notified": {
       "discount_percent": 92.0,
       "id": 39797,
@@ -1203,18 +1214,7 @@
       "sale_price": 1.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 92.0,
-      "id": 39797,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/8ba092c45cd42166510525fc8ec6e566a328587e3b0169753c899debdb4b6603",
-      "name": {
-        "ar": "لمار حليب كامل الدسم (200 مل)",
-        "en": "Lamar Full Cream Milk (200ml)"
-      },
-      "price": 12.5,
-      "sale_price": 1.0,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "40225053": {
@@ -1251,6 +1251,34 @@
       "stock": 11
     },
     "observed": null,
+    "pending": false
+  },
+  "4147716": {
+    "notified": {
+      "discount_percent": 57.097,
+      "id": 4147716,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/62520fc2006b8b753f76850532a965c819c7d8ba3e79f13524107fede3b6044c",
+      "name": {
+        "ar": "اريال باور جيل اوتوماتيك كلين اند فريش (3 كيلو)",
+        "en": "Ariel Power Gel Automatic Clean And Fresh (3Kg)"
+      },
+      "price": 341.0,
+      "reason": "new_discount",
+      "sale_price": 146.3,
+      "stock": 5
+    },
+    "observed": {
+      "discount_percent": 57.097,
+      "id": 4147716,
+      "image": "https://cdn.breadfast.com/wp-content/uploads/62520fc2006b8b753f76850532a965c819c7d8ba3e79f13524107fede3b6044c",
+      "name": {
+        "ar": "اريال باور جيل اوتوماتيك كلين اند فريش (3 كيلو)",
+        "en": "Ariel Power Gel Automatic Clean And Fresh (3Kg)"
+      },
+      "price": 341.0,
+      "sale_price": 146.3,
+      "stock": 5
+    },
     "pending": false
   },
   "41569126": {
