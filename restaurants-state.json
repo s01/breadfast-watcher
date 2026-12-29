@@ -2170,6 +2170,7 @@
     "pending": false
   },
   "3069:81276": {
+    "gone_since": "2026-12-29T10:06:15.217131+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2190,27 +2191,11 @@
       "sale_price": 285.0,
       "stock": 1000
     },
-    "observed": {
-      "_catalogue": "restaurants",
-      "base_price_only": true,
-      "delivery_fee": 35,
-      "discount_percent": 50.0,
-      "gift": "checked",
-      "gift_count": 1,
-      "id": "3069:81276",
-      "image": "https://food-cdn.breadfast.com/1774824357925-image.avif",
-      "merchant_name": "Pizza 88",
-      "name": {
-        "ar": "اشتري بيتزا دجاج باربكيو كيكرز وسط واحصل على واحدة مجانًا",
-        "en": "Buy One Medium Chicken BBQ Kickers Pizza Get One Free"
-      },
-      "price": 570.0,
-      "sale_price": 285.0,
-      "stock": 1000
-    },
+    "observed": null,
     "pending": false
   },
   "3069:81277": {
+    "gone_since": "2026-12-29T10:06:15.217131+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2231,24 +2216,7 @@
       "sale_price": 285.0,
       "stock": 1000
     },
-    "observed": {
-      "_catalogue": "restaurants",
-      "base_price_only": true,
-      "delivery_fee": 35,
-      "discount_percent": 50.0,
-      "gift": "checked",
-      "gift_count": 1,
-      "id": "3069:81277",
-      "image": "https://food-cdn.breadfast.com/1774824357732-image.avif",
-      "merchant_name": "Pizza 88",
-      "name": {
-        "ar": "اشتري بيتزا دجاج سانتا فيه كيكرز وسط واحصل على واحدة مجانًا",
-        "en": "Buy One Medium Chicken Santa Fe Kickers Pizza Get One Free"
-      },
-      "price": 570.0,
-      "sale_price": 285.0,
-      "stock": 1000
-    },
+    "observed": null,
     "pending": false
   },
   "3069:81278": {
