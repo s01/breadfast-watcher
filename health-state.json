@@ -1,5 +1,16 @@
 {
-  "failing": {},
+  "failing": {
+    "grocery": {
+      "checks": 1,
+      "error": "Breadfast refused this check (403)",
+      "since": "2026-12-29T01:26:02.339428+00:00"
+    },
+    "mall": {
+      "checks": 1,
+      "error": "Breadfast refused this check (403)",
+      "since": "2026-12-29T01:26:02.339428+00:00"
+    }
+  },
   "last_counts": {
     "grocery": 6743,
     "mall": 3533,
@@ -8,9 +19,14 @@
   "last_digest_date": "2026-12-28",
   "last_errors": [
     {
-      "at": "2026-12-29T01:17:23.817744+00:00",
-      "catalogue": "telegram",
-      "error": "Telegram connection failed; delivery is unconfirmed"
+      "at": "2026-12-29T01:26:02.339428+00:00",
+      "catalogue": "grocery",
+      "error": "Breadfast refused this check (403)"
+    },
+    {
+      "at": "2026-12-29T01:26:02.339428+00:00",
+      "catalogue": "mall",
+      "error": "Breadfast refused this check (403)"
     }
   ],
   "last_success_at": "2026-12-29T01:21:29.047757+00:00",
