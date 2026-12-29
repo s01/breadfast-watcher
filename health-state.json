@@ -1,11 +1,5 @@
 {
-  "failing": {
-    "telegram": {
-      "checks": 1,
-      "error": "Telegram connection failed; delivery is unconfirmed",
-      "since": "2026-12-29T01:17:23.817744+00:00"
-    }
-  },
+  "failing": {},
   "last_counts": {
     "grocery": 6743,
     "mall": 3533,
@@ -19,7 +13,7 @@
       "error": "Telegram connection failed; delivery is unconfirmed"
     }
   ],
-  "last_success_at": "2026-12-29T01:13:05.850454+00:00",
+  "last_success_at": "2026-12-29T01:21:29.047757+00:00",
   "offers_count": 2,
   "offers_date": "2026-12-29",
   "offers_since_digest": 28
