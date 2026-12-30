@@ -13,7 +13,7 @@
       "error": "Telegram connection failed; delivery is unconfirmed"
     }
   ],
-  "last_success_at": "2026-12-30T02:01:14.874721+00:00",
+  "last_success_at": "2026-12-30T02:06:06.950972+00:00",
   "offers_count": 2,
   "offers_date": "2026-12-30",
   "offers_since_digest": 15
