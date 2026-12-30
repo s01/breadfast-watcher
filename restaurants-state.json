@@ -1523,6 +1523,7 @@
     "pending": false
   },
   "2448:66114": {
+    "gone_since": "2026-12-30T06:51:14.457879+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
@@ -1542,23 +1543,7 @@
       "stock": 1000,
       "usual": 192.0
     },
-    "observed": {
-      "_catalogue": "restaurants",
-      "base_price_only": false,
-      "delivery_fee": 96,
-      "discount_percent": 50.0,
-      "id": "2448:66114",
-      "image": "https://food-cdn.breadfast.com/1793722449828-e26804e2-49ca-4b06-977f-df7c5c421666.png",
-      "merchant_name": "Akleh",
-      "name": {
-        "ar": "اشتري شاورما دجاج واحصل على واحدة مجانًا",
-        "en": "Buy One Chicken Shawerma and Get One Free"
-      },
-      "price": 340.0,
-      "sale_price": 170.0,
-      "stock": 1000,
-      "usual": 192.0
-    },
+    "observed": null,
     "pending": false
   },
   "2515:62110": {
