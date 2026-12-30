@@ -3180,6 +3180,7 @@
     "pending": false
   },
   "69932566": {
+    "gone_since": "2026-12-30T08:20:48.669115+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 69932566,
@@ -3194,19 +3195,7 @@
       "sale_price": 77.75,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 69932566,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/d9ddf96eda267541a15665d0667991164650f796cc492a5477f6e78d48f02fb7",
-      "left": 1,
-      "name": {
-        "ar": "ابسيس اصابع كنافة مع صوص حلاوة سبريد (190 جرام)",
-        "en": "Ibsais Kunafa Fingers with Halawa Spread Sauce (190g)"
-      },
-      "price": 155.5,
-      "sale_price": 77.75,
-      "stock": 1
-    },
+    "observed": null,
     "pending": false
   },
   "7115033": {
