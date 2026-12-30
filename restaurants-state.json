@@ -2034,7 +2034,6 @@
     "pending": false
   },
   "3069:81272": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2071,12 +2070,11 @@
       },
       "price": 500.0,
       "sale_price": 250.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "3069:81273": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2113,7 +2111,7 @@
       },
       "price": 570.0,
       "sale_price": 285.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
@@ -2139,7 +2137,6 @@
     "pending": false
   },
   "3069:81275": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2176,7 +2173,7 @@
       },
       "price": 570.0,
       "sale_price": 285.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
@@ -2231,7 +2228,6 @@
     "pending": false
   },
   "3069:81278": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2268,12 +2264,11 @@
       },
       "price": 570.0,
       "sale_price": 285.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "3069:81279": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2310,12 +2305,11 @@
       },
       "price": 570.0,
       "sale_price": 285.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "3069:81280": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2352,12 +2346,11 @@
       },
       "price": 570.0,
       "sale_price": 285.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "3069:81281": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2394,12 +2387,11 @@
       },
       "price": 570.0,
       "sale_price": 285.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "3069:81461": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2436,12 +2428,11 @@
       },
       "price": 720.0,
       "sale_price": 360.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "3069:81462": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2478,12 +2469,11 @@
       },
       "price": 800.0,
       "sale_price": 400.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "3069:81463": {
-    "gone_since": "2026-12-30T13:56:14.426172+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2520,7 +2510,7 @@
       },
       "price": 610.0,
       "sale_price": 305.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   }
