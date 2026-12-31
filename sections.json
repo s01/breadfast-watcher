@@ -1,5 +1,10 @@
 {
-  "fresh": [],
+  "fresh": [
+    [
+      "restaurants",
+      "Burger King"
+    ]
+  ],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
@@ -114,7 +119,8 @@
       "3147": "Hawawshi El Refaay",
       "3167": "Kingdom Pizza",
       "3189": "Mo'men",
-      "3234": "Dolato"
+      "3234": "Dolato",
+      "3399": "Burger King"
     }
   }
 }
