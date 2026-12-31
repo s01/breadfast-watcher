@@ -1383,7 +1383,6 @@
     "pending": false
   },
   "1282:17165": {
-    "gone_since": "2026-12-31T16:51:19.570242+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -1401,7 +1400,22 @@
       "sale_price": 118.5,
       "stock": 1000
     },
-    "observed": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 87,
+      "discount_percent": 50.0,
+      "id": "1282:17165",
+      "image": "https://food-cdn.breadfast.com/1776174888396-Untitled%20design%20-%202026-04-14T155405.015.png",
+      "merchant_name": "El Dahan",
+      "name": {
+        "ar": "عرض شيش طاووق",
+        "en": "Shish Tawook Offer"
+      },
+      "price": 237.0,
+      "sale_price": 118.5,
+      "stock": 1000
+    },
     "pending": false
   },
   "1282:45809": {
