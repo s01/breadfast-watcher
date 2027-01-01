@@ -2139,6 +2139,86 @@
     "observed": null,
     "pending": false
   },
+  "2556:92520": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "2556:92520",
+      "image": "https://food-cdn.breadfast.com/1798795038352-9a21d9f3-4425-450d-8f8f-5858d6b56040.png",
+      "merchant_name": "Caribou",
+      "name": {
+        "ar": "اشتري كامب فاير موكا واحصل على واحدة مجانًا",
+        "en": "Buy One Campfire Mocha Get One Free"
+      },
+      "price": 330.0,
+      "reason": "new_discount",
+      "sale_price": 165.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "2556:92520",
+      "image": "https://food-cdn.breadfast.com/1798795038352-9a21d9f3-4425-450d-8f8f-5858d6b56040.png",
+      "merchant_name": "Caribou",
+      "name": {
+        "ar": "اشتري كامب فاير موكا واحصل على واحدة مجانًا",
+        "en": "Buy One Campfire Mocha Get One Free"
+      },
+      "price": 330.0,
+      "sale_price": 165.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
+  "2556:92521": {
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "2556:92521",
+      "image": "https://food-cdn.breadfast.com/1798795083875-52d85dae-17fd-4f9a-a029-81c15e1c0a22.png",
+      "merchant_name": "Caribou",
+      "name": {
+        "ar": "اشتري موكا بالنعناع واحصل على واحدة مجانًا",
+        "en": "Buy One Mint Condition Mocha Get One Free"
+      },
+      "price": 330.0,
+      "reason": "new_discount",
+      "sale_price": 165.0,
+      "stock": 1000
+    },
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "gift": "checked",
+      "gift_count": 1,
+      "id": "2556:92521",
+      "image": "https://food-cdn.breadfast.com/1798795083875-52d85dae-17fd-4f9a-a029-81c15e1c0a22.png",
+      "merchant_name": "Caribou",
+      "name": {
+        "ar": "اشتري موكا بالنعناع واحصل على واحدة مجانًا",
+        "en": "Buy One Mint Condition Mocha Get One Free"
+      },
+      "price": 330.0,
+      "sale_price": 165.0,
+      "stock": 1000
+    },
+    "pending": false
+  },
   "2837:38299": {
     "gone_since": "2026-12-23T07:11:08.900274+00:00",
     "notified": {
