@@ -2577,18 +2577,7 @@
       "sale_price": 390.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 61262801,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/f2b20ea041135136c12354b8f856445f2ef2f5100ca9f913352b0081b8b3f693",
-      "name": {
-        "ar": "د. أرجان أدفانسد هير بلسم (400 مل)",
-        "en": "Dr. Argan Advanced Hair Conditioner (400ml)"
-      },
-      "price": 780.0,
-      "sale_price": 390.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "61262981": {
@@ -2783,18 +2772,7 @@
       "sale_price": 550.0,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 61264212,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/a4caff0abd85e03ee35ea978233ac71e59cdee5eb5dc4621c48731486d92f09e",
-      "name": {
-        "ar": "د. أرجان أدفانسد كانابيس هير سيروم (90 مل)",
-        "en": "Dr. Argan Advanced Cannabis Hair Serum (90ml)"
-      },
-      "price": 1100.0,
-      "sale_price": 550.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "61264419": {
