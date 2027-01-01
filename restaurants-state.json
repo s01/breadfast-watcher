@@ -23,7 +23,7 @@
     },
     "observed": {
       "_catalogue": "restaurants",
-      "base_price_only": true,
+      "base_price_only": false,
       "delivery_fee": 35,
       "discount_percent": 50.0,
       "gift": "claimed",
