@@ -153,7 +153,28 @@
     "observed": null,
     "pending": false
   },
+  "1197:46668": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "id": "1197:46668",
+      "image": "https://food-cdn.breadfast.com/1787676811622-5830f9c7-c3e3-4d46-85bb-9205337994b0.png",
+      "merchant_name": "El Makhbaz El Lebnany El Asly",
+      "name": {
+        "ar": "منقوشة كيري مع مربي مشمش",
+        "en": "Kiri with Apricot Jam Manoucheh"
+      },
+      "price": 100.0,
+      "sale_price": 50.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "1197:46669": {
+    "gone_since": "2027-01-01T09:26:09.795439+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
@@ -185,7 +206,7 @@
       },
       "price": 100.0,
       "sale_price": 50.0,
-      "stock": 1000
+      "stock": 0
     },
     "pending": false
   },
