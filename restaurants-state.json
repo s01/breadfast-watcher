@@ -1120,6 +1120,66 @@
     },
     "pending": false
   },
+  "1204:92496": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "id": "1204:92496",
+      "image": "https://food-cdn.breadfast.com/1798779195756-4e84bfc9-097b-4745-a2ee-de5b818090d4.jpg",
+      "merchant_name": "Pastaweesy",
+      "name": {
+        "ar": "يلو دابل ديل",
+        "en": "Yellow Double Deal"
+      },
+      "price": 266.0,
+      "sale_price": 133.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "1204:92497": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "id": "1204:92497",
+      "image": "https://food-cdn.breadfast.com/1798779236473-30cd3670-6b6d-4050-8dc1-ab54b6fb256f.jpg",
+      "merchant_name": "Pastaweesy",
+      "name": {
+        "ar": "عرض ميجا كرسبي",
+        "en": "Mega Crispy Offer"
+      },
+      "price": 316.0,
+      "sale_price": 158.0,
+      "stock": 0
+    },
+    "pending": false
+  },
+  "1204:92498": {
+    "notified": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "id": "1204:92498",
+      "image": "https://food-cdn.breadfast.com/1798779272859-49581028-0af1-4fbd-8943-5fa99fdbf620.jpg",
+      "merchant_name": "Pastaweesy",
+      "name": {
+        "ar": "ذا كرسبي ديو",
+        "en": "The Crispy Due"
+      },
+      "price": 256.0,
+      "sale_price": 128.0,
+      "stock": 0
+    },
+    "pending": false
+  },
   "1207:31675": {
     "notified": null,
     "observed": {
