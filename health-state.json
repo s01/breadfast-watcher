@@ -1,7 +1,7 @@
 {
   "failing": {},
   "last_counts": {
-    "grocery": 6787,
+    "grocery": 6781,
     "mall": 3932,
     "restaurants": 8459
   },
@@ -18,7 +18,7 @@
       "error": "Breadfast refused this check (403)"
     }
   ],
-  "last_success_at": "2027-01-01T11:46:28.865161+00:00",
+  "last_success_at": "2027-01-01T11:52:55.822410+00:00",
   "offers_count": 10,
   "offers_date": "2027-01-01",
   "offers_since_digest": 8
