@@ -1,10 +1,5 @@
 {
-  "fresh": [
-    [
-      "restaurants",
-      "Burger King"
-    ]
-  ],
+  "fresh": [],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
