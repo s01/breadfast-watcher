@@ -1,5 +1,6 @@
 {
   "1036:66248": {
+    "gone_since": "2027-01-01T09:32:36.425198+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -36,7 +37,7 @@
       },
       "price": 550.0,
       "sale_price": 275.0,
-      "stock": 1000
+      "stock": 0
     },
     "pending": false
   },
@@ -862,7 +863,6 @@
     "pending": false
   },
   "1199:23019": {
-    "gone_since": "2026-12-31T21:16:09.634730+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
@@ -879,7 +879,22 @@
       "sale_price": 40.0,
       "stock": 1000
     },
-    "observed": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "id": "1199:23019",
+      "image": "https://food-cdn.breadfast.com/1791750879248-9e8a210a-1b0c-421a-97c3-ab2e519b5c54.jpg",
+      "merchant_name": "Konafa w Basbosa",
+      "name": {
+        "ar": "عرض بسبوسة سادة",
+        "en": "Plain Basbousa Offer"
+      },
+      "price": 80.0,
+      "sale_price": 40.0,
+      "stock": 1000
+    },
     "pending": false
   },
   "1199:23034": {
@@ -918,7 +933,6 @@
     "pending": false
   },
   "1199:59085": {
-    "gone_since": "2026-12-31T20:21:21.346461+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
@@ -935,7 +949,22 @@
       "sale_price": 40.0,
       "stock": 1000
     },
-    "observed": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "id": "1199:59085",
+      "image": "https://food-cdn.breadfast.com/1791750823222-14dfbded-0bdb-42ff-80ed-17b844dc4df6.jpg",
+      "merchant_name": "Konafa w Basbosa",
+      "name": {
+        "ar": "عرض جلاش كريمة",
+        "en": "Cream Goulash Offer"
+      },
+      "price": 80.0,
+      "sale_price": 40.0,
+      "stock": 1000
+    },
     "pending": false
   },
   "1200:14777": {
