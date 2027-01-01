@@ -41,7 +41,6 @@
     "pending": false
   },
   "1182:28466": {
-    "gone_since": "2026-12-31T23:46:15.112007+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -72,7 +71,7 @@
       },
       "price": 598.0,
       "sale_price": 299.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
@@ -863,7 +862,6 @@
     "pending": false
   },
   "1199:23034": {
-    "gone_since": "2026-12-31T23:46:15.112007+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
@@ -894,7 +892,7 @@
       },
       "price": 80.0,
       "sale_price": 40.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
@@ -920,7 +918,6 @@
     "pending": false
   },
   "1200:14777": {
-    "gone_since": "2026-12-31T23:46:15.112007+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -951,12 +948,12 @@
       },
       "price": 890.0,
       "sale_price": 445.0,
-      "stock": 0
+      "stock": 1000
     },
-    "pending": false
+    "pending": false,
+    "raised_since": "2027-01-01T09:01:08.414962+00:00"
   },
   "1200:15917": {
-    "gone_since": "2026-12-31T23:46:15.112007+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -987,12 +984,11 @@
       },
       "price": 410.0,
       "sale_price": 205.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "1200:3000": {
-    "gone_since": "2026-12-31T23:46:15.112007+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -1023,12 +1019,11 @@
       },
       "price": 550.0,
       "sale_price": 275.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "1200:42073": {
-    "gone_since": "2026-12-31T23:46:15.112007+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -1059,12 +1054,11 @@
       },
       "price": 620.0,
       "sale_price": 310.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "1200:488": {
-    "gone_since": "2026-12-31T23:46:15.112007+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -1095,12 +1089,11 @@
       },
       "price": 470.0,
       "sale_price": 235.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "1200:490": {
-    "gone_since": "2026-12-31T23:46:15.112007+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -1131,7 +1124,7 @@
       },
       "price": 610.0,
       "sale_price": 305.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
@@ -1244,7 +1237,23 @@
     "pending": false
   },
   "1207:31675": {
-    "notified": null,
+    "notified": {
+      "_catalogue": "restaurants",
+      "base_price_only": true,
+      "delivery_fee": 35,
+      "discount_percent": 50.0,
+      "id": "1207:31675",
+      "image": "https://food-cdn.breadfast.com/1782814967657-42a95495-f83b-48e4-8cf0-367c272a2852.png",
+      "merchant_name": "Willy's",
+      "name": {
+        "ar": "عرض فريسكي",
+        "en": "Freskie Bundle"
+      },
+      "price": 342.0,
+      "reason": "new_discount",
+      "sale_price": 171.0,
+      "stock": 1000
+    },
     "observed": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -1259,12 +1268,11 @@
       },
       "price": 342.0,
       "sale_price": 171.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
   "1210:47744": {
-    "gone_since": "2026-12-31T21:41:07.562145+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -1295,7 +1303,7 @@
       },
       "price": 598.0,
       "sale_price": 283.86,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
@@ -2153,7 +2161,6 @@
     "pending": false
   },
   "2930:50584": {
-    "gone_since": "2026-12-31T23:46:15.112007+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
@@ -2184,7 +2191,7 @@
       },
       "price": 720.0,
       "sale_price": 360.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
