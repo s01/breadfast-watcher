@@ -3122,6 +3122,7 @@
     "pending": false
   },
   "66501172": {
+    "gone_since": "2027-01-01T13:55:39.376179+00:00",
     "notified": {
       "discount_percent": 70.015,
       "id": 66501172,
@@ -3137,22 +3138,11 @@
       "sale_price": 201.5,
       "stock": 2
     },
-    "observed": {
-      "discount_percent": 70.015,
-      "id": 66501172,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/79f509064c271a88f14101c04b5c1652bf5b9d911efc062906889519bc317a14",
-      "left": 2,
-      "name": {
-        "ar": "دولاتو تروبيكال إسكايب (6 سكوب)",
-        "en": "Dolato Tropical Escape (6 Scoops)"
-      },
-      "price": 672.0,
-      "sale_price": 201.5,
-      "stock": 2
-    },
+    "observed": null,
     "pending": false
   },
   "66501173": {
+    "gone_since": "2027-01-01T13:55:39.376179+00:00",
     "notified": {
       "discount_percent": 70.037,
       "id": 66501173,
@@ -3166,18 +3156,7 @@
       "sale_price": 203.75,
       "stock": 4
     },
-    "observed": {
-      "discount_percent": 70.037,
-      "id": 66501173,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/8dff010113638d4f22976f3b96d4b4c646bb3ecbbc7af0dfb9ba8b40539bc9f6",
-      "name": {
-        "ar": "دولاتو ذا زيستي بوكس (25 ميني)",
-        "en": "Dolato The Zesty Box (25 Minis)"
-      },
-      "price": 680.0,
-      "sale_price": 203.75,
-      "stock": 4
-    },
+    "observed": null,
     "pending": false
   },
   "66501176": {
