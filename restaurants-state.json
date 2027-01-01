@@ -2143,7 +2143,6 @@
     "pending": false
   },
   "2528:67886": {
-    "gone_since": "2027-01-01T10:01:15.165441+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -2175,7 +2174,7 @@
       },
       "price": 338.0,
       "sale_price": 169.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },
