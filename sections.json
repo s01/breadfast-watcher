@@ -1,10 +1,5 @@
 {
-  "fresh": [
-    [
-      "restaurants",
-      "Cook Door"
-    ]
-  ],
+  "fresh": [],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
