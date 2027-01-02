@@ -1,5 +1,10 @@
 {
-  "fresh": [],
+  "fresh": [
+    [
+      "restaurants",
+      "Cook Door"
+    ]
+  ],
   "known": {
     "grocery": {
       "brand": "By Breadfast",
@@ -100,6 +105,7 @@
       "2704": "Bon Appetit",
       "2808": "El Malky",
       "2837": "Circle K",
+      "2887": "Cook Door",
       "2921": "Chocolate Factory",
       "2930": "Chicken Fila",
       "2963": "Ezz El Menoufy",
