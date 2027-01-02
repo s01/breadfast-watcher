@@ -2343,7 +2343,22 @@
       "sale_price": 475.0,
       "stock": 1000
     },
-    "observed": null,
+    "observed": {
+      "_catalogue": "restaurants",
+      "base_price_only": false,
+      "delivery_fee": 103,
+      "discount_percent": 50.0,
+      "id": "3038:31637",
+      "image": "https://food-cdn.breadfast.com/1782747707709-4d15559a-d68b-481f-bdfc-4679f272a6fb.png",
+      "merchant_name": "Garnell Sushi & Poke",
+      "name": {
+        "ar": "كومبو جولدن فرايد-18",
+        "en": "Golden Fried 18-Combo"
+      },
+      "price": 950.0,
+      "sale_price": 475.0,
+      "stock": 0
+    },
     "pending": false
   },
   "3069:66143": {
