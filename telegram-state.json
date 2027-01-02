@@ -417,6 +417,7 @@
     "pending": false
   },
   "21244493": {
+    "gone_since": "2027-01-02T00:30:35.696808+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 21244493,
@@ -430,21 +431,8 @@
       "sale_price": 62.5,
       "stock": 7
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 21244493,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/247bca45095e407883b7f5054f39ce62a3be18a0a105185feda0a5a05899a881",
-      "name": {
-        "ar": "ويفر رولز بجوز الهند و اللبن (225جم)",
-        "en": "Breadfast Wafer Rolls - Coconut & Milk (225g)"
-      },
-      "price": 135.0,
-      "sale_price": 67.5,
-      "stock": 4,
-      "usual": 125.0
-    },
-    "pending": false,
-    "raised_since": "2027-01-01T01:05:36.920109+00:00"
+    "observed": null,
+    "pending": false
   },
   "21505846": {
     "gone_since": "2026-12-27T17:00:51.443010+00:00",
