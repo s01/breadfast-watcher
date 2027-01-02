@@ -2180,22 +2180,7 @@
       "sale_price": 169.0,
       "stock": 1000
     },
-    "observed": {
-      "_catalogue": "restaurants",
-      "base_price_only": true,
-      "delivery_fee": 45,
-      "discount_percent": 50.0,
-      "id": "2528:67886",
-      "image": "https://food-cdn.breadfast.com/1795549884801-d5453a25-4d23-4c97-b8cb-97264168ca39.png",
-      "merchant_name": "The Crepe Company",
-      "name": {
-        "ar": "كومبو كريب دجاج آند تشيز",
-        "en": "Chicken & Cheese Crepe Combo"
-      },
-      "price": 338.0,
-      "sale_price": 169.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "2556:77091": {
