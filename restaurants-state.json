@@ -97,7 +97,6 @@
     "pending": false
   },
   "1186:35131": {
-    "gone_since": "2027-01-01T23:46:53.282978+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": true,
@@ -128,9 +127,10 @@
       },
       "price": 335.0,
       "sale_price": 167.5,
-      "stock": 0
+      "stock": 1000
     },
-    "pending": false
+    "pending": false,
+    "raised_since": "2027-01-02T10:01:13.610088+00:00"
   },
   "1188:62551": {
     "gone_since": "2026-12-25T16:47:56.744154+00:00",
@@ -2326,10 +2326,10 @@
     "pending": false
   },
   "3038:31637": {
-    "gone_since": "2026-12-29T22:01:09.508926+00:00",
     "notified": {
       "_catalogue": "restaurants",
       "base_price_only": false,
+      "delivery_fee": 103,
       "discount_percent": 50.0,
       "id": "3038:31637",
       "image": "https://food-cdn.breadfast.com/1782747707709-4d15559a-d68b-481f-bdfc-4679f272a6fb.png",
@@ -2338,8 +2338,9 @@
         "ar": "كومبو جولدن فرايد-18",
         "en": "Golden Fried 18-Combo"
       },
+      "previous_price": 475.0,
       "price": 950.0,
-      "reason": "new_discount",
+      "reason": "back_on_sale",
       "sale_price": 475.0,
       "stock": 1000
     },
@@ -2357,7 +2358,7 @@
       },
       "price": 950.0,
       "sale_price": 475.0,
-      "stock": 0
+      "stock": 1000
     },
     "pending": false
   },

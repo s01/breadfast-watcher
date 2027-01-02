@@ -2580,6 +2580,7 @@
     "pending": false
   },
   "61262694": {
+    "gone_since": "2027-01-02T10:00:38.986575+00:00",
     "notified": {
       "discount_percent": 50.0,
       "id": 61262694,
@@ -2597,14 +2598,13 @@
       "discount_percent": 50.0,
       "id": 61262694,
       "image": "https://cdn.breadfast.com/wp-content/uploads/86909d9ed8bf4be54901ff70fb90eed66430d683220672e3774332d2f343aad4",
-      "left": 1,
       "name": {
         "ar": "د. أرجان أدفانسد هير شامبو (400 مل)",
         "en": "Dr. Argan Advanced Hair Shampoo (400ml)"
       },
       "price": 780.0,
       "sale_price": 390.0,
-      "stock": 1
+      "stock": 0
     },
     "pending": false
   },
