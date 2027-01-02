@@ -2837,18 +2837,7 @@
       "sale_price": 600.0,
       "stock": 1
     },
-    "observed": {
-      "discount_percent": 50.0,
-      "id": 61264419,
-      "image": "https://cdn.breadfast.com/wp-content/uploads/738b2f2a32c72cf24f0a42e1f0931ebd8af6bc7c10c23ab1fdedc6c1cdddcc25",
-      "name": {
-        "ar": "د. أرجان أدفانسد كانابيس هير تونيك(150 مل)",
-        "en": "Dr. Argan Advanced Cannabis Hair Tonic (150ml)"
-      },
-      "price": 1200.0,
-      "sale_price": 600.0,
-      "stock": 0
-    },
+    "observed": null,
     "pending": false
   },
   "61647489": {
